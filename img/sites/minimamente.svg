@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#f3f1ec"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="44" font-size="16" font-weight="700" fill="#111">minimamente</text><text x="760" y="44" text-anchor="end" font-size="12" fill="#555">Portfolio · Servizi · Contatti</text>
+<circle cx="46" cy="96" r="5" fill="#2bb673"/><text x="58" y="100" font-size="13" fill="#444">Ciao, sono Christian. Sviluppatore, per passione.</text>
+<text x="40" y="160" font-size="48" font-weight="800" fill="#111">Progetto il web.</text><text x="40" y="214" font-size="48" font-weight="800" fill="#111">Gli do carattere.</text><text x="40" y="268" font-size="48" font-weight="800" fill="#bbb">Me ne prendo cura.</text>
+<rect x="40" y="320" width="340" height="140" rx="14" fill="#111"/><text x="64" y="352" font-size="11" fill="#9a9a9a">OPEN SOURCE / CSS ANIMATIONS</text><text x="64" y="398" font-size="34" font-weight="800" fill="#fff">magic•</text><text x="64" y="436" font-size="13" fill="#ddd">★ 8.6k+ stars · Magic Animations</text>
+<rect x="400" y="320" width="360" height="140" rx="14" fill="#fff" stroke="#e2dfd8"/><text x="424" y="352" font-size="11" fill="#888">OPEN SOURCE / INTERACTION</text><text x="424" y="398" font-size="34" font-weight="800" fill="#111">rocket↗</text>
+<rect x="640" y="372" width="40" height="40" rx="8" fill="#e84a3c"></rect></g></svg>

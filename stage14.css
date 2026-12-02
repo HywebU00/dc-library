@@ -1,0 +1,66 @@
+/* 第十三批：側欄轉場 D01–D13（構想參考 Codrops Sidebar Transitions）。前綴 k4- */
+.k4{position:absolute;inset:0;overflow:hidden;--mw:11em;--t:.5s;perspective:60em;background:#2b2f36}
+.k4-push{position:absolute;inset:0;z-index:2;background:var(--bg);transition:transform var(--t) ease;transform-style:preserve-3d}
+.k4-hd{display:flex;align-items:center;gap:.8em;height:2.6em;padding:0 1.2em;border-bottom:1px solid var(--line);background:var(--bg)}
+.k4-burger{display:flex;flex-direction:column;justify-content:center;gap:.22em;width:1.8em;height:1.8em;padding:0 .35em;border-radius:.35em;border:1px solid var(--line)}
+.k4-burger i{display:block;height:2px;border-radius:1px;background:var(--fg)}
+.k4-body{padding:1em 1.6em}
+.k4-cards{display:flex;gap:.6em;margin:.6em 0}.k4-cards i{flex:1;height:3.4em;border-radius:.4em;background:color-mix(in srgb,var(--accent) 16%,var(--bg))}
+.k4-dim{position:absolute;inset:0;background:rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity var(--t)}
+.k4.open .k4-dim{opacity:1}
+.k4-menu{position:absolute;top:0;left:0;bottom:0;width:var(--mw);z-index:3;background:var(--accent);color:#fff;transition:transform var(--t) ease;transform-style:preserve-3d}
+.k4-menu::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.25);opacity:0;transition:opacity var(--t);pointer-events:none}
+.k4-mh{padding:1em 1.1em .8em;font-size:1.25em;font-weight:300;opacity:.75}
+.k4-mi{padding:.7em 1.2em;font-size:.85em;letter-spacing:.05em;box-shadow:inset 0 -1px rgba(0,0,0,.18)}
+.k4-mi:first-of-type{box-shadow:inset 0 -1px rgba(0,0,0,.18),inset 0 1px rgba(0,0,0,.18)}
+.k4-push .k4-menu{left:0;transform:translateX(-100%)}
+
+/* D01 揭開：選單在底層不動 */
+.k4e-reveal .k4-menu{z-index:1}
+.k4e-reveal.open .k4-push{transform:translateX(var(--mw))}
+/* D02 推開 */
+.k4e-push.open .k4-push{transform:translateX(var(--mw))}
+/* D03 同步滑入 */
+.k4e-along .k4-menu{z-index:1;transform:translateX(-50%)}
+.k4e-along.open .k4-push{transform:translateX(var(--mw))}.k4e-along.open .k4-menu{transform:none}
+/* D04 反向滑出 */
+.k4e-reverse .k4-menu{z-index:1;transform:translateX(50%)}.k4e-reverse .k4-menu::after{opacity:1}
+.k4e-reverse.open .k4-push{transform:translateX(var(--mw))}.k4e-reverse.open .k4-menu{transform:none}.k4e-reverse.open .k4-menu::after{opacity:0}
+/* D05 旋轉推開 */
+.k4e-rotPush{perspective:60em}
+.k4e-rotPush .k4-push{transform-origin:0 50%}
+.k4e-rotPush .k4-push .k4-menu{transform-origin:100% 50%}
+.k4e-rotPush.open .k4-push{transform:translateX(var(--mw)) rotateY(-15deg)}
+.k4e-rotPush.open .k4-push .k4-menu{transform:translateX(-100%) rotateY(15deg)}
+/* D06／D07 3D 轉入／轉出 */
+.k4e-rotIn,.k4e-rotOut,.k4e-delayed,.k4e-scaleUp,.k4e-fall{perspective-origin:0 50%}
+.k4e-rotIn .k4-push .k4-menu,.k4e-rotOut .k4-push .k4-menu{transform-origin:100% 50%}
+.k4e-rotIn .k4-push .k4-menu{transform:translateX(-100%) rotateY(-90deg)}
+.k4e-rotOut .k4-push .k4-menu{transform:translateX(-100%) rotateY(90deg)}
+.k4e-rotIn .k4-menu::after{opacity:1}
+.k4e-rotIn.open .k4-push,.k4e-rotOut.open .k4-push{transform:translateX(var(--mw))}
+.k4e-rotIn.open .k4-push .k4-menu,.k4e-rotOut.open .k4-push .k4-menu{transform:translateX(-100%) rotateY(0)}
+.k4e-rotIn.open .k4-menu::after{opacity:0}
+/* D08 頁面縮退 */
+.k4e-scaleDown .k4-menu{transform:translateX(-100%)}
+.k4e-scaleDown.open .k4-menu{transform:none}
+.k4e-scaleDown.open .k4-push{transform:translateZ(-12em)}
+/* D09 選單放大 */
+.k4e-scaleUp .k4-menu{z-index:1;transform:translateZ(-12em)}.k4e-scaleUp .k4-menu::after{opacity:1}
+.k4e-scaleUp.open .k4-push{transform:translateX(var(--mw))}.k4e-scaleUp.open .k4-menu{transform:none}.k4e-scaleUp.open .k4-menu::after{opacity:0}
+/* D10 縮退旋轉 */
+.k4e-scaleRot .k4-menu{transform:translateX(-100%)}
+.k4e-scaleRot.open .k4-menu{transform:none}
+.k4e-scaleRot.open .k4-push{transform:translate3d(4em,0,-24em) rotateY(-20deg)}
+/* D11 開門 */
+.k4e-door .k4-push{transform-origin:100% 50%}
+.k4e-door .k4-menu{transform:translateX(-100%)}
+.k4e-door.open .k4-menu{transform:none}
+.k4e-door.open .k4-push{transform:rotateY(-10deg)}
+/* D12 從上落下 */
+.k4e-fall .k4-menu{z-index:1;transform:translateY(-100%);transition-timing-function:ease-in-out}.k4e-fall .k4-menu::after{opacity:1}
+.k4e-fall.open .k4-push{transform:translateX(var(--mw))}.k4e-fall.open .k4-menu{transform:none}.k4e-fall.open .k4-menu::after{opacity:0}
+/* D13 延遲 3D 翻開 */
+.k4e-delayed .k4-push .k4-menu{transform-origin:0 50%;transform:translateX(-100%) rotateY(90deg);transition:transform var(--t) ease-in-out}
+.k4e-delayed.open .k4-push{transform:translateX(var(--mw))}
+.k4e-delayed.open .k4-push .k4-menu{transform:translateX(-100%) rotateY(0);transition-delay:.1s}

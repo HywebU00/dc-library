@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#ffffff"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="44" font-size="18" font-weight="800" fill="#111">SVG Repo</text><text x="760" y="44" text-anchor="end" font-size="12" fill="#555">Collections  Vectors  Upload</text>
+<text x="400" y="110" text-anchor="middle" font-size="30" font-weight="800" fill="#111">500.000+ Open-licensed SVG</text><text x="400" y="144" text-anchor="middle" font-size="30" font-weight="800" fill="#111">Vector and Icons</text>
+<rect x="190" y="166" width="420" height="40" rx="8" fill="#f2f2f2"/><text x="212" y="191" font-size="13" fill="#999">Search…</text><text x="588" y="191" text-anchor="end" font-size="12" fill="#bbb">⌘ + K</text>
+<g font-size="11" fill="#555"><text x="160" y="236">Monocolor  ·  Multicolor  ·  Duotone  ·  Outlined  ·  Filled  ·  Glyph  ·  Rounded  ·  Sharp</text></g></g>
+<g fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="270" width="140" height="180" rx="12" stroke="#e5e5e5" stroke-width="2"/><path d="M110 340 h60 M140 310 v60"/><circle cx="140" cy="340" r="36"/>
+<rect x="230" y="270" width="140" height="180" rx="12" stroke="#e5e5e5" stroke-width="2"/><path d="M265 380 l35 -60 l35 60 z"/>
+<rect x="390" y="270" width="140" height="180" rx="12" stroke="#e5e5e5" stroke-width="2"/><path d="M425 315 h70 v60 h-70 z M425 335 h70"/>
+<rect x="550" y="270" width="140" height="180" rx="12" stroke="#e5e5e5" stroke-width="2"/><path d="M620 312 l10 22 l24 3 l-18 16 l5 24 l-21 -12 l-21 12 l5 -24 l-18 -16 l24 -3 z" fill="#ffd34d"/></g>
+<g font-family="Helvetica" font-size="11" fill="#777" text-anchor="middle"><text x="140" y="432">Interface</text><text x="300" y="432">Shapes</text><text x="460" y="432">Browser</text><text x="620" y="432">Star</text></g></svg>

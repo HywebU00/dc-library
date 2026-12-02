@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#7cf0d0"/><stop offset=".5" stop-color="#8a7dff"/><stop offset="1" stop-color="#ff7ab8"/></linearGradient>
+<pattern id="d" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" fill="#ffcf4a"/></pattern></defs>
+<rect width="800" height="500" fill="#0e0e10"/>
+<g font-family="Menlo, Consolas, monospace" fill="#8d8d96" font-size="12" letter-spacing="2"><text x="32" y="38">CSS TEXT EFFECTS · COLORION TOOLS</text><text x="32" y="64" fill="#e9e9ee" font-size="11">PURE CSS · COPY &amp; PASTE · MIT</text></g>
+<text x="32" y="120" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#f2f2f5">123 CSS text effects</text>
+<text x="32" y="158" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#8d8d96">&amp; animations, free to copy.</text>
+<g font-family="Helvetica, Arial, sans-serif" font-weight="900" text-anchor="middle">
+<rect x="32" y="190" width="236" height="130" rx="10" fill="#17171b" stroke="#26262c"/><text x="150" y="272" font-size="46" fill="url(#a)">Aurora</text>
+<rect x="282" y="190" width="236" height="130" rx="10" fill="#17171b" stroke="#26262c"/><text x="404" y="272" font-size="46" fill="#ff2a4f" opacity=".9">GLITCH</text><text x="398" y="272" font-size="46" fill="#19e3ff" opacity=".8">GLITCH</text><text x="401" y="272" font-size="46" fill="#fff">GLITCH</text>
+<rect x="532" y="190" width="236" height="130" rx="10" fill="#17171b" stroke="#26262c"/><text x="650" y="272" font-size="46" fill="none" stroke="#41ff7a" stroke-width="1.5" style="filter:drop-shadow(0 0 6px #41ff7a)">NEON</text>
+<rect x="32" y="334" width="236" height="130" rx="10" fill="#f3efe4"/><text x="150" y="416" font-size="48" fill="url(#d)">POP!</text>
+<rect x="282" y="334" width="236" height="130" rx="10" fill="#17171b" stroke="#26262c"/><g font-family="Menlo, monospace" font-size="34" fill="#f2f2f5"><rect x="318" y="372" width="36" height="52" rx="4" fill="#26262c"/><text x="336" y="410">0</text><rect x="360" y="372" width="36" height="52" rx="4" fill="#26262c"/><text x="378" y="410">9</text><rect x="402" y="372" width="36" height="52" rx="4" fill="#26262c"/><text x="420" y="410">3</text><rect x="444" y="372" width="36" height="52" rx="4" fill="#26262c"/><text x="462" y="410">0</text></g>
+<rect x="532" y="334" width="236" height="130" rx="10" fill="#17171b" stroke="#26262c"/><text x="650" y="416" font-size="46" fill="#cfc8ff" style="font-family:Georgia,serif">Glass</text>
+</g>
+</svg>

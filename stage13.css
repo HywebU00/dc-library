@@ -1,0 +1,349 @@
+/* 第十二批（2026-11-02）：AI 狀態 A、表單回饋 F、文字效果 E。前綴 k3- */
+@property --k3s{syntax:'<percentage>';inherits:false;initial-value:50%}
+.k3-defs{position:absolute;width:0;height:0;overflow:hidden}
+.k3-h{font-weight:800;font-size:1.15em;margin-bottom:.6em}
+.k3-note{font-size:.8em;color:color-mix(in srgb,var(--fg) 55%,transparent);margin-top:.7em}
+.k3-ck{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.k3-ck path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s .1s ease-out}
+.k3-card{position:absolute;inset:1.4em 4em;background:var(--bg);border:1px solid var(--line);border-radius:.8em;padding:1.1em 1.3em;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.k3-li{display:flex;align-items:center;gap:.8em;padding:.8em 1em;border:1px solid var(--line);border-radius:.7em;background:var(--bg);margin-bottom:.9em}
+.k3-li .ic{width:2.2em;height:2.2em;border-radius:.5em;background:color-mix(in srgb,var(--accent) 22%,var(--bg));flex:none}
+.k3-li>div:nth-child(2){flex:1;min-width:0}
+
+/* A01 / A02 對話 */
+.k3-chat{position:absolute;inset:1.2em 2.4em;display:flex;flex-direction:column;gap:.7em;font-size:1.05em}
+.k3-b{max-width:76%;padding:.6em .9em;border-radius:1em;line-height:1.5}
+.k3-b.me{align-self:flex-end;background:var(--accent);color:var(--bg);border-bottom-right-radius:.25em}
+.k3-b.ai{align-self:flex-start;background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:.25em;min-height:2.6em}
+.k3-tk{display:inline;animation:k3-tk .22s ease-out both}
+@keyframes k3-tk{from{opacity:0;filter:blur(4px)}}
+.k3-caret{display:inline-block;width:2px;height:1.05em;vertical-align:-.15em;margin-left:2px;background:var(--accent);opacity:0}
+.k3-b.ai.gen .k3-caret{animation:k3-caret 1s ease-in-out infinite}
+.k3-b.ai.fin .k3-caret{opacity:0;transition:opacity .2s}
+@keyframes k3-caret{0%,100%{opacity:1}50%{opacity:.15}}
+.k3-done{align-self:flex-start;font-size:.8em;color:color-mix(in srgb,var(--fg) 60%,transparent);opacity:0;transform:translateY(.3em);transition:.25s}
+.k3-done b{color:var(--accent);border:1px solid var(--line);border-radius:.4em;padding:.1em .5em;margin-left:.2em}
+.k3-done.on{opacity:1;transform:none}
+.k3-pop{opacity:0;transform:translateY(.4em) scale(.92);transition:opacity .2s,transform .25s cubic-bezier(.2,.9,.3,1.2)}
+.k3-pop.in{opacity:1;transform:none}
+.k3-dots{display:flex;gap:.35em;align-items:center;min-height:0!important;padding:.85em 1em}
+.k3-dots i{width:.55em;height:.55em;border-radius:50%;background:color-mix(in srgb,var(--fg) 55%,transparent);animation:k3-dot 1.2s ease-in-out infinite}
+.k3-dots i:nth-child(2){animation-delay:.15s}.k3-dots i:nth-child(3){animation-delay:.3s}
+@keyframes k3-dot{0%,60%,100%{transform:none;opacity:.4}30%{transform:translateY(-.35em);opacity:1}}
+.k3-dots.out{display:none}
+
+/* A03 信心收斂 */
+.k3-conf .k3-row{display:flex;align-items:center;gap:.7em;margin-bottom:.8em;font-size:.9em}
+.k3-conf .k3-bar{flex:1;height:.6em;border-radius:1em;background:var(--soft);overflow:hidden}
+.k3-conf .k3-bar i{display:block;height:100%;width:40%;border-radius:1em;background:#e8a23a}
+.k3-conf .v{width:2.6em;text-align:right;font-variant-numeric:tabular-nums}
+.k3-conf .lv{font-style:normal;font-size:.85em;padding:.1em .5em;border-radius:1em;background:var(--soft);min-width:3.6em;text-align:center}
+.k3-conf.done .k3-bar i{background:#2f9e62;transition:background .3s}
+.k3-conf.done .lv{background:#2f9e62;color:#fff}
+.k3-src{display:inline-block;margin-top:.5em;font-size:.8em;font-weight:700;color:#2f9e62;border:1px solid #2f9e62;border-radius:1em;padding:.15em .7em;opacity:0;transform:scale(.8)}
+.k3-conf.done .k3-src{opacity:1;transform:none;transition:.3s cubic-bezier(.2,.9,.3,1.3)}
+
+/* A04 轉接 */
+.k3-ho{position:absolute;inset:0}
+.k3-ho .k3-st{position:absolute;top:1.3em;left:0;right:0;text-align:center;font-weight:800;font-size:1.1em}
+.k3-ho .k3-st .nw{animation:k3-fadeup .35s ease-out both;color:#2f9e62}
+@keyframes k3-fadeup{from{opacity:0;transform:translateY(.4em)}}
+.k3-ho .av{position:absolute;top:5.2em;width:4.6em;height:4.6em;border-radius:50%;display:grid;place-items:center;font-weight:900;transition:transform .4s cubic-bezier(.2,.9,.3,1.3),opacity .4s,box-shadow .4s}
+.k3-ho .av.ai{left:5em;background:var(--accent);color:var(--bg)}
+.k3-ho .av.hu{right:5em;background:var(--panel);border:2px solid var(--line)}
+.k3-ho.go .av.ai{transform:scale(.85);opacity:.45}
+.k3-ho.got .av.hu{transform:scale(1.05);border-color:#2f9e62;box-shadow:0 0 0 .5em color-mix(in srgb,#2f9e62 25%,transparent)}
+.k3-ho .mv{position:absolute;left:7.2em;top:6.6em}
+.k3-ho .k3doc{padding:.35em .6em;border-radius:.4em;background:var(--bg);border:1px solid var(--line);box-shadow:0 3px 10px rgba(0,0,0,.15);font-size:.8em;white-space:nowrap;opacity:0}
+.k3-ho.go .mv{animation:k3-hox .9s cubic-bezier(.5,0,.2,1) forwards}
+.k3-ho.go .my{animation:k3-hoy .9s cubic-bezier(.3,0,.6,1) forwards}
+.k3-ho.go .doc{animation:k3-hod .9s forwards}
+@keyframes k3-hox{to{transform:translateX(15.4em)}}
+@keyframes k3-hoy{50%{transform:translateY(-4em)}100%{transform:none}}
+@keyframes k3-hod{0%{opacity:0}15%,85%{opacity:1}100%{opacity:0}}
+.k3-ho .k3-sub{position:absolute;bottom:1.4em;left:0;right:0;text-align:center;font-size:.85em;color:color-mix(in srgb,var(--fg) 55%,transparent)}
+
+/* A05 部分成功 */
+.k3-pm{position:absolute;inset:1.2em 3em}
+.k3-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:.5em}
+.k3-cell{position:relative;aspect-ratio:1.5;border-radius:.45em;background:var(--soft);display:grid;place-items:center;font-weight:900;color:#fff}
+.k3-cell .sp{width:1.1em;height:1.1em;border-radius:50%;border:2px solid color-mix(in srgb,var(--fg) 30%,transparent);border-top-color:transparent;animation:k3-spin .8s linear infinite}
+.k3-cell b{display:none}
+.k3-cell.ok{background:#2f9e62;animation:k3-cellpop .3s ease-out}.k3-cell.ok .ok{display:block}
+.k3-cell.bad{background:#e0782f;animation:k3-cellpop .3s ease-out}.k3-cell.bad .bad{display:block}
+.k3-cell.ok .sp,.k3-cell.bad .sp{display:none}
+@keyframes k3-cellpop{0%{transform:scale(.7)}60%{transform:scale(1.1)}100%{transform:none}}
+@keyframes k3-spin{to{transform:rotate(1turn)}}
+.k3-sum{display:flex;align-items:center;justify-content:space-between;margin-top:.9em;opacity:0;transform:translateY(.4em);transition:.3s}
+.k3-sum em{font-style:normal;color:#c25d14;font-weight:800}
+.k3-pm.fin .k3-sum{opacity:1;transform:none}
+
+/* A06 重試 */
+.k3-rt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9em}
+.k3-rt .rg{position:relative;width:6em;height:6em;display:grid;place-items:center}
+.k3-rt svg{position:absolute;inset:0;transform:rotate(-90deg);fill:none;stroke-width:3}
+.k3-rt .tr{stroke:var(--soft)}
+.k3-rt .cd{stroke:#e0782f;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.k3-rt .orb{position:absolute;inset:0;opacity:0}
+.k3-rt .orb i{position:absolute;left:50%;top:-.05em;width:.7em;height:.7em;margin-left:-.35em;border-radius:50%;background:var(--accent);box-shadow:0 0 .5em var(--accent)}
+.k3-rt.run .orb{opacity:1;animation:k3-spin 1s linear infinite}
+.k3-rt .core{width:3.6em;height:3.6em;border-radius:50%;display:grid;place-items:center;background:var(--panel);font-weight:900;transition:background .3s,color .3s}
+.k3-rt .k3-ck{position:absolute;width:2.6em;height:2.6em;color:#fff;opacity:0}
+.k3-rt.fail .core{background:#e0782f;color:#fff;animation:k3-shake .3s}
+.k3-rt.fail .cd{opacity:1;animation:k3-cd var(--cd) linear forwards}
+@keyframes k3-cd{from{stroke-dashoffset:0}to{stroke-dashoffset:1}}
+@keyframes k3-shake{0%,100%{transform:none}20%,60%{transform:translateX(-.2em)}40%,80%{transform:translateX(.2em)}}
+.k3-rt.ok .tr{stroke:#2f9e62}
+.k3-rt.ok .core{background:#2f9e62;color:transparent}
+.k3-rt.ok .k3-ck{opacity:1}.k3-rt.ok .k3-ck path{stroke-dashoffset:0}
+.k3-rt .msg{font-weight:700}
+
+/* A07 冷卻 */
+.k3-cool{position:absolute;inset:1.4em 4em;display:flex;flex-direction:column;gap:.8em}
+.k3-in{padding:.8em 1em;border:1px solid var(--line);border-radius:.6em;background:var(--panel)}
+.k3-cbtn{align-self:flex-end;display:inline-flex;align-items:center;gap:.5em;padding:.6em 1.4em;border-radius:.6em;background:var(--accent);color:var(--bg);font-weight:800;transition:background .3s,color .3s}
+.k3-cbtn svg{width:0;height:1.2em;transform:rotate(-90deg);fill:none;stroke-width:3;stroke:currentColor;transition:width .2s}
+.k3-cbtn circle{stroke-dasharray:1;stroke-dashoffset:0}
+.k3-cbtn.cool{background:var(--soft);color:color-mix(in srgb,var(--fg) 60%,transparent)}
+.k3-cbtn.cool svg{width:1.2em}
+.k3-cbtn.cool circle{animation:k3-cd var(--cd) linear forwards}
+.k3-cbtn.back{animation:k3-bump .35s ease-out}
+@keyframes k3-bump{50%{transform:scale(1.06)}}
+.k3-cool .k3-note{align-self:flex-end;margin:0}
+
+/* A08 樂觀更新 */
+.k3-rb{position:absolute;inset:1.4em 3em}
+.k3-star{display:flex;align-items:center;gap:.4em;font-weight:800}
+.k3-star .st{font-size:1.5em;color:var(--soft);-webkit-text-stroke:1px color-mix(in srgb,var(--fg) 40%,transparent);transition:color .3s}
+.k3-star .cnt{display:block;height:1.3em;overflow:hidden;line-height:1.3em}
+.k3-star .cnt i{display:block;font-style:normal;transition:transform .3s}
+.k3-star.on .st{color:var(--accent);-webkit-text-stroke:0;animation:k3-starpop .3s}
+.k3-star.on .cnt i{transform:translateY(-100%)}
+.k3-star.rb .st{transition:color .45s}
+@keyframes k3-starpop{50%{transform:scale(1.3)}}
+.k3-toast1{position:absolute;left:50%;bottom:-.2em;transform:translate(-50%,120%);display:flex;gap:1.2em;padding:.6em 1.1em;border-radius:.6em;background:#2b2b30;color:#fff;font-size:.9em;transition:transform .3s cubic-bezier(.2,.9,.3,1);white-space:nowrap}
+.k3-toast1 b{color:#ffc46b}
+.k3-toast1.in{transform:translate(-50%,-.6em)}
+
+/* F01 驗證碼 */
+.k3-otp{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.k3-boxes{display:flex;gap:.5em}
+.k3-box{position:relative;width:2.6em;height:3.2em;border-radius:.5em;border:1.5px solid var(--line);background:var(--bg);display:grid;place-items:center;font-size:1.2em;font-weight:900;transition:border-color .2s,box-shadow .2s}
+.k3-box.f{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.k3-box b{animation:k3-cellpop .25s ease-out}
+.k3-box .k3-ck{position:absolute;right:-.35em;top:-.35em;width:1em;height:1em;padding:.12em;border-radius:50%;background:#2f9e62;color:#fff;opacity:0}
+.k3-otp.ok .k3-box{border-color:#2f9e62;transition-delay:calc(var(--i)*.05s)}
+.k3-otp.ok .k3-box .k3-ck{opacity:1;transition:opacity .2s calc(var(--i)*.05s)}.k3-otp.ok .k3-box .k3-ck path{stroke-dashoffset:0}
+
+/* F02 複製 */
+.k3-cpw{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.5em;padding:0 2em}
+.k3-url{flex:1;max-width:19em;padding:.7em .9em;border:1px solid var(--line);border-radius:.5em;background:var(--panel);font-family:var(--font-mono);font-size:.85em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k3-cpb{display:inline-flex;align-items:center;gap:.4em;padding:.65em 1em;border-radius:.5em;background:var(--accent);color:var(--bg);font-weight:800;transition:background .25s}
+.k3-cpb .ics{position:relative;width:1.1em;height:1.1em}
+.k3-cpb svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .2s,opacity .2s}
+.k3-cpb .k3-ck{opacity:0;transform:scale(1.2)}
+.k3-cpb .lb{display:grid}.k3-cpb .lb i{grid-area:1/1;font-style:normal;transition:opacity .2s,transform .2s}.k3-cpb .lb i+i{opacity:0;transform:translateY(.5em)}
+.k3-cpb.done{background:#2f9e62}
+.k3-cpb.done .k3-cp{opacity:0;transform:scale(.6)}.k3-cpb.done .k3-ck{opacity:1;transform:none}.k3-cpb.done .k3-ck path{stroke-dashoffset:0}
+.k3-cpb.done .lb i:first-child{opacity:0;transform:translateY(-.5em)}.k3-cpb.done .lb i+i{opacity:1;transform:none}
+
+/* F03 送出 */
+.k3-sf{position:absolute;inset:1.4em 5em}
+.k3-sbw{display:flex;justify-content:center;margin-top:1.1em;min-height:2.8em}
+.k3-sb{position:relative;width:10em;height:2.8em;border-radius:1.4em;background:var(--accent);color:var(--bg);font-weight:800;display:grid;place-items:center;overflow:hidden;transition:width .3s cubic-bezier(.4,0,.2,1),background .3s}
+.k3-sb>*{grid-area:1/1;transition:opacity .2s}
+.k3-sb .spin{width:1.3em;height:1.3em;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;opacity:0;animation:k3-spin .8s linear infinite}
+.k3-sb .k3-ck,.k3-sb .lb2{opacity:0}
+.k3-sb .k3-ck{width:1.4em;height:1.4em}
+.k3-sb.load,.k3-sb.ok{width:2.8em}
+.k3-sb.load .lb,.k3-sb.ok .lb{opacity:0}
+.k3-sb.load .spin{opacity:1}
+.k3-sb.ok{background:#2f9e62}.k3-sb.ok .k3-ck{opacity:1}.k3-sb.ok .k3-ck path{stroke-dashoffset:0}
+.k3-sb.ok.wide{width:10em}.k3-sb.ok.wide .k3-ck{opacity:0}.k3-sb.ok.wide .lb2{opacity:1;transition-delay:.15s}
+
+/* F04 通知堆疊 */
+.k3-ts{position:absolute;right:1.2em;bottom:1.2em;width:13em;height:2.6em;z-index:3}
+.k3-toast{position:absolute;inset:0;display:flex;align-items:center;gap:.5em;padding:0 .8em;border-radius:.6em;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 16px rgba(0,0,0,.14);font-size:.9em;transform:translateY(130%);opacity:0;transition:transform .35s cubic-bezier(.2,.9,.3,1),opacity .3s;z-index:calc(10 - var(--k))}
+.k3-toast i{font-style:normal;width:1.4em;height:1.4em;border-radius:50%;display:grid;place-items:center;background:#2f9e62;color:#fff;font-size:.8em}
+.k3-toast span{flex:1}.k3-toast b{opacity:.4}
+.k3-toast.in{transform:translateY(calc(var(--k)*-.6em)) scale(calc(1 - var(--k)*.06));opacity:calc(1 - var(--k)*.25)}
+.k3-ts.open .k3-toast.in{transform:translateY(calc(var(--k)*-118%));opacity:1}
+
+/* F05 焦點接力 */
+.k3-ff{position:absolute;inset:1em 6em;display:flex;flex-direction:column;gap:.45em;font-size:.85em}
+.k3-ff label{display:flex;flex-direction:column;gap:.2em;font-weight:700}
+.k3-fld{height:2.2em;border:1px solid var(--line);border-radius:.45em;background:var(--bg);font-weight:500;padding:.45em .7em;transition:border-color .2s}
+.k3-fld.s{width:55%}.k3-fld.m{width:72%}.k3-fld.l{width:100%;height:3.2em}
+.k3-fld.f{border-color:var(--accent)}
+.k3-ring{position:absolute;left:0;top:0;width:0;height:0;border-radius:.55em;box-shadow:0 0 0 2px var(--accent),0 0 0 6px color-mix(in srgb,var(--accent) 22%,transparent);opacity:0;pointer-events:none;transition:left .3s cubic-bezier(.3,1.3,.5,1),top .3s cubic-bezier(.3,1.3,.5,1),width .3s cubic-bezier(.3,1.3,.5,1),height .3s cubic-bezier(.3,1.3,.5,1),opacity .2s}
+
+/* F06 延遲提示 */
+.k3-tbar{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);display:flex;gap:1.6em}
+.k3-tb{position:relative;width:3em;height:3em;border-radius:.7em;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font-weight:900}
+.k3-tip{position:absolute;bottom:calc(100% + .6em);left:50%;transform:translate(-50%,.3em);padding:.35em .7em;border-radius:.4em;background:#2b2b30;color:#fff;font-size:.8em;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .15s,transform .15s;pointer-events:none}
+.k3-tip::after{content:'';position:absolute;top:100%;left:50%;margin-left:-.35em;border:.35em solid transparent;border-top-color:#2b2b30}
+.k3-tip.on{opacity:1;transform:translate(-50%,0)}
+.k3-dl{position:absolute;bottom:1.2em;left:0;right:0;text-align:center;font-size:.8em;color:color-mix(in srgb,var(--fg) 50%,transparent)}
+
+/* F07 勾選 */
+.k3-cl{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:.9em;padding:0 7em}
+.k3-cr{display:flex;align-items:center;gap:.7em;font-weight:600}
+.k3-cb{position:relative;width:1.5em;height:1.5em;border-radius:.35em;border:2px solid color-mix(in srgb,var(--fg) 40%,transparent);flex:none;display:grid;place-items:center;color:#fff;overflow:hidden}
+.k3-cb::before{content:'';position:absolute;inset:0;background:var(--accent);transform:scale(0);border-radius:.2em;transition:transform .18s ease-out}
+.k3-cb .k3-ck{position:relative;width:1.1em;height:1.1em}
+.k3-cr.on .k3-cb{border-color:var(--accent)}.k3-cr.on .k3-cb::before{transform:none}.k3-cr.on .k3-ck path{stroke-dashoffset:0;transition:stroke-dashoffset .25s .1s ease-out}
+
+/* F08 狀態標籤 */
+.k3-sp{position:absolute;inset:1.6em 3em}
+.k3-pill{position:relative;display:flex;align-items:center;gap:.4em;height:1.9em;padding:0 .8em;border-radius:1em;font-size:.85em;font-weight:800;overflow:hidden;white-space:nowrap;background:var(--soft);color:color-mix(in srgb,var(--fg) 70%,transparent);transition:width .3s cubic-bezier(.2,.9,.3,1),background .3s,color .3s;flex:none}
+.k3-pill .dot{width:.6em;height:.6em;border-radius:50%;background:currentColor;display:grid;place-items:center;flex:none;transition:.3s}
+.k3-pill .dot .k3-ck{width:.7em;height:.7em;color:#fff;opacity:0}
+.k3-pill .lb{position:relative;display:grid;height:1.3em;overflow:hidden}
+.k3-pill .lb i{grid-area:1/1;font-style:normal;line-height:1.3em;transition:transform .3s,opacity .3s}
+.k3-pill .lb i.enter{transform:translateY(100%);opacity:0}
+.k3-pill .lb i.out{transform:translateY(-100%);opacity:0}
+.k3-pill .ms{position:absolute;visibility:hidden;white-space:nowrap}
+.k3-pill.rev{background:#fff1cc;color:#8a5a00}.k3-pill.rev .dot{animation:k3-breath 1.6s ease-in-out infinite}
+.k3-pill.ok{background:#d9f2e3;color:#1e7a47}.k3-pill.ok .dot{width:1em;height:1em;background:#2f9e62}.k3-pill.ok .dot .k3-ck{opacity:1}.k3-pill.ok .dot .k3-ck path{stroke-dashoffset:0}
+@keyframes k3-breath{50%{box-shadow:0 0 0 .3em color-mix(in srgb,currentColor 25%,transparent)}}
+
+/* ===== 文字效果 E ===== */
+.k3-t{position:relative;font-size:2.4em;font-weight:900;line-height:1.2;white-space:nowrap;letter-spacing:.02em}
+.k3-t .c,.k3-t .w{display:inline-block;position:relative}
+.k3-t .w+.w{margin-left:.25em}
+.k3-svgt{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.k3-svgt text{font-size:2.4em;font-weight:900;font-family:var(--font-ui)}
+.k3-stack{display:grid;place-items:center}.k3-stack>*{grid-area:1/1}
+
+/* E01 手繪圈註 */
+.k3-an .k3-t{font-size:2.2em}
+.k3-an svg{position:absolute;pointer-events:none;overflow:visible}
+.k3-an path{fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.k3-an .circ svg{left:-.3em;right:-.3em;top:-.25em;bottom:-.2em;width:calc(100% + .6em);height:calc(100% + .45em)}
+.k3-an .und svg{left:0;width:100%;bottom:-.12em;height:.22em}
+.k3-an .circ path{animation:k3-draw var(--dur) both}
+.k3-an .und path{animation:k3-draw2 var(--dur) both}
+.k3-an .circ{color:var(--accent)}
+@keyframes k3-draw{0%,8%{stroke-dashoffset:1;opacity:1}28%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes k3-draw2{0%,22%{stroke-dashoffset:1;opacity:1}36%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+
+/* E02 塗黑揭示 */
+.k3-rd .k3-t{font-size:2.2em}
+.k3-rd .w::after{content:'';position:absolute;left:-.05em;right:-.05em;top:.12em;bottom:.08em;background:var(--fg);transform-origin:right;animation:k3-rd var(--dur) calc(var(--i)*.18s) both}
+@keyframes k3-rd{0%,10%{transform:scaleX(1)}24%,80%{transform:scaleX(0)}94%,100%{transform:scaleX(1);transform-origin:left}}
+
+/* E03 掃描重點 */
+.k3-sc .wrap{position:relative;padding:.1em .2em;overflow:hidden}
+.k3-sc .k3-t{background:linear-gradient(90deg,var(--fg2) 0 38%,var(--accent) 46% 54%,var(--fg2) 62% 100%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:k3-scan var(--dur) ease-in-out infinite}
+.k3-sc .ln{position:absolute;top:0;bottom:0;left:-50%;width:2px;background:var(--accent);box-shadow:0 0 .6em var(--accent);animation:k3-scanl var(--dur) ease-in-out infinite}
+@keyframes k3-scan{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes k3-scanl{from{left:-50%}to{left:150%}}
+
+/* E04 文字載入 */
+.k3-tl .wrap{position:relative;padding-bottom:.6em}
+.k3-tl .k3-t{font-size:2em;font-weight:700}
+.k3-tl .c{animation:k3-tl var(--dur) calc(var(--i)*.1s) ease-in-out infinite;opacity:.25}
+.k3-tl .c.d{color:var(--accent)}
+@keyframes k3-tl{0%,100%{opacity:.25}35%{opacity:1}}
+.k3-tl .bar{position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--soft,color-mix(in srgb,var(--fg) 12%,transparent));overflow:hidden}
+.k3-tl .bar::after{content:'';position:absolute;inset:0 auto 0 0;width:33%;background:var(--accent);animation:k3-tlb 1.6s ease-in-out infinite alternate}
+@keyframes k3-tlb{to{transform:translateX(200%)}}
+
+/* E05 溫和浮現 */
+.k3-gn .k3-t{font-size:2.2em;font-weight:700}
+.k3-gn .c{animation:k3-gn var(--dur) calc(var(--i)*.05s) cubic-bezier(.2,.7,.2,1) both}
+@keyframes k3-gn{0%{opacity:0;transform:translateY(.25em);filter:blur(6px)}25%,88%{opacity:1;transform:none;filter:blur(0)}100%{opacity:0;filter:blur(3px)}}
+
+/* E06 漸層描邊 */
+.k3-gs text{fill:transparent;stroke-width:1.6;stroke-dasharray:420;stroke-dashoffset:420;animation:k3-gsd 1.4s .1s ease-out forwards;letter-spacing:.04em}
+@keyframes k3-gsd{to{stroke-dashoffset:0}}
+
+/* E07 凸版 */
+.k3-lp{background:repeating-linear-gradient(8deg,transparent 0 3px,rgba(120,100,70,.035) 3px 4px),var(--bg)}
+.k3-lp .k3-t{color:color-mix(in srgb,var(--accent) 72%,var(--bg));font-family:Georgia,"Noto Serif TC",serif;text-shadow:0 1px 0 rgba(255,255,255,.55),0 -1px 0 rgba(0,0,0,.28);animation:k3-press var(--dur) both}
+@keyframes k3-press{0%{transform:scale(1.05);text-shadow:0 0 0 transparent,0 0 0 transparent;opacity:0}12%{opacity:1}22%,100%{transform:none;text-shadow:0 1px 0 rgba(255,255,255,.55),0 -1px 0 rgba(0,0,0,.28)}}
+
+/* E08 標籤機 */
+.k3-lb .k3tape{position:relative;padding:.35em 1.1em;background:var(--accent);clip-path:polygon(0 0,100% 0,97% 20%,100% 40%,97% 60%,100% 80%,97% 100%,0 100%,3% 80%,0 60%,3% 40%,0 20%);box-shadow:inset 0 -.15em 0 rgba(0,0,0,.18);animation:k3-feed calc(var(--n)*.12s) steps(var(--n)) both}
+.k3-lb .k3-t{font-size:2em;font-family:var(--font-mono);color:#fff;letter-spacing:.14em;text-shadow:0 1px 0 rgba(0,0,0,.35),0 -1px 0 rgba(255,255,255,.35)}
+.k3-lb .c{animation:k3-punch .14s calc(var(--i)*.12s + .1s) ease-out both}
+@keyframes k3-punch{from{opacity:0;transform:scale(1.3)}}
+@keyframes k3-feed{from{transform:translateX(calc(var(--n)*.35em))}}
+
+/* E09 孔版 */
+.k3-ri .k3-t{font-size:2.4em;letter-spacing:.01em}
+.k3-ri .pk{color:#ff48b0}
+.k3-ri .ac{color:var(--accent);mix-blend-mode:multiply;animation:k3-mis var(--dur) steps(1) infinite}
+@keyframes k3-mis{0%{transform:translate(.04em,.03em)}33%{transform:translate(-.03em,.045em)}66%{transform:translate(.025em,-.03em)}}
+
+/* E10 網點字 */
+.k3-ht .k3-t{font-size:2.6em;letter-spacing:.02em;background:radial-gradient(circle,var(--accent) 46%,transparent 50%) 0 0/.12em .12em;-webkit-background-clip:text;background-clip:text;color:transparent;animation:k3-ht var(--dur) ease-in-out infinite alternate}
+@keyframes k3-ht{from{background-size:.09em .09em;background-position:0 0}to{background-size:.15em .15em;background-position:.5em .3em}}
+
+/* E11 顆粒漸層 */
+.k3-gr .k3-t{font-size:2.4em;background:linear-gradient(90deg,var(--accent),#9b7dff,#ff8a4c,var(--accent)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:k3-flow var(--dur) linear infinite}
+@keyframes k3-flow{to{background-position:-200% 0}}
+
+/* E12 珍珠光 */
+.k3-ir .k3-t{font-size:2.6em;font-family:Georgia,"Noto Serif TC",serif;-webkit-background-clip:text;background-clip:text;color:transparent}
+.k3-ir .base{background:linear-gradient(115deg,#9fd8ff,#c9b5ff,#a8f0d8,#ffc8e6,#9fd8ff,#c9b5ff) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;animation:k3-flow2 var(--dur) linear infinite,k3-hue calc(var(--dur)*.7) ease-in-out infinite alternate}
+.k3-ir .sheen{background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.95) 50%,transparent 60%) 150% 0/250% 100%;-webkit-background-clip:text;background-clip:text;animation:k3-sheen var(--dur) ease-in-out infinite}
+@keyframes k3-flow2{to{background-position:-300% 0}}
+@keyframes k3-hue{from{filter:hue-rotate(-20deg)}to{filter:hue-rotate(20deg)}}
+@keyframes k3-sheen{0%,55%{background-position:150% 0}75%,100%{background-position:-50% 0}}
+
+/* E13 玻璃字 */
+.k3-gl .bl{position:absolute;width:40%;aspect-ratio:1;border-radius:50%;filter:blur(1.2em);opacity:.8}
+.k3-gl .bl.a{background:var(--accent);left:12%;top:5%;animation:k3-drift var(--dur) ease-in-out infinite alternate}
+.k3-gl .bl.b{background:#ff7aa8;right:10%;bottom:-10%;animation:k3-drift calc(var(--dur)*1.3) ease-in-out infinite alternate-reverse}
+.k3-gl .bl.c{background:#3fd9ac;width:26%;left:45%;top:-12%;animation:k3-drift calc(var(--dur)*.8) ease-in-out infinite alternate}
+@keyframes k3-drift{to{transform:translate(3em,1.2em) scale(1.15)}}
+.k3-gl .k3-t{font-size:2.6em;color:rgba(255,255,255,.14);-webkit-text-stroke:1px rgba(255,255,255,.65);text-shadow:0 -1px 0 rgba(255,255,255,.6),0 .08em .3em rgba(0,0,0,.25);letter-spacing:.06em}
+
+/* E14 刺繡 */
+.k3-em{background:repeating-linear-gradient(45deg,transparent 0 3px,rgba(0,0,0,.035) 3px 4px),repeating-linear-gradient(-45deg,transparent 0 3px,rgba(0,0,0,.035) 3px 4px),var(--bg)}
+.k3-em text{font-size:2.4em;font-family:var(--font-ui)}
+.k3-em .patch{fill:var(--accent);stroke:var(--accent);stroke-width:7;stroke-linejoin:round;opacity:.9}
+.k3-em .ef{fill:color-mix(in srgb,var(--accent) 70%,#000)}
+.k3-em .thread{fill:none;stroke:#fff;stroke-width:1.4;stroke-dasharray:3 2;stroke-linecap:round}
+
+/* E15 粉筆 */
+.k3-ck2{background:radial-gradient(ellipse at 30% 30%,#2e4638,#1e2f25)}
+.k3-ck2 .wrap{position:relative}
+.k3-ck2 .k3-t{color:#efe9d8;font-weight:700;font-family:"Klee One","Noto Sans TC",cursive;animation:k3-write var(--dur) ease-in-out both}
+.k3-ck2 .ul{position:absolute;left:0;right:0;bottom:-.25em;height:.12em;border-radius:1em;background:#efe9d8;opacity:.8;transform-origin:left;animation:k3-ul var(--dur) both}
+@keyframes k3-write{0%{clip-path:inset(0 100% 0 0)}60%,100%{clip-path:inset(0 0 0 0)}}
+@keyframes k3-ul{0%,62%{transform:scaleX(0)}75%,100%{transform:none}}
+
+/* E16 極光 */
+.k3-au .k3-t{font-size:2.6em;letter-spacing:.04em;background:radial-gradient(40% 80% at 20% 50%,var(--accent),transparent 70%),radial-gradient(40% 80% at 60% 40%,#3fe0c5,transparent 70%),radial-gradient(40% 90% at 90% 60%,#a879ff,transparent 70%),#2a3b8f;background-size:200% 100%,180% 100%,220% 100%,100% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:k3-au var(--dur) ease-in-out infinite alternate}
+.k3-au .glow{filter:blur(.4em);opacity:.45}
+@keyframes k3-au{0%{background-position:0 0,100% 0,50% 0,0 0}50%{background-position:100% 0,0 0,0 0,0 0}100%{background-position:50% 0,60% 0,100% 0,0 0}}
+
+/* E17 終端機 */
+.k3-crt{background:#040805}
+.k3-crt .scr{position:relative;padding:1em 1.4em;width:88%;height:78%;border-radius:.6em;background:radial-gradient(ellipse at center,#0a1a0e,#030604);box-shadow:inset 0 0 2em rgba(0,0,0,.8);overflow:hidden;animation:k3-flick 2.4s ease-in-out infinite}
+.k3-crt .scr::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px);pointer-events:none}
+.k3-crt .k3-t{font-family:var(--font-mono);font-size:1.6em;font-weight:700;color:#41ff7a;text-shadow:0 0 .3em #41ff7a;white-space:pre}
+.k3-crt .pr{opacity:.7}
+.k3-crt .cur{display:inline-block;width:.55em;height:1em;vertical-align:-.12em;background:#41ff7a;box-shadow:0 0 .3em #41ff7a;animation:k3-blink 1s steps(1) infinite}
+.k3-crt .sub{margin-top:.7em;font-family:var(--font-mono);font-size:.7em;color:#41ff7a;opacity:.5}
+@keyframes k3-blink{50%{opacity:0}}
+@keyframes k3-flick{0%,100%{opacity:1}50%{opacity:.94}}
+
+/* E19 紅藍立體 */
+.k3-ag .k3-t{font-size:2.4em;color:var(--fg);letter-spacing:.03em}
+.k3-ag .k3-t::before,.k3-ag .k3-t::after{content:attr(data-t);position:absolute;inset:0;z-index:-1;mix-blend-mode:screen}
+.k3-ag .k3-t::before{color:#ff2a4f;animation:k3-agl var(--dur) ease-in-out infinite alternate}
+.k3-ag .k3-t::after{color:#19e3ff;animation:k3-agr var(--dur) ease-in-out infinite alternate}
+.k3-ag{isolation:isolate}
+@keyframes k3-agl{from{transform:translateX(-.03em)}to{transform:translateX(-.08em)}}
+@keyframes k3-agr{from{transform:translateX(.03em)}to{transform:translateX(.08em)}}
+
+/* E20 雙色調 */
+.k3-dt .k3-t{font-size:2.4em;letter-spacing:.03em}
+.k3-dt .main{background:linear-gradient(to bottom,var(--accent) var(--k3s),var(--fg) var(--k3s));-webkit-background-clip:text;background-clip:text;color:transparent;animation:k3-dt var(--dur) ease-in-out infinite alternate}
+.k3-dt .sh{color:color-mix(in srgb,var(--accent) 30%,transparent);transform:translate(.06em,.06em)}
+@keyframes k3-dt{from{--k3s:30%}to{--k3s:70%}}
+
+@media (prefers-reduced-motion:reduce){.k3-dots i,.k3-cell .sp,.k3-rt.run .orb,.k3-sb .spin{animation-duration:2.4s}}

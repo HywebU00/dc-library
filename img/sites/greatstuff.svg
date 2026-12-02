@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="#ffffff"/>
+<text x="24" y="30" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#555">GreatStuff.fyi</text>
+<text x="700" y="30" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#777">Submit · Sponsor</text>
+<text x="400" y="112" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="800"><tspan fill="#f2471c">Great Stuff</tspan><tspan fill="#151515"> curated for</tspan></text>
+<text x="400" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#151515">Creative Minds.</text>
+<rect x="290" y="190" width="170" height="26" rx="13" fill="#f3f3f3"/><text x="304" y="207" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#999">Subscribe Weekly</text>
+<rect x="466" y="190" width="44" height="26" rx="13" fill="#f2471c"/><text x="488" y="207" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#fff" font-weight="700">Sub ⏎</text>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11">
+<rect x="24" y="250" width="30" height="22" rx="11" fill="#f2471c"/><text x="39" y="265" text-anchor="middle" fill="#fff">All</text>
+<g fill="#f1f1f1"><rect x="60" y="250" width="28" height="22" rx="11"/><rect x="94" y="250" width="44" height="22" rx="11"/><rect x="144" y="250" width="70" height="22" rx="11"/><rect x="220" y="250" width="50" height="22" rx="11"/><rect x="276" y="250" width="36" height="22" rx="11"/><rect x="318" y="250" width="66" height="22" rx="11"/><rect x="390" y="250" width="56" height="22" rx="11"/><rect x="452" y="250" width="36" height="22" rx="11"/></g>
+<g fill="#555"><text x="74" y="265" text-anchor="middle">AI</text><text x="116" y="265" text-anchor="middle">Tools</text><text x="179" y="265" text-anchor="middle">Resources</text><text x="245" y="265" text-anchor="middle">Assets</text><text x="294" y="265" text-anchor="middle">Dev</text><text x="351" y="265" text-anchor="middle">Curations</text><text x="418" y="265" text-anchor="middle">Insights</text><text x="470" y="265" text-anchor="middle">Fun</text></g>
+</g>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="24" y="290" width="240" height="170" rx="6" fill="#f6f6f4" stroke="#e8e8e8"/>
+<rect x="280" y="290" width="240" height="170" rx="6" fill="#f6f6f4" stroke="#e8e8e8"/>
+<rect x="536" y="290" width="240" height="170" rx="6" fill="#f6f6f4" stroke="#e8e8e8"/>
+<g fill="#222" font-family="monospace" font-size="10"><text x="60" y="330">/\/\/\/\/\/\/\/\/\/\</text><text x="60" y="344">\/\/\/\/\/\/\/\/\/\/</text><text x="60" y="358">/\/\/\/\/\/\/\/\/\/\</text></g>
+<g fill="none" stroke="#333" stroke-width="2"><circle cx="340" cy="345" r="18"/><path d="M380 345h70"/><circle cx="420" cy="345" r="6" fill="#333"/></g>
+<g><rect x="570" y="320" width="26" height="40" fill="#ffd9cc"/><rect x="598" y="320" width="26" height="40" fill="#ff9e7f"/><rect x="626" y="320" width="26" height="40" fill="#f2471c"/><rect x="654" y="320" width="26" height="40" fill="#b8300f"/><rect x="682" y="320" width="26" height="40" fill="#6d1b07"/></g>
+<text x="36" y="430" font-size="13" font-weight="700" fill="#151515">blade.garden</text><text x="292" y="430" font-size="13" font-weight="700" fill="#151515">drawably</text><text x="548" y="430" font-size="13" font-weight="700" fill="#151515">Ramps</text>
+<text x="36" y="448" font-size="10" fill="#888">ASCII blades.</text><text x="292" y="448" font-size="10" fill="#888">hand-drawn UI controls</text><text x="548" y="448" font-size="10" fill="#888">Color ramps &amp; tokens</text>
+</g>
+</svg>

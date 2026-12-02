@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#ffffff"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="44" font-size="18" font-weight="700" fill="#111">siteinspire</text><text x="760" y="44" text-anchor="end" font-size="12" fill="#555">Styles  Types  Subjects  Platforms</text>
+<text x="40" y="100" font-size="28" font-weight="600" fill="#111">A showcase of the web’s finest design + talent</text><text x="40" y="128" font-size="13" fill="#888">Subscribe to the weekly edit</text></g>
+<rect x="40" y="152" width="230" height="160" fill="#e9e4da"/><text x="62" y="250" font-family="Georgia" font-size="34" fill="#111">ETOILE</text>
+<rect x="285" y="152" width="230" height="160" fill="#111"/><rect x="310" y="180" width="70" height="104" fill="#c9a77c"/><text x="396" y="236" font-family="Helvetica" font-size="18" font-weight="800" fill="#fff">KOLFEST</text>
+<rect x="530" y="152" width="230" height="160" fill="#c8d6c4"/><circle cx="645" cy="232" r="46" fill="#36533b"/>
+<g font-family="Helvetica" font-size="12"><text x="40" y="334" font-weight="700" fill="#111">Etoile</text><text x="40" y="352" fill="#999">a day ago</text><text x="285" y="334" font-weight="700" fill="#111">Kolfest</text><text x="285" y="352" fill="#999">a day ago</text><text x="530" y="334" font-weight="700" fill="#111">Primal Instinct</text><text x="530" y="352" fill="#999">a day ago</text></g>
+<rect x="40" y="376" width="230" height="100" fill="#f0d8d0"/><rect x="285" y="376" width="230" height="100" fill="#dfe3ea"/><rect x="530" y="376" width="230" height="100" fill="#2e2a27"/></svg>

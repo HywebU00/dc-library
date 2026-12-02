@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#111"/><g font-family="Helvetica, Arial, sans-serif">
+<text x="40" y="44" font-size="18" font-weight="900" fill="#fff">CSS DESIGN AWARDS</text><text x="760" y="44" text-anchor="end" font-size="12" fill="#999">SUBMIT</text>
+<rect x="40" y="70" width="720" height="250" fill="#2b1d1a"/><circle cx="600" cy="190" r="90" fill="#e2452f"/><text x="70" y="120" font-size="12" fill="#fff">AWARDED · WEBSITE OF THE DAY</text><text x="70" y="168" font-size="34" font-weight="800" fill="#fff">Site of the Day</text>
+<g font-size="12" fill="#fff"><text x="70" y="260">UI DESIGN</text><text x="200" y="260">UX DESIGN</text><text x="330" y="260">INNOVATION</text></g><g font-size="26" font-weight="800" fill="#fff"><text x="70" y="294">8.68</text><text x="200" y="294">8.38</text><text x="330" y="294">8.51</text></g>
+<text x="40" y="356" font-size="12" fill="#888">PREVIOUS WOTDS</text></g>
+<g><rect x="40" y="370" width="170" height="100" fill="#2d3b5c"/><rect x="223" y="370" width="170" height="100" fill="#d9d3c4"/><rect x="406" y="370" width="170" height="100" fill="#1f4a3a"/><rect x="589" y="370" width="171" height="100" fill="#5c2d4a"/></g></svg>

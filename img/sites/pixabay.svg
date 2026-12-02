@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#ffffff"/><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c3e66"/><stop offset="1" stop-color="#e8a36b"/></linearGradient></defs>
+<rect width="800" height="250" fill="url(#s)"/><path d="M0 250 L180 140 L300 210 L460 110 L640 220 L800 160 L800 250Z" fill="#1c2235" opacity=".85"/>
+<g font-family="Helvetica, Arial, sans-serif"><text x="40" y="44" font-size="20" font-weight="800" fill="#fff">pixabay</text><text x="760" y="44" text-anchor="end" font-size="13" fill="#fff">Explore   Log in   Join</text>
+<text x="400" y="118" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">Stunning royalty-free images &amp; stock</text>
+<rect x="160" y="140" width="480" height="44" rx="22" fill="#fff"/><text x="186" y="168" font-size="14" fill="#999">Search for all images on Pixabay</text>
+<g font-size="12" fill="#fff"><text x="230" y="214">Photos   Illustrations   Vectors   Videos   Music   Sound Effects   GIFs</text></g></g>
+<rect x="40" y="276" width="180" height="190" rx="6" fill="#9cc79a"/><rect x="232" y="276" width="240" height="120" rx="6" fill="#d9c6a5"/><rect x="232" y="408" width="240" height="58" rx="6" fill="#6f8fb8"/><rect x="484" y="276" width="140" height="190" rx="6" fill="#e8b4a0"/><rect x="636" y="276" width="124" height="190" rx="6" fill="#3d5a73"/></svg>

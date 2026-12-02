@@ -1,0 +1,779 @@
+id	cat	group	zh	en	desc	std	trigger	tech	use
+T01	文字標題	進場與揭示	文字爆開	Word Burst	單字咚一聲彈出來		載入一次	CSS+JS	標題、開場
+T02	文字標題	進場與揭示	逐字敲擊	Letter Sequence	一個字一個字砸上來	#002 Stagger（スタガー）	載入一次	CSS+JS	標題、開場、影片簡報
+T03	文字標題	進場與揭示	印章	Text Stamp	像蓋章一樣一個個蓋上去		載入一次	CSS+JS	標題、開場、通知回饋
+T04	文字標題	強調	衝擊放大	Punch Zoom	從深處飛出、後面拖著殘影		載入一次	CSS+JS	標題、開場
+T05	文字標題	進場與揭示	動態堆疊	Kinetic Stack	詞一個個飛進來疊起來		載入一次	CSS+JS	標題、開場、影片簡報
+T06	文字標題	強調	伸縮字	Stretch Text	文字上下拉長再縮回		載入一次	純 CSS	標題
+T07	文字標題	強調	穿越放大	Text Zoom Through	衝進字裡，接到下一個詞	#020 Zoom through（ズームスルー）	載入一次	CSS+JS	標題、轉場
+T08	文字標題	換字與流動	擠壓彈跳	Text Squeeze	像橡皮一樣壓扁再換字		載入一次	CSS+JS	標題
+T09	文字標題	換字與流動	巨字滑過	Huge Text Scroll	超大字一快一慢橫越畫面		自動循環	純 CSS	標題、背景裝飾
+T10	文字標題	換字與流動	直書逆走	Vertical Typography	直排文字往反方向流		自動循環	純 CSS	標題、背景裝飾
+T11	文字標題	換字與流動	重複波浪	Repeating Text	同一個詞排滿，波浪式變色		自動循環	純 CSS	標題、背景裝飾
+T12	文字標題	換字與流動	斜線帶	Diagonal Text Bands	斜斜的帶子，文字反向跑		自動循環	純 CSS	標題、背景裝飾、轉場
+T13	文字標題	換字與流動	緞帶	Text Ribbon	文字沿著波浪線流動		自動循環	純 CSS、SVG	標題、背景裝飾
+T14	文字標題	換字與流動	跑馬燈	Marquee	字體、速度都不同的帶子疊在一起	#094 Marquee（マーキー）	自動循環	純 CSS	標題、背景裝飾、通知回饋
+T15	文字標題	換字與流動	直書三層	Parallax Columns	三層直排文字一起流動	#016 Parallax（パララックス）	自動循環	純 CSS	標題、背景裝飾
+T16	文字標題	換字與流動	封鎖膠帶	Tape Cross	寫著字的膠帶交叉成 X		自動循環	純 CSS	標題、背景裝飾
+T17	文字標題	風格與材質	文字隧道	Text Tunnel	從文字中間穿過去		載入一次	純 CSS	標題、背景裝飾、開場
+T18	文字標題	風格與材質	文字走廊	Text Corridor	地板牆壁都是字，一路往前		載入一次	純 CSS	標題、背景裝飾、影片簡報
+T19	文字標題	風格與材質	圓柱	Text Cylinder	文字圓柱反向旋轉		載入一次	純 CSS、3D	標題、背景裝飾、開場
+T20	文字標題	風格與材質	漩渦	Text Vortex	文字扭轉捲成漩渦		載入一次	純 CSS	標題、背景裝飾
+T21	文字標題	風格與材質	圓環隧道	Ring Text Tunnel	一圈圈文字撲面而來		載入一次	純 CSS	標題、背景裝飾、開場
+T22	文字標題	風格與材質	軌道	Text Orbit	單字帶著景深繞圈		載入一次	JS 逐格	標題、背景裝飾、開場
+T23	文字標題	風格與材質	方塊	Text Cube	四面寫字的方塊直向翻轉		載入一次	純 CSS、3D	標題、背景裝飾
+T24	文字標題	風格與材質	立體字	Extrude Text	立體字的厚度方向轉一圈		載入一次	JS 逐格	標題、背景裝飾
+T25	文字標題	換字與流動	翻牌	Split Flap	像車站時刻表一樣翻到定位		載入一次	CSS+JS	標題
+T26	文字標題	換字與流動	翻卡	Flip Cards	一張張翻面換字	#021 Flip（フリップ）	載入一次	CSS+JS	標題、通知回饋
+T27	文字標題	換字與流動	打字機	Typewriter	一個字一個字打出來再換掉	#006 Typewriter（タイプライター）	載入一次	CSS+JS	標題、影片簡報
+T28	文字標題	換字與流動	拉霸	Slot Text	滾輪轉一轉停下來		載入一次	CSS+JS	標題
+T30	文字標題	換字與流動	標題切換	Headline Swap	新聞標題一個換一個		載入一次	CSS+JS	標題
+T31	文字標題	風格與材質	LED 看板	LED Text	點點組成的電子字		載入一次	純 CSS	標題
+T32	文字標題	換字與流動	上下裂開	Split Halves	字裂開，露出另一個詞		載入一次	純 CSS	標題、轉場
+T33	文字標題	風格與材質	空心字	Outline Text	空心字一行一行填上顏色		載入一次	純 CSS	標題、影片簡報
+T34	文字標題	風格與材質	故障切片	Glitch Slices	大字被切成好幾條錯開	#023 Glitch（グリッチ）	載入一次	純 CSS	標題、影片簡報
+T35	文字標題	風格與材質	圖案遮罩	Text Mask Pattern	文字變成窗，條紋從裡面流過	#133 Text mask（テキストマスク）	載入一次	純 CSS	標題
+T36	文字標題	風格與材質	長陰影	Long Shadow	長長的影子轉一圈		載入一次	JS 逐格	標題
+T37	文字標題	風格與材質	液體填滿	Liquid Fill	空心字被液體慢慢裝滿	#013 Liquid motion（リキッドモーション）	載入一次	純 CSS	標題、影片簡報
+T38	文字標題	風格與材質	螢光筆	Highlight Text	螢光筆從字後面劃過		載入一次	純 CSS	標題
+T39	文字標題	風格與材質	雙色反轉	Split Invert	斜線分界，兩色互換		載入一次	純 CSS	標題
+T40	文字標題	風格與材質	殘影	Text Echo	字後面拖著一串殘影	#014 Motion trail（モーショントレイル）	載入一次	純 CSS	標題、影片簡報
+S01	圖形動態	基本動作	縮放脈動	Scale Pulse	放大縮小像在跳動	#125 Pulse（パルス）	自動循環	純 CSS	背景裝飾、圖示、標題
+S02	圖形動態	基本動作	旋轉	Rotate Spin	用旋轉做出節奏		自動循環	純 CSS	背景裝飾、圖示、開場
+S03	圖形動態	基本動作	落下彈跳	Bounce Drop	落下再彈起，影子跟著	#123 Bounce（バウンス）	自動循環	純 CSS	背景裝飾、圖示、開場
+S04	圖形動態	基本動作	滑入循環	Slide Loop	色帶從左右滑進來		自動循環	純 CSS	背景裝飾、圖示
+S05	圖形動態	基本動作	壓扁拉長	Squash & Stretch	伸縮著跳起來		自動循環	純 CSS	背景裝飾、圖示
+S06	圖形動態	基本動作	彈性出現	Elastic Pop	像橡皮一樣彈出來		自動循環	純 CSS	背景裝飾、圖示
+S07	圖形動態	基本動作	晃動	Wobble	抖一抖再停下來		自動循環	純 CSS	背景裝飾、圖示
+S08	圖形動態	基本動作	鐘擺	Pendulum Swing	像鐘擺一樣搖晃		自動循環	純 CSS	背景裝飾、圖示、數據圖表
+S09	圖形動態	變形與線條	形狀變形	Shape Morph	圓→方→三角→星形	#012 Shape morph（モーフィング）	自動循環	純 CSS	背景裝飾、圖示、開場
+S10	背景	幾何與極簡	圖案變形	Pattern Morph	排好的圖形圓變方、方變圓	#012 Shape morph（モーフィング）	自動循環	純 CSS	背景裝飾
+S12	圖形動態	變形與線條	分裂合併	Split & Merge	裂成兩半再合起來		自動循環	純 CSS	背景裝飾、圖示、開場
+S13	圖形動態	變形與線條	摺疊展開	Fold Unfold	像紙一樣摺起來再打開		自動循環	純 CSS、3D	背景裝飾、圖示
+S15	圖形動態	變形與線條	環形擴張	Ring Expand	環的粗細與大小變化		自動循環	純 CSS	背景裝飾、圖示、標題
+S16	圖形動態	變形與線條	三角扭轉	Triangle Twist	三角形重疊著搖擺		自動循環	純 CSS	背景裝飾、圖示
+S17	圖形動態	爆發與序列	圖形爆開	Shape Explosion	圖形從中心飛出去		自動循環	Canvas	背景裝飾、通知回饋
+S18	圖形動態	爆發與序列	圖形雨	Shape Rain	圖形斜斜地落下		自動循環	Canvas	背景裝飾、通知回饋
+S19	圖形動態	爆發與序列	泡泡破裂	Bubble Pop	膨脹後啵一聲破掉		自動循環	純 CSS	背景裝飾、通知回饋
+S20	圖形動態	爆發與序列	彩帶噴發	Confetti Burst	紙花往上噴	#015 Particles（パーティクル）	自動循環	Canvas	背景裝飾、通知回饋
+S22	圖形動態	爆發與序列	放射扇	Radial Fan	像花瓣一樣扇形展開		自動循環	純 CSS	背景裝飾、通知回饋
+S25	圖形動態	爆發與序列	圖形遊行	Shape Parade	圖形依序跳著前進		自動循環	純 CSS	背景裝飾
+S26	背景	網點與網格	輸送帶	Shape Conveyor	三排輸送帶流過去		自動循環	純 CSS	背景裝飾
+S27	圖形動態	爆發與序列	堆疊	Shape Stack	落下堆起來再散去		自動循環	CSS+JS	背景裝飾
+S28	圖形動態	爆發與序列	彈跳圖形	Bouncing Shapes	落下壓扁再彈起		自動循環	純 CSS	背景裝飾
+S29	背景	粒子與流體	波浪點	Wave Dots	點排成波浪起伏	#130 Wave text（ウェーブテキスト）	自動循環	純 CSS	背景裝飾
+S30	背景	網點與網格	格子連鎖	Grid Cascade	方格從斜角連鎖出現		自動循環	純 CSS	背景裝飾、開場
+S31	圖形動態	爆發與序列	骨牌	Domino Fall	長條依序倒下		自動循環	純 CSS	背景裝飾
+S32	圖形動態	爆發與序列	階梯上升	Stairs Rise	方塊階梯式長高		自動循環	純 CSS、SVG	背景裝飾、數據圖表
+S33	圖形動態	變形與線條	波線描繪	Squiggle Draw	波線被畫出來再消失		自動循環	純 CSS	背景裝飾、圖示
+S34	圖形動態	變形與線條	畫圓	Circle Draw	圓被畫成兩圈		自動循環	純 CSS	背景裝飾、圖示、開場
+S35	圖形動態	變形與線條	描邊光跡	Stroke Trace	光沿著框線跑		自動循環	純 CSS	背景裝飾、圖示
+S36	背景	網點與網格	虛線行進	Dash March	虛線往前流動		自動循環	純 CSS	背景裝飾
+S37	圖形動態	變形與線條	沿路徑移動	Path Follow	點沿著波線前進	#126 Motion path（モーションパス）	自動循環	JS 逐格	背景裝飾、圖示
+S38	圖形動態	變形與線條	萬花尺	Spirograph	萬花尺圖案慢慢畫出		自動循環	Canvas	背景裝飾、圖示
+S39	載入與狀態	載入與進度	弧形載入	Arc Loader	圓弧反向轉動		等待載入	純 CSS	載入
+B01	背景	網點與網格	網點擴散	Halftone Expand	網點從中央擴散，顏色跟著變		自動循環	Canvas	背景裝飾
+B02	背景	網點與網格	網點波浪	Halftone Wave	兩層網點像波浪起伏		自動循環	Canvas	背景裝飾、影片簡報
+B03	背景	網點與網格	漫畫網點	Comic Dots	版印錯位的美式漫畫網點		自動循環	Canvas	背景裝飾
+B04	背景	網點與網格	網點掃過	Halftone Sweep	印刷風的網點帶斜向流過	#022 Light sweep（ライトスイープ）	自動循環	Canvas	背景裝飾
+B05	背景	網點與網格	螺旋網點	Spiral Dots	黃金角的點慢慢旋轉		自動循環	Canvas	背景裝飾
+B06	背景	網點與網格	網點環	Halftone Rings	一圈圈的點反向旋轉		自動循環	Canvas	背景裝飾、影片簡報
+B07	背景	網點與網格	網點棋盤	Halftone Checker	點的棋盤格隨波互換		自動循環	Canvas	背景裝飾
+B08	背景	網點與網格	網點太陽	Halftone Sun	網點太陽光慢慢轉		自動循環	Canvas	背景裝飾
+B09	背景	網點與網格	透視網格	Perspective Grid	地板和天花板的格線從深處逼近		自動循環	純 CSS、3D	背景裝飾
+B10	背景	網點與網格	網格縮放	Grid Zoom	隨著節拍逼近的無限縮放		自動循環	純 CSS	背景裝飾
+B11	背景	網點與網格	網格波動	Grid Wave	方格像布一樣起伏		自動循環	Canvas	背景裝飾
+B12	背景	網點與網格	旋轉網格	Rotating Grid	兩片格子反向旋轉出摩爾紋		自動循環	純 CSS	背景裝飾
+B13	背景	網點與網格	等角網格	Isometric Grid	等角方格上冒出立方體		自動循環	CSS+JS	背景裝飾、電商
+B14	背景	網點與網格	蜂巢網格	Hex Grid	蜂巢呼吸般點亮		自動循環	Canvas	背景裝飾
+B15	背景	網點與網格	特魯謝瓷磚	Truchet Tiles	四分之一圓瓷磚拼成變化的迷宮		自動循環	Canvas	背景裝飾
+B16	背景	網點與網格	編織網格	Weave Grid	經線緯線織出流動的紋路		自動循環	Canvas	背景裝飾
+B17	背景	網點與網格	速度線	Speed Lines	粗細不一的線高速衝過		自動循環	純 CSS	背景裝飾
+B18	背景	網點與網格	橫線等化器	Horizontal Lines	橫紋像等化器一樣波動		自動循環	純 CSS	背景裝飾
+B19	背景	網點與網格	放射線	Line Burst	線從中心放射飛出	#003 Burst（バースト）	自動循環	Canvas	背景裝飾
+B20	背景	網點與網格	波線山脈	Wave Lines	波線層疊像山脈起伏		自動循環	Canvas	背景裝飾
+B21	背景	網點與網格	漣漪環	Ripple Rings	兩點的漣漪形成干涉		自動循環	Canvas	背景裝飾
+B22	背景	網點與網格	條紋扭轉	Stripe Twist	直條紋像緞帶一樣扭轉		自動循環	純 CSS	背景裝飾
+B23	背景	網點與網格	線條隧道	Line Tunnel	只有線的方形隧道逼近		自動循環	純 CSS	背景裝飾、開場
+B24	背景	網點與網格	交叉線	Crosshatch	兩層斜線錯開，摩爾紋晃動		自動循環	純 CSS	背景裝飾
+B25	背景	幾何與極簡	圓形彈出	Circle Pop	圓像彈簧一樣接連彈出		自動循環	CSS+JS	背景裝飾
+B26	背景	幾何與極簡	漂浮圖形	Floating Shapes	膠囊和波線輕輕漂浮		自動循環	純 CSS	背景裝飾
+B27	背景	幾何與極簡	圖形隧道	Shape Tunnel	多邊形扭轉著逼近		自動循環	純 CSS	背景裝飾、開場
+B28	背景	幾何與極簡	軌道圖形	Orbit Shapes	圖形沿傾斜軌道繞行		自動循環	JS 逐格	背景裝飾
+B29	背景	幾何與極簡	萬花筒	Kaleidoscope	圖形鏡射成萬花筒		自動循環	Canvas	背景裝飾、影片簡報
+B30	背景	幾何與極簡	彩帶飄落	Confetti Fall	紙花邊轉邊飄落		自動循環	Canvas	背景裝飾、通知回饋
+B31	背景	幾何與極簡	液態團塊	Blob Shapes	黏稠的團塊漂浮		自動循環	純 CSS	背景裝飾
+B32	背景	幾何與極簡	風車	Pinwheels	大小不一的風車各自轉		自動循環	純 CSS	背景裝飾
+B33	背景	幾何與極簡	極簡色塊	Minimal Blocks	大色面慢慢重組		自動循環	純 CSS	背景裝飾、開場
+B34	背景	幾何與極簡	極簡圓	Minimal Circle	大圓畫軌跡，輪廓跟在後面		自動循環	純 CSS	背景裝飾、標題
+B35	背景	幾何與極簡	包浩斯	Bauhaus Shapes	包浩斯風磁磚每次轉 90°		自動循環	純 CSS	背景裝飾
+B36	背景	幾何與極簡	極簡弧	Minimal Arcs	粗圓弧同心反向轉		自動循環	純 CSS	背景裝飾、開場
+B37	背景	幾何與極簡	極簡條紋	Minimal Stripes	三條帶子慢慢滑動		自動循環	純 CSS	背景裝飾
+B38	背景	幾何與極簡	極簡方塊	Minimal Square	蓄力後喀一聲轉 90°		自動循環	純 CSS	背景裝飾、開場
+B39	背景	幾何與極簡	極簡波	Minimal Wave	粗波線緩緩起伏		自動循環	純 CSS、SVG	背景裝飾
+B40	背景	幾何與極簡	巢狀方框	Nested Squares	一層層的正方形輕輕晃		自動循環	純 CSS	背景裝飾
+B41	背景	網點與網格	格子填色	Grid Fill	方格像一筆畫一樣被塗上		自動循環	Canvas	背景裝飾、電商
+B42	背景	科技與能量	心電圖	Heartbeat Line	心電圖的線跳動著往前流		自動循環	Canvas	背景裝飾
+B43	背景	幾何與極簡	磁磚旋轉	Tile Rotate	斜切磁磚像波浪一樣翻轉		自動循環	Canvas	背景裝飾
+B44	背景	網點與網格	垂直線	Vertical Lines	直線以各自的速度往下流		自動循環	純 CSS	背景裝飾
+B45	背景	粒子與流體	點線網絡	Dot Connect	點靠近時用線連起來		自動循環	Canvas	背景裝飾
+B46	背景	幾何與極簡	暈眩星星	Dizzy Stars	眼冒金星，星星繞頭轉		自動循環	純 CSS	背景裝飾
+B47	背景	粒子與流體	隨機圓點	Random Pop Dots	圓點在隨機位置啵地出現		自動循環	CSS+JS	背景裝飾
+B48	背景	科技與能量	游標網格	Grid Cursor	游標移動，所在行列亮起		自動循環	Canvas	背景裝飾
+B49	背景	科技與能量	極座標網格	Polar Grid	扇形高亮沿著極座標前進		自動循環	Canvas	背景裝飾
+B50	背景	科技與能量	點陣漣漪	Dot Matrix	LED 點陣擴出漣漪		自動循環	Canvas	背景裝飾
+B51	背景	科技與能量	平行曲線	Parallel Curves	圓角框層層相疊，虛線繞行		自動循環	純 CSS	背景裝飾
+B52	背景	科技與能量	錯位網格	Broken Grid	一行行錯開再對齊		自動循環	CSS+JS	背景裝飾
+B53	背景	科技與能量	掃描線	Scanning Lines	掃描條掃過，顏色跟著換		自動循環	純 CSS	背景裝飾
+B54	背景	科技與能量	網點團塊	Halftone Blob	液體團塊在網點濃淡中浮現		自動循環	Canvas	背景裝飾
+B55	背景	科技與能量	三角網格	Triangle Grid	三角形依波浪換色		自動循環	Canvas	背景裝飾
+B56	背景	科技與能量	閃電符號	Zap Marks	小閃電在各處啪地閃光		自動循環	CSS+JS、SVG	背景裝飾
+B57	背景	粒子與流體	流線	Flow Lines	光的痕跡順著風流過		自動循環	Canvas	背景裝飾
+B58	背景	網點與網格	磁力網格	Grid Magnet	方格被磁鐵吸過去扭曲		自動循環	Canvas	背景裝飾
+B59	背景	粒子與流體	泡泡上升	Bubble Dots	泡泡上升然後啵地破掉		自動循環	純 CSS	背景裝飾
+B60	背景	網點與網格	斜線	Diagonal Lines	粗線與細線以不同速度流動		自動循環	純 CSS	背景裝飾
+B61	背景	科技與能量	方格紙折線	Graph Paper	方格紙上畫出折線圖		自動循環	純 CSS	背景裝飾
+B62	背景	粒子與流體	點海地板	Dot Wave Floor	透視的點海起伏湧來		自動循環	Canvas	背景裝飾
+B63	背景	網點與網格	漫畫天空	Comic Sky	網點天空上雲慢慢飄		自動循環	Canvas	背景裝飾
+B64	背景	科技與能量	條碼	Barcode	條碼隨節拍重組		自動循環	CSS+JS	背景裝飾、開場
+B65	背景	粒子與流體	點陣推進	Dot Zoom	點加速衝向畫面		自動循環	Canvas	背景裝飾、開場
+B66	背景	網點與網格	移動方格	Moving Grid	方格一格格送出並點亮		自動循環	Canvas	背景裝飾、電商
+B67	背景	科技與能量	聲波	Sound Wave	等化器的波形上下跳動		自動循環	純 CSS	背景裝飾
+B68	背景	幾何與極簡	愛心彈出	Heart Pop	愛心生成後往上飄		自動循環	CSS+JS、SVG	背景裝飾
+B69	背景	粒子與流體	等高線	Topo Lines	等高線搖曳擴散		自動循環	Canvas	背景裝飾
+B70	背景	網點與網格	直列錯位	Column Shift	方格的直列喀地錯開		自動循環	Canvas	背景裝飾
+B71	背景	粒子與流體	雨滴	Dot Rain	水滴落下在地板彈開		自動循環	純 CSS	背景裝飾
+B72	背景	科技與能量	集中線	Shock Lines	衝擊的集中線在顫抖		自動循環	Canvas	背景裝飾
+B73	背景	科技與能量	復古日出	Retro Sunrise	復古太陽和旋轉的光線		自動循環	純 CSS	背景裝飾
+B74	背景	網點與網格	網點爆炸	Halftone Boom	點的爆煙彈開擴散		自動循環	Canvas	背景裝飾
+B75	背景	科技與能量	速度面板	Speed Panels	斜面板與流線衝過畫面		自動循環	純 CSS	背景裝飾
+B76	背景	科技與能量	雷達掃描	Radar Sweep	雷達轉動，光點閃現		自動循環	Canvas	背景裝飾
+B77	背景	粒子與流體	點群	Dot Swarm	點的群體蜿蜒游動		自動循環	Canvas	背景裝飾
+B78	背景	科技與能量	鋸齒能量	Zigzag Energy	鋸齒帶脈動著奔跑		自動循環	純 CSS	背景裝飾
+B79	背景	網點與網格	網點隧道	Halftone Tunnel	點組成的環一圈圈逼近		自動循環	Canvas	背景裝飾、開場
+B80	背景	網點與網格	傾斜網格	Tilt Grid	方格板立體地傾斜		自動循環	純 CSS	背景裝飾
+X01	轉場	擦除與遮罩	色面擦除	Color Wipe	三層色面錯開時間橫切	#045 Wipe（ワイプ）	切換時	純 CSS	轉場
+X02	轉場	擦除與遮罩	斜向擦除	Diagonal Wipe	斜邊帶著條紋掃過		切換時	純 CSS	轉場
+X03	轉場	擦除與遮罩	多條紋擦除	Multi Stripe Wipe	橫條左右交替滑入		切換時	純 CSS	轉場
+X04	轉場	擦除與遮罩	鋸齒擦除	Zigzag Wipe	鋸齒刃口的色面橫切		切換時	純 CSS	轉場
+X05	轉場	擦除與遮罩	切片擦除	Slice Wipe	斜帶上下交替插入		切換時	純 CSS	轉場、影片簡報
+X06	轉場	擦除與遮罩	柱狀擦除	Bars Wipe	縱帶從中線伸出填滿		切換時	純 CSS	轉場
+X07	轉場	擦除與遮罩	筆刷擦除	Brush Wipe	粗筆來回塗滿		切換時	純 CSS	轉場
+X08	轉場	擦除與遮罩	布幕合攏	Curtain Slide	左右的幕彈著合上		切換時	純 CSS	轉場、開場
+X09	轉場	擦除與遮罩	圓形擦除	Circle Wipe	圓從不同位置擴大		切換時	純 CSS	轉場
+X10	轉場	擦除與遮罩	方塊擦除	Block Wipe	方塊劈哩啪啦鋪上去		切換時	純 CSS	轉場、電商
+X11	轉場	擦除與遮罩	快門擦除	Shutter Wipe	相機光圈葉片閉合		切換時	純 CSS	轉場
+X12	轉場	擦除與遮罩	時鐘擦除	Clock Wipe	像時鐘指針一樣繞一圈		切換時	純 CSS	轉場、數據圖表
+X13	轉場	擦除與遮罩	菱形擦除	Diamond Wipe	菱形從中心像波一樣擴散		切換時	純 CSS	轉場、背景裝飾
+X14	轉場	擦除與遮罩	星形擦除	Star Wipe	星形的窗旋轉著擴大		切換時	純 CSS	轉場
+X15	轉場	擦除與遮罩	風車擦除	Pinwheel Wipe	風車葉片變粗塗滿		切換時	純 CSS	轉場
+X16	轉場	擦除與遮罩	角落擦除	Corner Wipe	三角形從四角伸出		切換時	純 CSS	轉場
+X17	轉場	擦除與遮罩	液體擦除	Liquid Wipe	液體波動著填滿	#019 Liquid transition（リキッドトランジション）	切換時	純 CSS	轉場、背景裝飾
+X18	轉場	擦除與遮罩	滴落擦除	Drip Wipe	像油漆垂下來塗滿		切換時	純 CSS	轉場
+X19	轉場	擦除與遮罩	波紋擦除	Ripple Wipe	波紋擴散，最後一波填滿		切換時	純 CSS	轉場、背景裝飾
+X20	轉場	擦除與遮罩	文字擦除	Text Wipe	文字放大變成下一個顏色		切換時	純 CSS	轉場、標題
+X21	轉場	縮放與衝擊	衝擊閃光	Impact Flash	閃光加衝擊波切換		切換時	純 CSS	轉場、影片簡報、標題
+X22	轉場	分割與破碎	波形分割	Wave Split	波浪形的分界慢慢分開		切換時	純 CSS	轉場、背景裝飾
+X23	轉場	分割與破碎	鋸齒分割	Zigzag Split	鋸齒狀的分界流動搖晃		切換時	純 CSS	轉場
+X24	轉場	分割與破碎	圓形分割	Circle Split	圓裂開旋轉擴大		切換時	純 CSS	轉場、開場
+X41	轉場	縮放與衝擊	甩鏡	Whip Pan	高速甩過去，帶著動態模糊		切換時	純 CSS	轉場、影片簡報
+X42	轉場	縮放與衝擊	縮放爆發	Zoom Burst	一口氣衝進去，放射狀彈開		切換時	純 CSS	轉場、影片簡報
+X43	轉場	縮放與衝擊	旋轉吸入	Spin Zoom	邊旋轉邊被吸進去		切換時	純 CSS	轉場、影片簡報
+X44	轉場	縮放與衝擊	故障跳接	Glitch Jump	雜訊錯位後跳過去	#023 Glitch（グリッチ）	切換時	純 CSS	轉場、影片簡報
+X45	轉場	縮放與衝擊	閃白切換	Flash Cut	白色閃光一瞬間切換		切換時	純 CSS	轉場、影片簡報
+X46	轉場	縮放與衝擊	震動切換	Shake Cut	畫面震動後被拍過去	#024 Impact shake（インパクトシェイク）	切換時	純 CSS	轉場、影片簡報
+X47	轉場	推移與翻轉	立方體旋轉	Cube Rotate	像立方體一樣轉過去	#139 Cube transition（キューブ）	切換時	純 CSS	轉場
+X48	轉場	推移與翻轉	翻卡	Card Flip	像卡片翻面一樣切換	#021 Flip（フリップ）	切換時	純 CSS	轉場、電商
+X49	轉場	推移與翻轉	推出	Push	下一個畫面把前一個推走	#137 Push transition（プッシュ）	切換時	純 CSS	轉場
+X50	轉場	推移與翻轉	滑入覆蓋	Slide Over	下一個畫面從上面滑進來		切換時	純 CSS	轉場
+X51	轉場	推移與翻轉	滑出揭露	Slide Reveal	前一個畫面抽走露出下一個		切換時	純 CSS	轉場
+X52	轉場	推移與翻轉	彈性滑入	Elastic Slide	彈著勁地滑進來		切換時	純 CSS	轉場
+X53	轉場	推移與翻轉	視差滑動	Parallax Slide	帶景深差地滑進來	#016 Parallax（パララックス）	切換時	純 CSS	轉場
+X54	轉場	推移與翻轉	堆疊卡片	Stack Cards	像疊卡片一樣切換		切換時	純 CSS	轉場
+X55	轉場	推移與翻轉	縱向翻滾	Roll Over	縱向咕嚕一轉切換		切換時	純 CSS	轉場
+X56	轉場	推移與翻轉	穀倉門	Barn Door	像門一樣向左右打開		切換時	純 CSS	轉場、開場
+X57	轉場	縮放與衝擊	推近	Zoom In	靠近然後進入下一個		切換時	純 CSS	轉場、影片簡報
+X58	轉場	縮放與衝擊	拉遠	Zoom Out	拉遠，下一個畫面展開		切換時	純 CSS	轉場、影片簡報
+X59	轉場	縮放與衝擊	模糊溶接	Blur Dissolve	一邊模糊一邊溶化切換	#044 Cross dissolve（クロスディゾルブ）	切換時	純 CSS	轉場、影片簡報
+X60	轉場	縮放與衝擊	交叉縮放	Cross Zoom	一邊縮放一邊重疊		切換時	純 CSS	轉場、影片簡報
+X61	轉場	縮放與衝擊	旋轉模糊	Spin Blur	旋轉與模糊中流過		切換時	純 CSS	轉場、影片簡報、背景裝飾
+X62	轉場	縮放與衝擊	失焦	Defocus	焦點跑掉再對回來		切換時	純 CSS	轉場、影片簡報
+X63	轉場	縮放與衝擊	拉伸殘影	Motion Smear	橫向拉長後切換		切換時	純 CSS	轉場、影片簡報
+X64	轉場	縮放與衝擊	下墜縮放	Drop Zoom	像掉下去一樣沉下去換掉		切換時	純 CSS	轉場、影片簡報
+X65	轉場	縮放與衝擊	漏光	Light Leak	光漏進來，畫面切換		切換時	純 CSS	轉場、影片簡報
+X66	轉場	縮放與衝擊	淡入白	Dip to White	溶進白色再切換		切換時	純 CSS	轉場、影片簡報
+X67	轉場	縮放與衝擊	淡入黑	Dip to Black	暗轉後切換		切換時	純 CSS	轉場、影片簡報
+X68	轉場	縮放與衝擊	底片燒灼	Film Burn	像底片燒起來一樣切換		切換時	純 CSS	轉場、影片簡報
+X69	轉場	縮放與衝擊	鏡頭光暈	Lens Flare	光橫切過，畫面切換		切換時	純 CSS	轉場、影片簡報
+X70	轉場	縮放與衝擊	VHS 倒帶	VHS Rewind	倒帶雜訊中切換		切換時	純 CSS	轉場、影片簡報
+X71	轉場	縮放與衝擊	閃爍切換	Flicker Cut	一閃一閃地切換		切換時	純 CSS	轉場、影片簡報
+X72	轉場	擦除與遮罩	光圈閉合開啟	Iris Out & In	圓閉合再以圓打開		切換時	純 CSS	轉場
+X73	轉場	推移與翻轉	翻頁	Page Curl	像翻書頁一樣切換	#140 Page curl（ページめくり）	切換時	純 CSS	轉場
+X74	轉場	分割與破碎	玻璃碎裂	Glass Shatter	玻璃裂開崩落	#142 Shatter（ガラス割れ）	切換時	純 CSS、SVG	轉場
+X75	轉場	分割與破碎	撕紙	Paper Tear	像撕紙一樣左右裂開		切換時	純 CSS	轉場
+X76	轉場	分割與破碎	骨牌翻轉	Domino Flip	帶子依序倒下換掉		切換時	純 CSS	轉場
+X77	轉場	分割與破碎	捲上去	Roll Up	像百葉窗捲上去		切換時	純 CSS	轉場
+X78	轉場	分割與破碎	壓成一線	Squeeze Line	壓成一條線再擴開		切換時	純 CSS	轉場
+X79	轉場	縮放與衝擊	關電視	TV Off	電視關機再開機		切換時	純 CSS	轉場、影片簡報、電商
+X80	轉場	分割與破碎	扭曲變形	Distort Warp	扭曲搖晃著切換		切換時	純 CSS	轉場、背景裝飾
+X25	轉場	分割與破碎	上下分割	Horizontal Split	上下兩條帶子從反方向進來		切換時	純 CSS	轉場
+X26	轉場	分割與破碎	左右分割	Vertical Split	左右像拉霸一樣輪替		切換時	純 CSS	轉場、電商
+X27	轉場	分割與破碎	三斜分割	Triple Split	斜向三分割骨牌式切換		切換時	純 CSS	轉場
+X28	轉場	分割與破碎	四格面板	Four Panel	2×2 依序換掉		切換時	純 CSS	轉場
+X29	轉場	分割與破碎	滑動面板	Sliding Panels	直長面板一片片滑入		切換時	純 CSS	轉場、影片簡報
+X30	轉場	分割與破碎	斜向面板	Diagonal Panels	斜帶面板接連滑入		切換時	純 CSS	轉場
+X31	轉場	分割與破碎	四角開啟	Quad Open	十字裂開往四角打開		切換時	純 CSS	轉場、開場
+X32	轉場	推移與翻轉	棋盤面板	Checker Panels	棋盤格劈啪翻面		切換時	純 CSS	轉場
+X33	轉場	分割與破碎	斜線分割	Diagonal Split	斜分界線邊掃邊轉角度		切換時	純 CSS	轉場、影片簡報
+X34	轉場	分割與破碎	馬賽克閃現	Mosaic Flash	色塊隨拍子切換		切換時	純 CSS	轉場
+X35	轉場	分割與破碎	框架堆疊	Frame Stack	四面疊進來，中央留一扇窗		切換時	純 CSS	轉場、標題
+X36	轉場	分割與破碎	長條面板	Bar Panels	直向色帶像等化器伸長		切換時	純 CSS	轉場
+X37	轉場	分割與破碎	橫帶分割	Band Split	橫帶以不同速度流進來		切換時	純 CSS	轉場
+X38	轉場	推移與翻轉	格子翻面	Grid Flip	3×3 面板立體翻面		切換時	純 CSS	轉場
+X39	轉場	分割與破碎	面板放大	Panel Zoom Out	巢狀面板由內向外展開		切換時	純 CSS	轉場、開場
+X40	轉場	分割與破碎	直條洗牌	Strip Shuffle	直向色帶交錯換掉		切換時	純 CSS	轉場、影片簡報
+M04	圖形動態	基本動作	貼紙	Sticker Pop	貼紙啪地貼上去		自動循環	CSS+JS	背景裝飾、圖示、影片簡報
+M06	圖形動態	爆發與序列	閃亮	Sparkle Burst	閃光啪啪彈開	#003 Burst（バースト）	自動循環	CSS+JS	背景裝飾、通知回饋、標題
+M07	圖形動態	基本動作	心跳	Heart Pulse	咚、咚地脈動	#125 Pulse（パルス）	自動循環	純 CSS、SVG	背景裝飾、圖示、影片簡報
+M13	圖形動態	視覺特效	鎖定目標	Lock-on Target	準星收縮鎖定		自動循環	CSS+JS	背景裝飾、標題
+M15	圖形動態	視覺特效	電路	Circuit Line	光沿著電路跑		自動循環	純 CSS	背景裝飾
+M17	圖形動態	視覺特效	RGB 分離	RGB Split	顏色錯開分離		自動循環	純 CSS	背景裝飾、影片簡報
+M18	圖形動態	視覺特效	方塊雜訊	Block Noise	方形雜訊閃過		自動循環	CSS+JS	背景裝飾
+M19	圖形動態	視覺特效	VHS 抖動	VHS Tracking	老錄影帶的橫向抖動		自動循環	純 CSS	背景裝飾
+M22	圖形動態	視覺特效	CRT 掃描線	CRT Scanline	掃描線與映像管感		自動循環	純 CSS	背景裝飾、電商
+M23	圖形動態	視覺特效	資料損毀	Datamosh	影像溶解崩壞		自動循環	Canvas	背景裝飾、影片簡報
+M24	圖形動態	視覺特效	ASCII 圖	ASCII Art	用字元重組影像		自動循環	Canvas	背景裝飾
+M29	文字標題	風格與材質	金色光澤	Gold Shimmer	金屬光澤掃過		載入一次	純 CSS	標題
+M30	文字標題	進場與揭示	柔焦淡入	Soft Blur In	從模糊對到焦		載入一次	純 CSS	標題、開場
+M31	文字標題	換字與流動	襯線交叉淡化	Serif Crossfade	文字重疊著切換		載入一次	CSS+JS	標題、影片簡報
+M36	文字標題	風格與材質	液態扭曲	Liquid Distort	波動的歪斜	#013 Liquid motion（リキッドモーション）	載入一次	純 CSS、SVG	標題、背景裝飾
+M38	圖形動態	視覺特效	頻閃	Strobe Cut	閃光刻出節拍		自動循環	純 CSS	背景裝飾
+I01	選單與導覽	彈窗與提示框	對話框	Modal dialog	按鈕打開置中視窗，背景變暗	#049	點擊	CSS+JS	提示、選單導覽、表單
+I02	選單與導覽	彈窗與提示框	側邊抽屜	Drawer (Off-canvas)	高面板從左側滑入	#050	點擊	CSS+JS	提示、選單導覽、表單
+I03	選單與導覽	彈窗與提示框	底部面板	Bottom sheet	面板從底部升起，拖把手收回	#051	點擊	CSS+JS	提示、選單導覽
+I04	按鈕與互動	卡片	手風琴	Accordion	標題展開內容，其他列往下推	#052	點擊	CSS+JS	卡片、選單導覽
+I05	按鈕與互動	表單與開關	下拉選單	Dropdown (select)	欄位打開選項，選完填回	#053	點擊	CSS+JS	表單
+I06	選單與導覽	彈窗與提示框	工具提示	Tooltip	滑到 ? 圖示出現說明泡泡	#054	滑入	CSS+JS	提示、選單導覽、表單
+I07	選單與導覽	彈窗與提示框	彈出面板	Popover	按鈕打開帶箭頭的小面板	#055	點擊	CSS+JS	提示、選單導覽
+I08	按鈕與互動	回饋與通知	吐司通知	Toast notification	通知從右下滑入，時間到滑走	#056	狀態改變	CSS+JS	通知回饋
+I09	選單與導覽	指示線與分頁	頁籤	Tabs	底線滑到點的頁籤，內容跟著換	#057	點擊	CSS+JS	選單導覽、卡片
+I10	輪播	基本與版面	輪播	Carousel	按箭頭一次滑一張，圓點跟著走	#058	切換時	CSS+JS	輪播、背景裝飾、卡片
+I11	按鈕與互動	表單與開關	切換開關	Toggle switch	開關依序打開再關掉	#059	點擊	CSS+JS	表單
+I12	按鈕與互動	表單與開關	分段控制	Segmented control	主色底塊在日／週／月之間滑動	#060	點擊	CSS+JS	表單、數據圖表
+I13	按鈕與互動	表單與開關	篩選標籤	Filter chips	點標籤，不符合的卡片淡出	#061	點擊	CSS+JS	表單、卡片
+I14	按鈕與互動	表單與開關	範圍滑桿	Range slider	兩個把手縮小價格範圍	#062	點擊	CSS+JS	表單、電商
+I15	按鈕與互動	表單與開關	數量加減	Stepper (+/−)	數字一按就跳一下	#063	點擊	CSS+JS	表單、電商
+I16	選單與導覽	指示線與分頁	分頁	Pagination	頁碼高亮移動，清單換頁	#064	點擊	CSS+JS	選單導覽、卡片
+I17	選單與導覽	主選單	漢堡選單	Hamburger menu	三條線變 ×，選單垂下	#065	點擊	CSS+JS	選單導覽
+I18	選單與導覽	主選單	麵包屑	Breadcrumbs	往上一層，再點卡片回來	#066	點擊	CSS+JS	選單導覽
+I19	選單與導覽	主選單	大型選單	Mega menu	滑過標題，寬面板垂下	#067	滑入	CSS+JS	選單導覽、背景裝飾
+I20	按鈕與互動	回饋與通知	步驟指示	Step indicator	每按下一步，圓圈打勾、線延長	#068	狀態改變	CSS+JS	通知回饋、表單
+I21	載入與狀態	載入與進度	骨架畫面	Skeleton screen	灰色占位塊閃著光，載入後換內容	#069	等待載入	CSS+JS	載入、卡片
+I22	載入與狀態	載入與進度	載入圈	Spinner	轉圈，完成變成勾	#070	等待載入	CSS+JS	載入、通知回饋
+I23	按鈕與互動	回饋與通知	徽章計數	Badge	鈴鐺上的數字一則一則加	#071	狀態改變	CSS+JS、SVG	通知回饋
+I24	按鈕與互動	回饋與通知	空狀態	Empty state	全部刪掉後出現插圖與新增鈕	#072	狀態改變	CSS+JS	通知回饋、卡片
+I25	選單與導覽	捲動與標頭	視差捲動	Parallax scrolling	遠近圖層用不同速度移動	#073	捲動	CSS+JS	選單導覽、背景裝飾
+I26	選單與導覽	捲動與標頭	捲入淡入	Fade-in on scroll	進入視窗的區塊往上浮現	#074	捲動	CSS+JS	選單導覽、卡片
+I27	選單與導覽	捲動與標頭	固定標題列	Sticky header	標題列卡在頂端，內容從下面穿過	#075	捲動	CSS+JS	選單導覽、背景裝飾
+I28	選單與導覽	捲動與標頭	釘住區塊	Pinning	左側釘住，右側內容逐段捲過	#076	捲動	CSS+JS	選單導覽
+I29	選單與導覽	捲動與標頭	橫向捲動	Horizontal scroll	往下捲，卡片卻往左走	#077	捲動	CSS+JS	選單導覽、卡片
+I30	選單與導覽	捲動與標頭	捲動吸附	Scroll snap	每捲一次就對齊到一個區塊	#078	捲動	CSS+JS	選單導覽
+I31	選單與導覽	捲動與標頭	閱讀進度條	Scroll progress bar	頂端細線隨閱讀填滿	#079	捲動	CSS+JS	選單導覽、通知回饋
+I33	按鈕與互動	滑入效果	滑入浮起	Hover lift	滑到的卡片抬起、陰影擴散	#081	滑入	CSS+JS	卡片
+I34	按鈕與互動	滑入效果	滑入圖片放大	Image zoom on hover	圖片在固定框內慢慢放大	#082	滑入	CSS+JS	卡片
+I35	按鈕與互動	滑入效果	游標跟隨	Cursor follower	圓點慢半拍跟著游標	#083	滑入	JS 逐格	開場、背景裝飾
+I36	按鈕與互動	滑入效果	磁吸按鈕	Magnetic button	按鈕被游標吸過去，離開彈回	#084	滑入	JS 逐格	按鈕、開場
+I37	按鈕與互動	按鈕	水波紋	Ripple effect	點下去的地方擴散一圈白色	#085	點擊	CSS+JS	按鈕
+I38	按鈕與互動	滑入效果	底線動畫	Underline animation	底線從左長出，離開時往右縮回	#086	滑入	CSS+JS	選單導覽
+I39	按鈕與互動	滑入效果	前後比較滑桿	Before/after slider	拖分隔線看兩張圖的比例	#087	滑入	JS 逐格	
+I40	選單與導覽	彈窗與提示框	離開攔截	Exit-intent popup	游標衝向頂端時跳出挽留視窗	#088	點擊	CSS+JS	提示、選單導覽
+I41	載入與狀態	載入與進度	載入畫面	Preloader	深色幕上數字 0 → 100%，然後幕升起	#089	等待載入	JS 逐格	載入、背景裝飾、開場
+I42	載入與狀態	載入與進度	延遲載入	Lazy loading	圖片捲到才載入，淡入取代占位	#090	等待載入	CSS+JS	載入、卡片
+I43	選單與導覽	捲動與標頭	無限捲動	Infinite scroll	捲到底出現載入圈，再長出三筆	#091	捲動	CSS+JS	選單導覽、卡片、影片簡報
+I44	轉場	擦除與遮罩	頁面轉場	Page transition	色幕掃過，換成下一頁	#092	切換時	CSS+JS	轉場、選單導覽、開場
+I45	選單與導覽	捲動與標頭	平滑捲動	Smooth scroll	點選單滑到區塊，箭頭滑回頂端	#093	點擊	CSS+JS	選單導覽
+I47	背景	粒子與流體	流動漸層	Animated gradient	色塊在標題後方慢慢漂移融合	#095	自動循環	純 CSS	背景裝飾
+I48	圖形動態	基本動作	漂浮動畫	Floating animation	手機、徽章、評分各自上下漂	#096	自動循環	純 CSS	背景裝飾、圖示
+M41	文字標題	換字與流動	文字亂碼收斂	Text scramble	隨機字元跳動，從左到右定下來		載入一次	JS 逐格	標題
+M42	文字標題	風格與材質	可變字重	Variable font animation	一個詞從細變到極粗再變回來		載入一次	純 CSS	標題
+M43	圖形動態	基本動作	預備動作	Anticipation	先往後縮一下，再衝出去		自動循環	純 CSS	背景裝飾
+M44	圖形動態	基本動作	跟隨動作	Follow-through	身體停了，旗子和尾巴還在晃		自動循環	純 CSS	背景裝飾
+M45	圖形動態	基本動作	定格動畫感	Stop-motion style	以每秒 8 格跳著走，帶一點不整齊		自動循環	JS 逐格	背景裝飾
+M46	文字標題	換字與流動	路徑文字	Text on a path	文字沿著波浪線流動，每個字跟著轉向		自動循環	JS 逐格、SVG	標題、背景裝飾
+V01	影片	運鏡	橫搖	Pan	相機定點，左右轉頭	#025 Pan（パン）		純 CSS	
+V02	影片	運鏡	直搖	Tilt	相機定點，由下往上抬	#026 Tilt（ティルト）		純 CSS	
+V03	影片	運鏡	推軌	Dolly in	相機整台往前推，前後景位移不同	#027 Dolly in（ドリーイン）		純 CSS	
+V04	影片	運鏡	變焦推近	Zoom in	相機不動，焦距拉長，整張均勻放大	#028 Zoom in（ズームイン）		純 CSS	
+V05	影片	運鏡	跟拍	Tracking shot	相機跟著主體橫向走	#029 Tracking shot（トラッキング）		純 CSS	
+V06	影片	運鏡	環繞	Orbit (Arc shot)	相機繞著主體轉一圈	#030 Orbit (Arc shot)（オービット）		純 CSS	
+V07	影片	運鏡	升降上升	Crane up	相機升高並俯視，露出全景	#031 Crane up（クレーンアップ）		純 CSS	
+V08	影片	運鏡	滑動變焦	Dolly zoom (Vertigo)	相機後退同時變焦推近，背景被壓向主體	#032 Dolly zoom (Vertigo)（ドリーズーム）		純 CSS	
+V09	影片	拍法與時間	焦點轉移	Rack focus	焦點從前景的花移到後面的人	#033 Rack focus（ラックフォーカス）		純 CSS	
+V10	影片	拍法與時間	手持感	Handheld	加上細微、不規則的晃動	#034 Handheld（手持ち）		JS 逐格	
+V11	影片	拍法與時間	穿越機	FPV drone shot	低空高速穿過樹列，左右傾斜	#035 FPV drone shot（FPV）		純 CSS	
+V12	影片	拍法與時間	荷蘭角	Dutch angle	畫面故意歪斜，地平線變斜線	#036 Dutch angle（ダッチアングル）		純 CSS	
+V13	影片	拍法與時間	慢動作	Slow motion	跳躍與落葉被拉長	#037 Slow motion（スローモーション）		純 CSS	
+V14	影片	拍法與時間	變速	Speed ramp	同一鏡頭裡快變慢再變快	#038 Speed ramp（スピードランプ）		純 CSS	
+V15	影片	拍法與時間	縮時	Time-lapse	一天的光線在幾秒內走完	#039 Time-lapse（タイムラプス）		純 CSS	
+V16	影片	拍法與時間	定格	Freeze frame	在最高點停住，再繼續	#040 Freeze frame（フリーズフレーム）		純 CSS	
+V17	影片	剪接與轉場	跳接	Jump cut	同一構圖，人物與時鐘突然跳到後面	#041 Jump cut（ジャンプカット）		純 CSS	
+V18	影片	剪接與轉場	匹配剪接	Match cut	拋出的球變成下一場的太陽	#042 Match cut（マッチカット）		純 CSS	
+V19	影片	剪接與轉場	甩鏡	Whip pan	極快橫甩，模糊中換到下一場	#043 Whip pan（ホイップパン）		純 CSS	
+V20	影片	剪接與轉場	疊化	Cross dissolve	新畫面慢慢蓋過舊畫面	#044 Cross dissolve（クロスディゾルブ）		純 CSS	
+V21	影片	剪接與轉場	劃接	Wipe	一道垂直邊線從左掃到右換畫面	#045 Wipe（ワイプ）		純 CSS	
+V22	影片	剪接與轉場	驟切	Smash cut	從安靜瞬間切到激烈，音量炸開	#046 Smash cut（スマッシュカット）		純 CSS	
+V23	影片	剪接與轉場	J 剪接	J-cut	下一場的聲音先進來，畫面才換	#047 J-cut（Jカット）		純 CSS	
+V24	影片	剪接與轉場	L 剪接	L-cut	畫面先換了，上一場的聲音還在	#048 L-cut（Lカット）		純 CSS	
+I50	按鈕與互動	按鈕	霓虹發光按鈕	Neon Glow Button	滑入時光沿邊緣跑，按下強烈發光		滑入	CSS+JS	按鈕
+I51	按鈕與互動	表單與開關	液體切換開關	Liquid Toggle	開關時圓鈕像液體一樣變形		點擊	CSS+JS	表單
+I53	按鈕與互動	滑入效果	3D 漂浮卡片	3D Floating Card	傾斜、浮起、影子一啟動		滑入	JS 逐格、3D	卡片
+I54	按鈕與互動	按鈕	彈跳 CTA 按鈕	Bounce CTA Button	按下壓扁、放開彈飛		點擊	CSS+JS	按鈕
+I55	按鈕與互動	表單與開關	史萊姆核取方塊	Slime Checkbox	勾選時啵一下變形		點擊	CSS+JS、SVG	表單
+I56	選單與導覽	指示線與分頁	滑動高亮頁籤	Slide Highlight Tab	選取的高亮膠囊伸長後滑過去		點擊	CSS+JS	選單導覽
+I57	按鈕與互動	按鈕	漸層流動按鈕	Gradient Flow Button	漸層流動，滑入時掃過一道光		滑入	CSS+JS	按鈕
+I58	按鈕與互動	按鈕	快門按鈕	Shutter Button	左右像快門一樣合上再打開，狀態改變		點擊	CSS+JS	按鈕
+I60	按鈕與互動	按鈕	反轉按鈕	Invert Button	背景與文字顏色斜向反轉		滑入	CSS+JS	按鈕
+I61	按鈕與互動	表單與開關	彈簧切換	Spring Toggle	圓鈕像彈簧一樣衝過頭再回來		點擊	CSS+JS	表單
+I62	按鈕與互動	表單與開關	喀答開關	Snap Switch	像搖頭開關一樣喀地切換		點擊	CSS+JS	表單
+I63	按鈕與互動	按鈕	脈動按鈕	Pulse Button	同心波紋不停往外脈動		自動循環	純 CSS	按鈕、影片簡報
+I64	按鈕與互動	按鈕	能量環按鈕	Energy Ring Button	長按蓄力，放開釋放		點擊	CSS+JS、SVG	按鈕
+I66	按鈕與互動	卡片	光邊卡片	Glow Edge Card	追著游標的光照亮邊緣		滑入	JS 逐格	卡片
+I67	按鈕與互動	卡片	堆疊卡片展開	Stack Card Spread	疊著的卡片扇形散開		點擊	CSS+JS	卡片
+I68	按鈕與互動	卡片	翻轉卡片	Flip Card	點擊正反面翻轉		點擊	CSS+JS	卡片
+I69	按鈕與互動	卡片	滑動清單	Swipe List	向左滑出操作按鈕		點擊	CSS+JS	卡片、選單導覽
+I71	按鈕與互動	卡片	選單卡片擴張	Menu Card Expand	選到的卡片放大到滿版		點擊	CSS+JS	卡片、選單導覽
+I72	按鈕與互動	回饋與通知	通知卡片滑入	Notification Slide-in	通知彈進來一張張疊上去		狀態改變	CSS+JS	通知回饋
+I73	按鈕與互動	表單與開關	聚焦輸入欄	Focus Input	框線跑一圈亮起，文字打進去		點擊	CSS+JS、SVG	表單
+I74	按鈕與互動	表單與開關	浮動標籤	Floating Label	標籤浮到框線上方		點擊	CSS+JS	表單
+I77	按鈕與互動	表單與開關	步驟表單	Step Form	按下一步，畫面滑到下一步		點擊	CSS+JS	表單
+I78	按鈕與互動	表單與開關	單選波紋	Radio Ripple	選取時伴隨波紋填入		點擊	CSS+JS	表單
+I79	按鈕與互動	表單與開關	密碼顯示切換	Password Toggle	點眼睛圖示，字元翻面顯示		點擊	CSS+JS	表單
+I80	按鈕與互動	表單與開關	搜尋列展開	Search Bar Expand	圖示展開成搜尋列，出現建議		點擊	CSS+JS	表單、選單導覽
+I81	載入與狀態	載入與進度	線性進度條	Linear Progress	光帶在前方跑，進度往前伸		等待載入	JS 逐格	載入
+I82	載入與狀態	載入與進度	環形進度	Circular Progress	圓環畫出，中央數字增加		等待載入	JS 逐格、SVG	載入、數據圖表
+I83	載入與狀態	載入與進度	載入點	Loading Dots	點依序跳躍，或繞圈		等待載入	純 CSS	載入
+I84	按鈕與互動	回饋與通知	成功打勾	Success Check	圓圈畫出、勾勾畫出、撒出祝福粒子		狀態改變	CSS+JS、SVG	通知回饋
+I85	按鈕與互動	回饋與通知	錯誤抖動	Error Shake	輸入錯誤時整欄左右抖一下		狀態改變	CSS+JS	通知回饋、表單
+I88	按鈕與互動	回饋與通知	強度計	Strength Meter	隨輸入長度，四格強度逐格點亮		狀態改變	CSS+JS	通知回饋、表單
+I89	選單與導覽	主選單	底部導覽動畫	Bottom Nav Anim	選到的圖示浮起成主色圓鈕		點擊	CSS+JS	選單導覽
+I90	選單與導覽	主選單	側邊選單展開	Side Menu Expand	畫面被推開，選單依序排列		點擊	CSS+JS	選單導覽
+I95	輪播	基本與版面	輪播滑動	Carousel Slide	中央卡片換人，兩側縮小變暗		切換時	CSS+JS	輪播、卡片
+I96	數字圖表	圖表 KPI	儀表板數字演出	Dashboard Numbers	切換時所有元件連動		捲入播放	CSS+JS、SVG	數據圖表
+I97	選單與導覽	捲動與標頭	依序頂替標題	Stacked Sticky Headers	每段標題釘在頂端，下一段標題推上來把它頂走		捲動	JS 逐格	選單導覽、卡片
+N01	數字圖表	計數與翻牌	金額滑入	Amount Slide-in	每一位數字由下往上依序升起		捲入播放	CSS+JS	數據圖表、電商、載入
+N02	數字圖表	計數與翻牌	里程計數器	Odometer	每一位數字滾動、以彈性停住		捲入播放	CSS+JS	數據圖表
+N03	數字圖表	電商與遊戲	拉霸機	Slot Machine	三個捲軸轉動後依序停在 7		捲入播放	CSS+JS	電商、數據圖表、通知回饋
+N04	數字圖表	計數與翻牌	砰砰跳的數字	Popping Counter	一下一下跳到 100%，最後爆開		捲入播放	CSS+JS	數據圖表、通知回饋
+N05	數字圖表	計數與翻牌	數字雨聚集	Digit Rain Assemble	落下的小數字組成一個大數字		捲入播放	Canvas	數據圖表
+N07	數字圖表	計數與翻牌	翻頁時鐘	Flip Clock	上下翻頁式數字跳到下一分鐘		捲入播放	CSS+JS	數據圖表
+N09	數字圖表	計數與翻牌	數字上升	Count Up	從 0 一口氣數到目標值		捲入播放	CSS+JS	數據圖表、載入
+N10	數字圖表	圖表 KPI	水位百分比	Liquid Percent	圓裡的水面隨數字一起上升		捲入播放	CSS+JS、SVG	數據圖表、載入
+N11	數字圖表	計數與翻牌	落下的位數	Dropping Digits	數字一位一位掉下來壓扁再彈起		捲入播放	CSS+JS	數據圖表、載入
+N12	數字圖表	計數與翻牌	倒數	Countdown	3、2、1 各自彈出切換後 GO		捲入播放	CSS+JS、SVG	數據圖表、開場
+N14	數字圖表	計數與翻牌	七段顯示器	Seven-Segment Display	發光的七段數碼管逐位亮起		捲入播放	CSS+JS	數據圖表
+N15	數字圖表	計數與翻牌	股價跑馬	Stock Ticker	數值更新時整列閃綠或閃紅		捲入播放	CSS+JS	數據圖表
+N16	數字圖表	計數與翻牌	小數高速計數	Fast Decimal Counter	整數先到位，小數再快轉慢停		捲入播放	CSS+JS	數據圖表
+N17	數字圖表	圖表 KPI	長條圖數值	Bar Chart Values	長條長高時上面的數字一起數		捲入播放	CSS+JS	數據圖表
+N18	數字圖表	圖表 KPI	甜甜圈占比	Donut Breakdown	圓環分段依序畫出，百分比跟著數		捲入播放	CSS+JS、SVG	數據圖表
+N19	數字圖表	圖表 KPI	折線點數值	Line Chart Points	線畫過去，到點時數值彈出		捲入播放	CSS+JS、SVG	數據圖表
+N20	數字圖表	圖表 KPI	排名換位	Ranking Reorder	分數變動時整列上下交換位置		捲入播放	CSS+JS	數據圖表、卡片
+N21	數字圖表	圖表 KPI	儀表指針	Gauge Meter	指針甩過頭再回到數值		捲入播放	CSS+JS、SVG	數據圖表
+N22	數字圖表	圖表 KPI	KPI 比較	KPI Compare	兩個數值到位後中間冒出差距標籤		捲入播放	CSS+JS	數據圖表
+N23	數字圖表	圖表 KPI	迷你走勢 KPI	Sparkline KPI	小走勢線畫出，增減率同時數到位		捲入播放	CSS+JS、SVG	數據圖表
+N24	數字圖表	圖表 KPI	合計方塊	Sum Blocks	一塊一塊堆進來，總數跟著加		捲入播放	CSS+JS	數據圖表
+N25	數字圖表	電商與遊戲	折扣價格	Discount Price	原價被劃掉淡出，新價格彈出		捲入播放	CSS+JS	電商
+N26	數字圖表	電商與遊戲	購物車徽章	Cart Badge	每次加入購物車，徽章數字彈一下		捲入播放	CSS+JS	電商、通知回饋、數據圖表
+N28	數字圖表	電商與遊戲	點數加算	Points Add	+100 從任務標籤飛上去加進總點數		捲入播放	CSS+JS	電商、數據圖表
+N29	數字圖表	電商與遊戲	連擊分數	Score Combo	連續加分時倍率跟著跳大		捲入播放	CSS+JS	電商
+N30	數字圖表	電商與遊戲	庫存倒數	Stock Count	剩餘數量很少時整組脈動提醒		捲入播放	CSS+JS	電商、數據圖表
+N31	數字圖表	電商與遊戲	評分星星	Rating Stars	分數數到 4.8，星星跟著填滿		捲入播放	CSS+JS	電商、數據圖表
+N32	數字圖表	計數與翻牌	計時圓環	Timer Ring	圓弧逐漸減少，秒數倒數		捲入播放	CSS+JS、SVG	數據圖表
+N33	數字圖表	電商與遊戲	升級	Level Up	經驗條滿了，等級跳上去		捲入播放	CSS+JS	電商、載入、通知回饋
+N34	數字圖表	電商與遊戲	傷害數字	Damage Numbers	數字從目標彈出往上飛散		捲入播放	CSS+JS	電商、數據圖表
+N35	數字圖表	電商與遊戲	破紀錄	High Score	分數超過舊紀錄，NEW RECORD 橫幅滑入		捲入播放	CSS+JS	電商、通知回饋
+N36	數字圖表	電商與遊戲	輪盤	Roulette	轉盤由快轉慢，停在一個數字		捲入播放	CSS+JS	電商
+N37	數字圖表	電商與遊戲	骰子	Dice Roll	骰子翻滾後停在點數		捲入播放	CSS+JS	電商、數據圖表
+N39	數字圖表	計數與翻牌	霓虹數字	Neon Digits	像霓虹燈管一樣閃爍後點亮		捲入播放	CSS+JS	數據圖表、標題
+N40	數字圖表	計數與翻牌	切片切換	Slice Swap	數字被切成橫條錯開後換成下一個		捲入播放	CSS+JS	數據圖表、轉場
+O01	文字標題	進場與揭示	數位掃描	Digital Scan	掃描光掃過，標題被解析出來		載入一次	CSS+JS	標題、開場
+O02	文字標題	強調	衝擊波	Shockwave	衝擊波擴散的同時標題砸出來		載入一次	CSS+JS	標題、開場
+O03	文字標題	進場與揭示	文字爆炸組合	Typo Explosion	字從四面八方飛進來組成標題		載入一次	CSS+JS	標題、開場
+O04	文字標題	風格與材質	故障衝擊	Glitch Impact	畫面錯亂抖動後標題定住		載入一次	CSS+JS	標題、開場
+O05	文字標題	強調	硬切定格	Punch Cut	三次硬切、每次更接近正常大小		載入一次	CSS+JS	標題、開場
+O06	文字標題	風格與材質	高速隧道	Speed Tunnel	矩形框一圈圈向前衝，標題從深處飛出		載入一次	CSS+JS	標題、開場、背景裝飾
+O07	圖形動態	視覺特效	螢幕龜裂	Screen Crack	畫面裂開碎片飛走，露出標題		載入一次	CSS+JS、SVG	背景裝飾、開場、轉場
+O08	文字標題	進場與揭示	閃光揭示	Flash Reveal	白光一閃，標題在放射光線中現身		載入一次	CSS+JS	標題、開場
+O09	文字標題	進場與揭示	電影式揭幕	Cinematic Reveal	黑色遮幕上下打開，標題靜靜浮現		載入一次	CSS+JS	標題、開場、影片簡報
+O10	圖形動態	變形與線條	線條描框	Line Draw Open	一條線延伸成外框，四角出現紅點		載入一次	CSS+JS、SVG	背景裝飾、開場、圖示
+O11	文字標題	進場與揭示	遮罩滑入	Mask Slide	文字從遮罩內側滑上來		載入一次	CSS+JS	標題、開場
+O12	文字標題	進場與揭示	優雅放大	Elegant Scale	米白圓從中心慢慢撐滿畫面，標題浮出		載入一次	CSS+JS	標題、開場、轉場
+O13	文字標題	進場與揭示	字距展開	Letter Spacing	字距從擠在一起慢慢撐開		載入一次	CSS+JS	標題、開場
+O14	文字標題	進場與揭示	分合文字	Split Typo	兩個詞從左右滑入合成一句		載入一次	CSS+JS	標題、開場
+O15	文字標題	進場與揭示	黑白反轉揭示	Monochrome Reveal	黑白直條依序落下，再反轉成白底黑字		載入一次	CSS+JS	標題、開場、轉場
+O16	文字標題	進場與揭示	網格組建	Grid Build	格線浮現，字一格一格組起來		載入一次	CSS+JS	標題、開場
+O17	文字標題	進場與揭示	彈跳落地	Pop Bounce	字從上面掉下來，壓扁再彈正		載入一次	CSS+JS	標題、開場
+O18	文字標題	強調	橡皮拉伸	Rubber Stretch	字被橫向拉長後像橡皮一樣彈回		載入一次	CSS+JS	標題、開場
+O19	圖形動態	爆發與序列	節奏堆疊	Rhythm Stack	一行一行的色塊照拍子堆上來		載入一次	CSS+JS	背景裝飾、開場
+O20	圖形動態	爆發與序列	泡泡爆開	Bubble Pop	泡泡長大爆開，字跳出來		載入一次	CSS+JS	背景裝飾、開場、通知回饋
+O21	文字標題	進場與揭示	連續蓋章	Stamp Rush	三個印章接連砸在畫面上		載入一次	CSS+JS	標題、開場
+O22	圖形動態	爆發與序列	圖形跳舞	Shape Dance	圓方三角跳一段舞後變成字		載入一次	CSS+JS	背景裝飾、開場、標題
+O23	文字標題	進場與揭示	彈簧吊字	Spring Type	字吊在彈簧上掉下來晃		載入一次	CSS+JS、SVG	標題、開場
+O25	文字標題	風格與材質	3D 翻牌	3D Flip	米白卡片逐張翻轉露出字		載入一次	CSS+JS	標題、開場、背景裝飾
+O26	文字標題	風格與材質	穿越相框	Camera Through	鏡頭穿過一個框，標題迎面而來		載入一次	CSS+JS	標題、開場、背景裝飾
+O27	文字標題	風格與材質	透視拉近	Perspective Zoom	標題躺在傾斜地板上，立起來迎面逼近		載入一次	CSS+JS、3D	標題、開場、背景裝飾
+O28	文字標題	風格與材質	方塊轉面	Cube Transition	主色方塊向上翻轉，另一面是標題		載入一次	CSS+JS	標題、開場、背景裝飾
+O29	背景	幾何與極簡	層次視差	Layer Parallax	遠近三層山景以不同速度滑入		載入一次	CSS+JS、SVG	背景裝飾、開場、標題
+O31	背景	幾何與極簡	漂浮物件	Floating Objects	球體、方框、圓環漂浮，標題在中間		載入一次	CSS+JS	背景裝飾、開場、標題
+O32	文字標題	進場與揭示	螺旋聚合	Spiral Reveal	字沿螺旋繞進來排成一行		載入一次	CSS+JS	標題、開場
+O33	文字標題	強調	衝擊拉近	Impact Zoom	標題從極大瞬間砸到定位並震動		載入一次	CSS+JS	標題、開場
+O34	圖形動態	視覺特效	HUD 組裝	HUD Assemble	儀表元件依序組裝起來，系統上線		載入一次	CSS+JS	背景裝飾、開場、標題
+O35	文字標題	進場與揭示	資料流	Data Stream	橫向切片從左右流入拼成標題		載入一次	CSS+JS	標題、開場
+O36	文字標題	風格與材質	像素解析	Pixel Build	從大顆粒馬賽克逐步解析成清晰字		載入一次	Canvas	標題、開場
+O37	背景	科技與能量	霓虹格線	Neon Grid	向地平線延伸的發光格線，標題霓虹		載入一次	CSS+JS	背景裝飾、開場、標題
+O38	文字標題	風格與材質	全像投影	Hologram Reveal	投影基座亮起，標題由下往上掃描浮現		載入一次	CSS+JS	標題、開場
+O39	文字標題	風格與材質	訊號故障	Signal Glitch	雜訊收訊中，標題從雜訊裡浮現		載入一次	JS 逐格	標題、開場
+O40	文字標題	風格與材質	矩陣字雨	Matrix Reveal	片假名字雨中浮出白色標題		載入一次	Canvas	標題、開場
+O41	圖形動態	變形與線條	液體融合	Liquid Morph	幾顆液滴流到中間融成一塊，標題浮出		載入一次	CSS+JS、SVG	背景裝飾、開場、圖示
+O42	文字標題	進場與揭示	剪紙疊層	Paper Cut	幾張撕邊的紙片疊進來，標題在最上層		載入一次	CSS+JS	標題、開場
+O43	文字標題	進場與揭示	墨水潑濺	Ink Splash	墨點由大到小接連潑上畫面，標題在墨裡		載入一次	CSS+JS	標題、開場
+O44	圖形動態	變形與線條	形狀變身	Shape Morph	圓變方、再變長條，最後成為標題底		載入一次	CSS+JS	背景裝飾、開場、圖示
+O45	文字標題	進場與揭示	緞帶揭示	Ribbon Reveal	一條斜緞帶掃過，標題跟著露出		載入一次	CSS+JS	標題、開場
+O46	文字標題	風格與材質	粒子集結	Particle Assemble	粒子從四周繞著旋進來聚成標題		載入一次	Canvas	標題、開場
+O47	文字標題	強調	斜切對齊	Typo Slice	標題被斜切成三片錯開，再啪地對齊		載入一次	CSS+JS	標題、開場
+O48	文字標題	進場與揭示	動態拼貼	Dynamic Collage	色紙字卡從四面飛來拼成一行		載入一次	CSS+JS	標題、開場
+O51	文字標題	進場與揭示	上下分合揭示	Split Reveal	標題上半從左、下半從右滑入合體		載入一次	CSS+JS	標題、開場
+O52	文字標題	進場與揭示	圖形變字	Shape Morph to Letter	主色圓變成方塊，變出第一個字，其餘字滑出		載入一次	CSS+JS	標題、開場
+O53	文字標題	進場與揭示	硬切字	Snap Typo	窄體字一個個啪地定住，最後一字主色		載入一次	CSS+JS	標題、開場
+O55	文字標題	進場與揭示	色塊擦過揭示	Dynamic Wipe	主色色帶橫掃過去，標題跟在後面出現		載入一次	CSS+JS	標題、開場
+O56	文字標題	強調	彈性標題	Elastic Title	標題橫向彈開再回彈，最後一字扭一下		載入一次	CSS+JS	標題、開場
+O61	文字標題	風格與材質	波浪字	Wave Typo	字一個接一個往上跳成波浪，中間字主色		載入一次	CSS+JS	標題、開場
+O62	文字標題	進場與揭示	刮開揭示	Scratch Reveal	幾道斜筆刮過畫面，標題在刮痕裡現身		載入一次	CSS+JS	標題、開場
+O63	文字標題	進場與揭示	散落聚合	Letter Scatter	斜體襯線字從散落的位置聚回一行		載入一次	CSS+JS	標題、開場
+O64	文字標題	風格與材質	描邊畫字	Outline Draw	字的輪廓被一筆畫出來，最後填上主色		載入一次	CSS+JS、SVG	標題、開場
+O65	圖形動態	爆發與序列	圓形爆開	Circle Burst	主色圓彈出，白字在圓裡彈出，外圈擴散		載入一次	CSS+JS	背景裝飾、開場、通知回饋
+O66	圖形動態	變形與線條	線條搭建	Line Build	外框、對角線、橫線依序畫出，再補一個主色方塊		載入一次	CSS+JS、SVG	背景裝飾、開場、圖示
+O70	圖形動態	變形與線條	放射掃描	Radial Sweep	放射條紋順時針掃出一圈，中央圓裡彈出標題		載入一次	CSS+JS	背景裝飾、開場、圖示
+O71	文字標題	進場與揭示	網格組字	Grid Assemble	淡格子底上，主色方格依序亮起拼成文字		載入一次	Canvas	標題、開場
+O72	圖形動態	爆發與序列	磁吸圖形	Magnetic Shapes	散在四周的圓、方、三角被吸過來排成一圈		載入一次	CSS+JS	背景裝飾、開場、標題
+O74	文字標題	風格與材質	視差揭示	Parallax Reveal	空心大字與實心標題以相反方向滑入，圓點慢慢跟		載入一次	CSS+JS	標題、開場、背景裝飾
+O76	文字標題	風格與材質	透視飛入（兩行）	Perspective Fly-in	兩行標題從躺平的透視面立起來飛到正面		載入一次	CSS+JS、3D	標題、開場、背景裝飾
+O77	文字標題	風格與材質	環繞鏡頭	Orbit Camera	標題像被鏡頭繞著拍一樣從側面轉到正面		載入一次	CSS+JS	標題、開場、背景裝飾
+O78	文字標題	風格與材質	紙張摺開	Paper Fold	標題像對摺的紙一樣上下兩半翻開		載入一次	CSS+JS	標題、開場、背景裝飾
+O80	文字標題	進場與揭示	旋轉揭示	Spin Reveal	標題從極小旋轉一圈半放大到定位，外圈虛線環慢轉		載入一次	CSS+JS	標題、開場
+O87	文字標題	進場與揭示	彈簧拼字	Spring Assemble	幾個字框從左邊彈進來排成一句		載入一次	CSS+JS	標題、開場
+O88	文字標題	進場與揭示	剪貼簿	Scrapbook	幾張色紙字卡飛進來，貼上膠帶		載入一次	CSS+JS	標題、開場
+O89	文字標題	進場與揭示	雜誌式揭示	Editorial Reveal	上下細線畫出，斜體小標與主色大標依序浮上		載入一次	CSS+JS	標題、開場
+O90	文字標題	進場與揭示	電影線揭示	Cinematic Line	一條線先畫出，標題從線的位置上下展開		載入一次	CSS+JS	標題、開場
+O91	文字標題	進場與揭示	毛玻璃面板	Glass Panel	彩色色塊在後面漂，毛玻璃卡片帶著標題浮上		載入一次	CSS+JS	標題、開場
+O92	圖形動態	變形與線條	品牌標誌揭示	Brand Logo Reveal	圓形標誌先出現、再填入主色菱形，字標撐開字距		載入一次	CSS+JS	背景裝飾、開場、圖示
+O93	圖形動態	視覺特效	產品聚光	Product Spotlight	深色舞台上一道光掃過產品剪影，浮出標籤		載入一次	CSS+JS	背景裝飾、開場、卡片
+O94	背景	幾何與極簡	極簡網格	Minimal Grid	2×2 的細框格子依序出現，裡面是編號、圓、三角、方		載入一次	CSS+JS	背景裝飾、開場
+O95	文字標題	進場與揭示	外框擴張	Frame Expansion	主色小方框從中心撐大成外框，斜體標題浮現		載入一次	CSS+JS	標題、開場
+O96	文字標題	進場與揭示	高級標題	Premium Title	金色細線上下畫出，襯線標題撐開字距		載入一次	CSS+JS	標題、開場
+W01	文字標題	強調	閃電砸落	Lightning Strike	強光閃兩下，文字從大砸下並微震		載入一次	CSS+JS、SVG	標題、開場
+W02	文字標題	退場	雷射切斷	Laser Cut	雷射橫切文字，上下兩半錯開再合回		載入一次	CSS+JS	標題、轉場
+W03	文字標題	強調	硬幣翻轉	Coin Flip	每個字像硬幣翻兩圈並跳起		載入一次	CSS+JS	標題、電商
+W04	文字標題	退場	爆炸四散	Explode Out	文字蓄力後往四面八方炸飛，再飛回		載入一次	CSS+JS	標題、轉場
+W05	文字標題	退場	粒子消散	Disintegrate	由左到右逐字模糊、化成方塊粒子飄走		載入一次	CSS+JS	標題、轉場
+W06	文字標題	強調	心跳放大	Heartbeat Zoom	咚咚兩次放大，同時擴散兩圈波紋		載入一次	CSS+JS	標題
+W07	文字標題	風格與材質	文字萬花筒	Text Kaleido	同一個字複製 12 份放射排列並旋轉呼吸		載入一次	CSS+JS	標題、背景裝飾、開場
+W08	文字標題	強調	倒數砸落	Number Slam	3、2、1、GO! 依序從大砸下		載入一次	CSS+JS	標題、數據圖表、開場
+W09	文字標題	換字與流動	波浪文字	Wave Letters	每個字依序上下起伏並微擺，形成波浪		自動循環	CSS+JS	標題、背景裝飾
+W11	文字標題	換字與流動	文字雨	Letter Rain	整面直排文字像雨一樣往下落		自動循環	CSS+JS	標題、背景裝飾
+W12	文字標題	強調	放大鏡	Magnifier Lens	放大鏡左右移動，鏡片內的字放大變色		載入一次	CSS+JS	標題
+W14	文字標題	退場	骨牌倒下	Domino Letters	每個字以右下角為支點依序倒下		載入一次	CSS+JS	標題、轉場
+W15	文字標題	風格與材質	漸層流動	Gradient Flow	多色漸層在粗體字裡持續流動		載入一次	CSS+JS	標題、開場
+W16	文字標題	風格與材質	圓環文字	Circle Text	兩圈環狀文字反向旋轉		載入一次	CSS+JS、SVG	標題、背景裝飾、開場
+W17	文字標題	風格與材質	水面倒影	Water Reflection	文字下方的倒影像水波一樣搖晃		載入一次	CSS+JS	標題
+W18	文字標題	換字與流動	逐字彈跳	Letter Bounce	一次一個字壓扁、彈起、落地		自動循環	CSS+JS	標題、背景裝飾
+W19	文字標題	換字與流動	文字旗幟	Text Flag	字依序 3D 翻轉傾斜，像旗子迎風飄		自動循環	CSS+JS	標題、背景裝飾
+W20	文字標題	強調	重力反轉	Gravity Flip	字往上掉並翻成倒立，再掉回來		載入一次	CSS+JS	標題
+W21	文字標題	進場與揭示	磁鐵吸附	Magnet Pull	散開模糊的字被吸到中心定位		載入一次	CSS+JS	標題、開場
+W22	文字標題	換字與流動	脈動格子	Word Pulse Grid	同一個字排成格子，從中心一圈圈脈動		自動循環	CSS+JS	標題、背景裝飾
+W24	文字標題	進場與揭示	文字扇	Text Fan	同一個字疊 7 份像扇子展開		載入一次	CSS+JS	標題、開場
+W25	文字標題	換字與流動	卡拉 OK 小球	Karaoke Ball	小球一字一字跳，落到哪個字就點亮		載入一次	CSS+JS	標題、影片簡報
+W26	文字標題	換字與流動	鐘擺搖晃	Swing Letters	每個字掛在頂端小點上左右擺		自動循環	CSS+JS	標題、背景裝飾
+W27	文字標題	退場	像素溶解	Pixel Dissolve	方格一格格蓋住文字再一格格消失		載入一次	CSS+JS	標題、轉場
+W28	文字標題	換字與流動	圓環換字	Rotating Words	圓角方塊裡的字上下翻轉切換，外圈文字環慢轉		載入一次	CSS+JS、SVG	標題
+W29	文字標題	進場與揭示	殘影疾走	Blur Trail	帶 4 層殘影從左衝進中央再衝出右側		載入一次	CSS+JS	標題、開場
+W30	文字標題	換字與流動	棋盤翻轉	Checker Words	棋盤格文字依斜向波浪翻面		自動循環	CSS+JS	標題、背景裝飾
+W31	文字標題	換字與流動	∞ 軌道	Roller Path	每個字沿 ∞ 形虛線軌道依序奔跑		自動循環	JS 逐格、SVG	標題、背景裝飾
+W32	文字標題	換字與流動	洗牌重排	Shuffle Letters	字隨機互換位置幾次後歸位排整齊		載入一次	CSS+JS	標題、電商
+W34	文字標題	強調	顫抖穩定	Jitter Settle	劇烈抖動後幅度變小停住		載入一次	CSS+JS	標題
+W35	文字標題	風格與材質	彈性拉伸	Elastic Wave Stretch	每個字以底部為準縱向拉長成波浪		載入一次	CSS+JS	標題
+W36	文字標題	進場與揭示	墨水暈開	Ink Bleed	模糊墨團收斂成清晰的字		載入一次	CSS+JS	標題、開場
+W38	文字標題	風格與材質	字體樣本	Text Mosaic	每格不同字體，依序反白亮起		載入一次	CSS+JS	標題
+W39	文字標題	退場	崩落	Crumble Down	字先歪斜，再受重力掉落，最後落回重組		載入一次	CSS+JS	標題、轉場
+W40	文字標題	換字與流動	漂浮	Float Drift	每個字以不同速度緩慢漂浮帶光暈		自動循環	CSS+JS	標題、背景裝飾
+C01	字卡字幕	綜藝與質感	描邊彈出	Outline Pop	粗描邊字砰一聲彈出來		載入一次	CSS+JS	影片簡報、標題
+C02	字卡字幕	綜藝與質感	雙重描邊	Double Stroke	兩層描邊做出主角感的大標		載入一次	CSS+JS	影片簡報、標題
+C03	字卡字幕	綜藝與質感	漸層衝擊	Gradient Impact	漸層字咚地出現並帶粗描邊		載入一次	CSS+JS	影片簡報、標題
+C04	字卡字幕	綜藝與質感	斜貼貼紙	Tilted Sticker	白色貼紙斜斜貼上，上方一條膠帶		載入一次	CSS+JS	影片簡報、標題
+C05	字卡字幕	綜藝與質感	震動強調	Shake Emphasis	主色字劇烈震動傳達危險		載入一次	CSS+JS	影片簡報、標題
+C06	字卡字幕	綜藝與質感	爆炸對話框	Burst Bubble	尖刺爆炸框砰地撐開，中間一個大字		載入一次	CSS+JS	影片簡報、標題
+C07	字卡字幕	綜藝與質感	色塊雙行	Color Block Telop	兩行字分別放在主色與深色色塊上		載入一次	CSS+JS	影片簡報、標題
+C08	字卡字幕	綜藝與質感	排名大數字	Pop Number	超大數字彈出，旁邊小字標名次		載入一次	CSS+JS	影片簡報、標題、數據圖表
+C09	字卡字幕	標籤與字幕	下方名牌	Lower Third	左下角主色直條帶出姓名與職稱		載入一次	CSS+JS	影片簡報
+C10	字卡字幕	標籤與字幕	紙膠帶標籤	Tape Label	像紙膠帶一樣斜貼的標籤		載入一次	CSS+JS	影片簡報
+C11	字卡字幕	標籤與字幕	緞帶橫幅	Ribbon Banner	兩端燕尾的緞帶橫幅展開		載入一次	CSS+JS	影片簡報、通知回饋
+C13	字卡字幕	標籤與字幕	側標新聞條	Side Tab	左側直排小標＋右側新聞字條		載入一次	CSS+JS	影片簡報、通知回饋
+C14	字卡字幕	標籤與字幕	警示斜紋	Stripe Caution	黃黑斜紋帶上的警告字		載入一次	CSS+JS	影片簡報
+C15	字卡字幕	標籤與字幕	對話泡泡	Speech Bubble	帶尾巴的圓角對話框彈出		載入一次	CSS+JS	影片簡報、AI
+C16	字卡字幕	標籤與字幕	心聲雲朵	Thought Cloud	雲朵形思考框和三顆小圓點		載入一次	CSS+JS	影片簡報
+C17	字卡字幕	標籤與字幕	標準字幕	Clean Subtitle	白字加深色描邊的基本字幕		載入一次	純 CSS	影片簡報
+C18	字卡字幕	標籤與字幕	黑底字幕	Black Box Caption	半透明黑底提高可讀性		載入一次	純 CSS	影片簡報
+C19	字卡字幕	標籤與字幕	電影黃字幕	Yellow Subtitle	電影風的黃色字幕		載入一次	CSS+JS	影片簡報
+C20	字卡字幕	標籤與字幕	卡拉 OK 填色	Karaoke Fill	歌詞由左到右被顏色塗滿		載入一次	純 CSS	影片簡報
+C21	字卡字幕	標籤與字幕	打字字幕	Typewriter Caption	字幕一個字一個字打出來		載入一次	CSS+JS	影片簡報
+C22	字卡字幕	標籤與字幕	逐詞強調字幕	Word Pop Caption	強調色依序移到正在說的詞上		載入一次	CSS+JS	影片簡報
+C23	字卡字幕	標籤與字幕	雙色字幕	Two-Tone Caption	只把重要的詞換成主色並放大		載入一次	純 CSS	影片簡報、標題
+C24	字卡字幕	標籤與字幕	漸層底字幕	Gradient Bar Caption	字幕放在由下往上的深色漸層上		載入一次	純 CSS	影片簡報
+C25	字卡字幕	綜藝與質感	霓虹燈	Neon Glow	霓虹管通電亮起並帶光暈		載入一次	CSS+JS	影片簡報、標題
+C26	字卡字幕	綜藝與質感	故障字卡	Glitch Telop	RGB 錯位與切片的異常感		載入一次	CSS+JS	影片簡報、標題
+C27	字卡字幕	綜藝與質感	復古像素	Retro Pixel	點陣字一格一格打出來		載入一次	CSS+JS	影片簡報、標題、電商
+C28	字卡字幕	綜藝與質感	鍍鉻金屬	Chrome Metal	銀色金屬字，光澤由左掃到右		載入一次	CSS+JS	影片簡報、標題
+C29	字卡字幕	綜藝與質感	金箔	Gold Foil	金色字上的光澤流動		載入一次	CSS+JS	影片簡報、標題
+C30	字卡字幕	綜藝與質感	立體方塊字	3D Block	多層陰影疊出厚度的立體字		載入一次	CSS+JS	影片簡報、標題
+C31	字卡字幕	綜藝與質感	描線上色	Outline Draw	先描出輪廓再填上顏色		載入一次	CSS+JS、SVG	影片簡報、標題
+C32	字卡字幕	綜藝與質感	聚光燈	Spotlight Text	圓形聚光燈掃過，照到的字才亮		載入一次	CSS+JS	影片簡報、標題
+C33	字卡字幕	典雅	明朝標題	Mincho Title	細線與明體的安靜標題		載入一次	CSS+JS	影片簡報、開場
+C34	字卡字幕	典雅	直書落款	Vertical Mincho	直排明體搭配朱色落款		載入一次	CSS+JS	影片簡報
+C35	字卡字幕	典雅	朱印	Hanko Seal	朱紅印章砰地蓋下		載入一次	CSS+JS	影片簡報
+C36	字卡字幕	典雅	淡雅浮現	Fade Elegance	從模糊慢慢清晰浮現		載入一次	CSS+JS	影片簡報
+C37	字卡字幕	典雅	底線揭示	Underline Reveal	先畫一條線，標題從線上升起		載入一次	CSS+JS	影片簡報、標題
+C38	字卡字幕	典雅	四角框	Corner Frame	四個角的括號收攏框住重點		載入一次	CSS+JS	影片簡報、標題
+C39	字卡字幕	典雅	章節卡	Chapter Card	章節編號、章名與主標依序出現		載入一次	CSS+JS	影片簡報、標題
+C40	字卡字幕	典雅	片尾名單	End Credit	職稱與名字兩欄緩慢往上捲		載入一次	CSS+JS	影片簡報
+K01	輪播	基本與版面	基本輪播	Basic Slider	左右箭頭加圓點分頁，一次一張		切換時	CSS+JS	輪播、背景裝飾、卡片
+K02	輪播	基本與版面	動態圓點	Dynamic Bullets	張數多時圓點只顯示附近幾顆，其餘縮小		切換時	CSS+JS	輪播
+K03	輪播	基本與版面	進度條分頁	Progress Pagination	上方細進度條顯示看到第幾張		切換時	CSS+JS	輪播、載入
+K04	輪播	基本與版面	頁碼分頁	Fraction Pagination	下方顯示「3 / 6」頁碼		切換時	CSS+JS	輪播
+K05	輪播	基本與版面	自訂分頁	Custom Pagination	分頁改成數字或文字標籤		切換時	CSS+JS	輪播、選單導覽
+K06	輪播	基本與版面	捲軸輪播	Scrollbar	下方可拖曳的捲軸，露出下一張的一部分		切換時	CSS+JS	輪播、卡片
+K07	輪播	基本與版面	自動播放與暫停	Autoplay with Pause	自動輪播，右下角有暫停鈕與倒數進度環		切換時	CSS+JS	輪播、背景裝飾
+K08	輪播	基本與版面	無限循環多張	Infinite Loop	一次三張，無限循環		切換時	CSS+JS	輪播、卡片、背景裝飾
+K09	輪播	基本與版面	鍵盤與滾輪	Keyboard & Mousewheel	方向鍵與滑鼠滾輪都能切換		切換時	CSS+JS	輪播
+K10	輪播	基本與版面	垂直輪播	Vertical Slider	上下切換，右側直排圓點		切換時	CSS+JS	輪播、通知回饋
+K11	輪播	基本與版面	一次多張	Slides Per View	一次顯示三張卡片，間距固定		切換時	CSS+JS	輪播、卡片
+K12	輪播	基本與版面	置中聚焦	Centered Slides	目前那張置中，兩側露出一半		切換時	CSS+JS	輪播、卡片、背景裝飾
+K13	輪播	基本與版面	自動寬度	Auto Width	每張依內容寬度排列，像標籤列		切換時	CSS+JS	輪播、卡片、選單導覽
+K14	輪播	基本與版面	自由捲動	Free Mode	像一般捲動一樣帶慣性，不強制停在整張		切換時	CSS+JS	輪播、卡片
+K15	輪播	基本與版面	格狀輪播	Grid	兩列格子一起滑動		切換時	CSS+JS	輪播、卡片
+K16	輪播	基本與版面	響應式張數	Breakpoints	依螢幕寬度改變一次顯示幾張		切換時	CSS+JS	輪播、卡片
+K17	輪播	基本與版面	高度自適應	Auto Height	容器高度跟著目前那張的內容變		切換時	CSS+JS	輪播、卡片、通知回饋
+K18	輪播	基本與版面	巢狀輪播	Nested Swipers	外層左右切換，其中一張裡面再上下切換		切換時	CSS+JS	輪播、卡片
+K19	輪播	切換效果	淡入淡出	Fade Effect	不滑動，直接交叉淡化		切換時	CSS+JS	輪播、背景裝飾
+K20	輪播	切換效果	立方體	Cube Effect	像轉動立方體一樣換面		切換時	CSS+JS、3D	輪播
+K21	輪播	切換效果	封面流	Coverflow	中間正面，兩側旋轉傾斜排開		切換時	CSS+JS、3D	輪播、卡片
+K22	輪播	切換效果	翻面	Flip Effect	整張像翻牌一樣翻到下一張		切換時	CSS+JS、3D	輪播、卡片
+K23	輪播	切換效果	疊卡	Cards Effect	一疊卡片，滑走最上面那張		切換時	CSS+JS、3D	輪播、卡片
+K24	輪播	切換效果	創意：後退淡出	Creative · Push Back	舊的往後退縮小，新的從右邊推進來		切換時	CSS+JS、3D	輪播、背景裝飾
+K25	輪播	切換效果	創意：左右退場	Creative · Side Depth	兩側的張往後退成景深		切換時	CSS+JS、3D	輪播
+K26	輪播	切換效果	創意：覆蓋滑入	Creative · Slide Over	新的一張蓋過舊的，舊的只微微後移		切換時	CSS+JS、3D	輪播
+K27	輪播	切換效果	創意：上下翻轉	Creative · Rotate X	沿水平軸翻轉並退到深處		切換時	CSS+JS、3D	輪播
+K28	輪播	切換效果	創意：旋轉甩出	Creative · Spin Out	舊的旋轉 90° 甩到一側		切換時	CSS+JS、3D	輪播
+K29	輪播	切換效果	視差輪播	Parallax	背景、標題、內文以不同速度移動		切換時	CSS+JS、3D	輪播、背景裝飾
+K30	輪播	圖庫與其他	縮圖連動	Thumbs Gallery	大圖下方一排縮圖，點縮圖切換		切換時	CSS+JS	輪播、卡片
+K31	輪播	圖庫與其他	縮放檢視	Zoom	雙擊或按鈕放大看細節		切換時	CSS+JS	輪播、卡片
+K32	輪播	圖庫與其他	延遲載入	Lazy Loading	滑到才載圖，載入中顯示轉圈		切換時	CSS+JS	輪播、卡片
+K33	輪播	圖庫與其他	雙輪播連動	Two-way Controller	兩個輪播互相控制		切換時	CSS+JS	輪播、卡片
+K34	輪播	圖庫與其他	網址同步	Hash Navigation	每張有自己的網址，可直接分享		切換時	CSS+JS	輪播、卡片
+K35	輪播	圖庫與其他	虛擬投影片	Virtual Slides	上千張也只渲染看得到的幾張		切換時	CSS+JS	輪播、卡片
+K36	輪播	圖庫與其他	Logo 跑馬牆	Logo Marquee	合作單位 logo 無限橫向移動，滑過暫停		切換時	純 CSS	輪播、開場
+K37	輪播	圖庫與其他	原生捲動吸附	CSS Scroll Snap	不用套件，靠 scroll-snap 做輪播		切換時	CSS+JS	輪播
+K38	輪播	圖庫與其他	限時動態	Stories	上方分段進度條，時間到自動跳下一則		切換時	CSS+JS	輪播、影片簡報
+K39	輪播	圖庫與其他	首頁大圖輪播	Hero Slider	滿版大圖緩慢推鏡，左下標題，附暫停鈕		切換時	CSS+JS	輪播、背景裝飾
+K40	輪播	圖庫與其他	快訊跑馬燈	News Ticker	左側固定標籤，右側快訊逐則上滑		切換時	CSS+JS	輪播、通知回饋
+K41	輪播	圖庫與其他	評論輪播	Testimonial	引言淡入切換，頭像與名字跟著換		切換時	CSS+JS	輪播、電商、開場
+K42	輪播	圖庫與其他	3D 環形輪播	3D Ring	卡片圍成一圈在 3D 空間旋轉		切換時	CSS+JS、3D	輪播
+K43	輪播	圖庫與其他	時間軸輪播	Timeline Carousel	上方年份軸，下方內容跟著切換		切換時	CSS+JS	輪播
+K44	輪播	圖庫與其他	無障礙輪播	Accessible Carousel (APG)	依 W3C APG 規範：暫停鈕、焦點停播、分頁有標籤		切換時	CSS+JS	輪播
+A01	載入與狀態	AI 狀態	逐字生成	Token Stream	AI 回覆一小段一小段長出來，結束時游標消失		狀態改變	CSS+JS	AI、通知回饋
+A02	載入與狀態	AI 狀態	對方輸入中	Typing Indicator	三個點依序彈跳，表示正在準備回覆		狀態改變	CSS+JS	AI、載入
+A03	載入與狀態	AI 狀態	信心收斂	Confidence Settle	可信度指標先擺盪，查證完成後穩定下來並標出來源數		狀態改變	CSS+JS	AI、通知回饋
+A04	載入與狀態	AI 狀態	轉接服務	Agent Handoff	AI 把對話交給真人客服，紀錄沿弧線傳遞過去		狀態改變	CSS+JS	AI、轉場
+A05	載入與狀態	AI 狀態	部分成功	Partial Success	批次送出後逐格標出成功與失敗，最後給摘要與只重送失敗的按鈕		狀態改變	CSS+JS	AI、通知回饋
+A06	載入與狀態	AI 狀態	自動重試	Retry Orbit	連線失敗時小點繞圈重試，倒數後再連，最後成功		狀態改變	CSS+JS、SVG	AI、通知回饋、載入
+A07	載入與狀態	AI 狀態	稍候再試	Rate Limit Cooldown	送出太頻繁時按鈕進入冷卻倒數，時間到再恢復		狀態改變	CSS+JS、SVG	AI、通知回饋、按鈕
+A08	載入與狀態	AI 狀態	樂觀更新退回	Optimistic Rollback	先立刻顯示成功，伺服器失敗時平順退回並說明		狀態改變	CSS+JS	AI、通知回饋
+F01	按鈕與互動	表單與開關	驗證碼輸入	PIN / OTP Input	六格驗證碼逐格輸入、自動跳格，完成時整排變綠		點擊	CSS+JS	表單
+F02	按鈕與互動	按鈕	複製按鈕	Copy Button	按下後圖示換成勾、文字變「已複製」，再自動復原		點擊	CSS+JS	按鈕、通知回饋
+F03	按鈕與互動	按鈕	送出狀態按鈕	Submit States	一顆按鈕依序表現待送出、處理中、成功		點擊	CSS+JS	按鈕、表單、載入
+F04	按鈕與互動	回饋與通知	通知堆疊	Toast Stack	多則通知疊成一落，新通知把舊的往後推		狀態改變	CSS+JS	通知回饋
+F05	按鈕與互動	表單與開關	焦點接力	Focus Relay	同一個焦點框在欄位間移動並變形，看得出焦點去了哪裡		鍵盤聚焦	CSS+JS	表單
+F06	選單與導覽	彈窗與提示框	延遲提示	Delayed Tooltip	游標快速掠過不打擾，停留 0.5 秒才出現提示		滑入	CSS+JS	提示、選單導覽
+F07	按鈕與互動	表單與開關	勾選描繪	Checkbox Draw	勾選時方框填色，勾號像手寫一樣畫出來		點擊	CSS+JS	表單
+F08	按鈕與互動	回饋與通知	狀態標籤	Status Pill	案件狀態膠囊依進度換色、換字、變寬		狀態改變	CSS+JS、SVG	通知回饋
+E01	文字標題	強調	手繪圈註	Hand-drawn Annotation	像用筆在重點字上畫圈、畫底線		載入一次	純 CSS、SVG	標題
+E02	文字標題	進場與揭示	塗黑揭示	Redacted Reveal	黑條遮住的字依序被抽掉，露出內容		載入一次	純 CSS	標題、開場、通知回饋
+E03	文字標題	強調	掃描重點	Scanning Highlight	一道亮帶掃過文字，掃到的地方變主色		載入一次	純 CSS	標題
+E04	載入與狀態	載入與進度	文字載入中	Text Loading	字一個個呼吸發亮，下方細線來回掃，表示正在載入		等待載入	純 CSS	載入
+E05	文字標題	進場與揭示	溫和浮現	Gentle Rise	字從模糊與微下方輕輕浮上來，適合正式場合		載入一次	純 CSS	標題、開場
+E06	文字標題	風格與材質	漸層描邊字	Gradient Outline Text	空心字的描邊是一條流動的漸層		載入一次	純 CSS、SVG	標題
+E07	文字標題	風格與材質	凸版壓印	Letterpress	字像被壓進厚紙裡，上暗下亮		自動循環	純 CSS	標題、背景裝飾
+E08	文字標題	風格與材質	壓印標籤	Embossed Label	像標籤機一個字一個字打在膠帶上		自動循環	純 CSS	標題、背景裝飾
+E09	文字標題	風格與材質	孔版印刷	Risograph	兩色油墨疊印、輕微套色不準與顆粒		自動循環	純 CSS	標題、背景裝飾
+E10	文字標題	風格與材質	網點字	Halftone Text	文字用網點填滿，網點大小緩慢呼吸		自動循環	純 CSS	標題、背景裝飾
+E11	文字標題	風格與材質	顆粒漸層	Grainy Gradient	流動的漸層字加上底片顆粒		自動循環	純 CSS、SVG	標題、背景裝飾
+E12	文字標題	風格與材質	珍珠光	Iridescent	像貝殼或鐳射紙一樣的柔和虹彩		自動循環	純 CSS	標題、背景裝飾、開場
+E13	文字標題	風格與材質	玻璃字	Glass Text	半透明玻璃質感的字，後方色塊緩慢流動		自動循環	純 CSS	標題、背景裝飾
+E14	文字標題	風格與材質	刺繡字	Embroidery	虛線縫線沿著字形一針一針繡出來		自動循環	純 CSS、SVG	標題、背景裝飾
+E15	文字標題	風格與材質	粉筆字	Chalkboard	黑板上用粉筆寫出來的字，邊緣粗糙帶粉塵		自動循環	純 CSS、SVG	標題、背景裝飾
+E16	文字標題	風格與材質	極光漸層	Aurora Gradient	多團柔和的光在字裡緩慢流動		載入一次	純 CSS	標題、背景裝飾
+E17	文字標題	風格與材質	終端機文字	CRT Terminal	綠色磷光終端機逐字打出，帶掃描線		載入一次	CSS+JS	標題
+E18	文字標題	風格與材質	點陣字	Dot Matrix	文字由一顆顆圓點組成，逐欄點亮		載入一次	Canvas	標題
+E19	文字標題	風格與材質	紅藍立體	Anaglyph 3D	紅、青兩色錯開，像戴 3D 眼鏡看的字		載入一次	純 CSS	標題
+E20	文字標題	風格與材質	雙色調	Duotone	字被一條水平線分成上下兩色，分界線上下移動		載入一次	純 CSS	標題
+D01	選單與導覽	側欄與浮出選單	揭開	Reveal	頁面往右滑開，露出原本就躺在下面的選單		點擊	CSS+JS	選單導覽
+D02	選單與導覽	側欄與浮出選單	推開	Push	選單從左邊滑入，同時把頁面推往右邊		點擊	CSS+JS	選單導覽
+D03	選單與導覽	側欄與浮出選單	同步滑入	Slide Along	選單在底層從半個寬度外滑入，速度比頁面慢，帶出層次		點擊	CSS+JS	選單導覽
+D04	選單與導覽	側欄與浮出選單	反向滑出	Reverse Slide Out	選單從右往左歸位，方向與頁面相反		點擊	CSS+JS	選單導覽
+D05	選單與導覽	側欄與浮出選單	旋轉推開	Rotate Pusher	選單推開頁面時，兩者沿接縫微微折出角度		點擊	CSS+JS、3D	選單導覽
+D06	選單與導覽	側欄與浮出選單	3D 轉入	3D Rotate In	選單像門片一樣從 90 度轉進來		點擊	CSS+JS、3D	選單導覽
+D07	選單與導覽	側欄與浮出選單	3D 轉出	3D Rotate Out	選單從反方向 90 度轉出來攤平		點擊	CSS+JS、3D	選單導覽
+D08	選單與導覽	側欄與浮出選單	頁面縮退	Scale Down Pusher	選單蓋上來時，後面的頁面往後縮小		點擊	CSS+JS	選單導覽
+D09	選單與導覽	側欄與浮出選單	選單放大	Scale Up	頁面滑開時，選單從後方放大浮上來		點擊	CSS+JS、3D	選單導覽
+D10	選單與導覽	側欄與浮出選單	縮退旋轉	Scale & Rotate Pusher	頁面往後縮並轉一個角度，讓出空間給選單		點擊	CSS+JS、3D	選單導覽
+D11	選單與導覽	側欄與浮出選單	開門	Open Door	頁面以右緣為門軸往內轉，選單從左側滑入		點擊	CSS+JS、3D	選單導覽
+D12	選單與導覽	側欄與浮出選單	從上落下	Fall Down	頁面滑開後，選單從上方落下就位		點擊	CSS+JS	選單導覽
+D13	選單與導覽	側欄與浮出選單	延遲 3D 翻開	Delayed 3D Rotate	頁面先移開，選單晚 0.1 秒以左緣為軸翻開		點擊	CSS+JS、3D	選單導覽
+H01	選單與導覽	捲動與標頭	大標頭縮小	Shrink on Scroll	捲動後標頭從大變小，留下精簡版		捲動	CSS+JS	選單導覽
+H02	選單與導覽	捲動與標頭	下捲隱藏上捲出現	Hide on Scroll Down	往下讀時標頭讓位，往回捲立刻出現		捲動	CSS+JS	選單導覽
+H03	選單與導覽	捲動與標頭	摺出子選單	Fold-down Sub Nav	捲到特定段落時，第二層選單像紙片一樣往下摺出		捲動	CSS+JS、3D	選單導覽
+H04	選單與導覽	捲動與標頭	浮動卡片標頭	Detached Header	捲動後標頭脫離頂端，縮成浮在上方的卡片		捲動	CSS+JS	選單導覽
+H05	選單與導覽	捲動與標頭	方塊翻轉換列	Cube Flip Nav	主選單往上翻走、子選單從下翻上，像方塊轉一面		捲動	CSS+JS、3D	選單導覽
+H06	選單與導覽	捲動與標頭	標頭換色	Color Change	捲到不同段落，標頭底色與文字色跟著換		捲動	CSS+JS	選單導覽
+H07	選單與導覽	捲動與標頭	收合成選單鈕	Collapse to Menu Box	捲動後整條標頭縮成角落的一顆選單方塊		捲動	CSS+JS	選單導覽
+H08	選單與導覽	捲動與標頭	全螢幕展開	Fullscreen Header	標頭向下展開蓋滿畫面，變成全螢幕選單		捲動	CSS+JS	選單導覽
+P01	選單與導覽	側欄與浮出選單	頂部側邊雙選單	Top & Side	內容往右下移開，同時露出頂部列與側邊選單		點擊	CSS+JS	選單導覽
+P02	選單與導覽	側欄與浮出選單	側滑選單	Side Slide	選單以加速減速曲線滑入，圖示列依序跟上		點擊	CSS+JS	選單導覽
+P03	選單與導覽	側欄與浮出選單	角落方塊	Corner Box	方形選單從左上角斜斜滑出，內容往右下讓開		點擊	CSS+JS	選單導覽
+P04	選單與導覽	側欄與浮出選單	巢狀角落方塊	Nested Corner Box	第二層選單從角落再滑出一塊，壓在第一層上面		點擊	CSS+JS	選單導覽
+P05	選單與導覽	側欄與浮出選單	頂部展開	Top Expand	選單按鈕本身往右延伸成整條頂部列		點擊	CSS+JS	選單導覽
+P06	選單與導覽	側欄與浮出選單	角落果凍	Corner Morph	從左下角按鈕長出面板，像果凍一樣晃幾下才定型		點擊	CSS+JS	選單導覽
+P07	選單與導覽	側欄與浮出選單	彈性邊緣	Elastic Edge	側欄滑入時右緣像橡皮一樣鼓起再彈回平整		點擊	CSS+JS、SVG	選單導覽
+P08	選單與導覽	側欄與浮出選單	泡泡選單	Bubble	選單從一顆鼓起的泡泡撐開成完整面板		點擊	CSS+JS、SVG	選單導覽
+P09	選單與導覽	側欄與浮出選單	波浪底欄	Wave	底部面板帶著波浪邊緣升起，浪頭慢慢撫平		點擊	CSS+JS、SVG	選單導覽
+L01	選單與導覽	指示線與分頁	滑動短線	Sliding Bar	一條短線在項目間滑動，帶一點回彈		點擊	CSS+JS	選單導覽
+L02	選單與導覽	指示線與分頁	上下反向展開	Opposite Lines	上線從左、下線從右同時長出		點擊	CSS+JS	選單導覽
+L03	選單與導覽	指示線與分頁	中央展開粗線	Center Grow	4px 粗底線從中間往兩側長出		點擊	CSS+JS	選單導覽
+L04	選單與導覽	指示線與分頁	四邊同時框起	Box Draw	左右豎線與上下橫線同時伸展，把目前項目框起來		點擊	CSS+JS	選單導覽
+L05	選單與導覽	指示線與分頁	先豎後橫框線	Two-step Box	先長出左右豎線，再補上上下橫線		點擊	CSS+JS	選單導覽
+L06	選單與導覽	指示線與分頁	順時針描框	Clockwise Trace	四條邊依序順時針畫出，像筆繞一圈		點擊	CSS+JS	選單導覽
+L07	選單與導覽	指示線與分頁	短點撐開成框	Dots to Box	四邊從四個短點同時撐開成完整外框		點擊	CSS+JS	選單導覽
+L08	選單與導覽	指示線與分頁	先側後上下框	Sides then Caps	先畫左右，再從左往右補上上下兩邊		點擊	CSS+JS	選單導覽
+L09	選單與導覽	指示線與分頁	壓扁拉長底線	Squash Line	底線從又短又粗的狀態壓扁拉長成細線		點擊	CSS+JS	選單導覽
+L10	選單與導覽	指示線與分頁	波浪線劃過	Wavy Swipe	一條手繪波浪線從右滑過，停下時變成直線		點擊	CSS+JS	選單導覽
+L11	選單與導覽	指示線與分頁	底線從上落下	Drop Line	底線從文字上方掉下來落到底部		點擊	CSS+JS	選單導覽
+L12	選單與導覽	指示線與分頁	延遲回畫底線	Delayed Underline	文字先跳一下，底線才由右往左畫出		點擊	CSS+JS	選單導覽
+L13	選單與導覽	指示線與分頁	兩端浮起合線	Rising Ends	兩端短線先浮上來，中段再補滿成完整底線		點擊	CSS+JS	選單導覽
+L14	選單與導覽	指示線與分頁	雙線滑動壓縮	Squeeze Slide	上下兩條線一起滑到新項目，途中先縮短再伸長		點擊	CSS+JS	選單導覽
+L15	選單與導覽	指示線與分頁	底線加箭頭	Arrow Pointer	底線展開後，下方冒出一個小三角箭頭		點擊	CSS+JS	選單導覽
+L16	選單與導覽	指示線與分頁	滑入繞框閃動	Hover Trace	游標停在非目前項目時，四邊線依序繞一圈閃過		點擊	CSS+JS	選單導覽
+R01	選單與導覽	主選單	螢光筆底色	Highlighter	名稱下半部被螢光色帶從左刷過，說明文字微微右移		滑入	CSS+JS	選單導覽
+R02	選單與導覽	主選單	刪除線與揭示	Strike & Reveal	一條粗線從左劃過名稱，下方說明同時被揭開		滑入	CSS+JS	選單導覽
+R03	選單與導覽	主選單	編號色條跳字	Number & Jump	前方編號變色、上方色條長出，名稱字母依序跳一下		滑入	CSS+JS	選單導覽
+R04	選單與導覽	主選單	色塊升起逐字說明	Rise & Type	名稱後方色塊從下長上來，說明文字逐字浮現		滑入	CSS+JS	選單導覽
+R05	選單與導覽	主選單	右移加短橫	Nudge & Dash	名稱往右推一點，左側長出一條短橫線		滑入	CSS+JS	選單導覽
+R06	選單與導覽	主選單	色塊掃過留線	Wipe & Strike	色塊從左掃過名稱，掃完留下一條中線		滑入	CSS+JS	選單導覽
+R07	選單與導覽	主選單	反白方塊游標	Invert & Cursor	名稱反白，左側方塊游標閃爍，像終端機選取		滑入	CSS+JS	選單導覽
+R08	選單與導覽	主選單	掃過換成說明	Swap Label	白色色塊掃過後，名稱換成說明文字		滑入	CSS+JS	選單導覽
+Y01	按鈕與互動	卡片	疊層浮起	Lift Layers	後方紙片沿 Z 軸一層層浮出，先微傾再回正		滑入	CSS+JS、3D	卡片
+Y02	按鈕與互動	卡片	從後方翻起	Flip Up	後方紙片從平躺翻起、由遠而近依序就位		滑入	CSS+JS、3D	卡片
+Y03	按鈕與互動	卡片	散亂疊紙	Messy Pile	紙片微微放大並左右交錯歪斜，像一疊散開的紙		滑入	CSS+JS、3D	卡片
+Y04	按鈕與互動	卡片	彈性展開	Elastic Spread	疊層沿 Z 軸彈出，帶明顯的彈性回彈		滑入	CSS+JS、3D	卡片
+Y05	按鈕與互動	卡片	扇形轉開	Fan Out	整疊先往右甩 12 度，再一層層轉成扇形		滑入	CSS+JS、3D	卡片
+Y06	按鈕與互動	卡片	前傾彈開	Tilt Spring	疊層往前傾倒並帶彈性，像書頁被撥開		滑入	CSS+JS、3D	卡片
+Y07	按鈕與互動	卡片	擠壓彈起	Squash & Stack	先被壓扁一下，再彈起堆高		滑入	CSS+JS、3D	卡片
+Y08	按鈕與互動	卡片	跳躍堆疊	Jump Stack	頂層蹲一下再跳起，後方紙片在下面接住堆高		滑入	CSS+JS、3D	卡片
+Y09	按鈕與互動	卡片	旋轉翻平	Spin Flat	紙片往後翻平同時旋轉一圈，層層錯開		滑入	CSS+JS、3D	卡片
+Y10	按鈕與互動	卡片	整疊轉一圈	Full Spin	整疊紙片依序轉一圈，像撥動一疊卡		滑入	CSS+JS、3D	卡片
+J01	按鈕與互動	卡片	浮起傾斜	Float & Tilt	圖片往前浮出並往游標方向傾斜，細線框落在後面		滑入	JS 逐格、3D	卡片
+J02	按鈕與互動	卡片	標題浮出	Caption Pop	整張微傾，標題往前浮出並往下翻		滑入	JS 逐格、3D	卡片
+J03	按鈕與互動	卡片	快速回正	Snap Back	傾斜靈敏、離開立刻回正，色塊轉一個小角度		滑入	JS 逐格、3D	卡片
+J04	按鈕與互動	卡片	上浮細框	Lift Frame	卡片微微上浮，細線框往游標方向拉開		滑入	JS 逐格、3D	卡片
+J05	按鈕與互動	卡片	彈性標題	Elastic Caption	標題跟著游標轉，離開時像彈簧一樣晃回去		滑入	JS 逐格、3D	卡片
+J06	按鈕與互動	卡片	景深標題	Depth Caption	圖片只平移，標題往前浮出拉開景深		滑入	JS 逐格、3D	卡片
+J07	按鈕與互動	卡片	線框反向	Counter Lines	細線框往游標方向大幅移動，色塊往反方向		滑入	JS 逐格、3D	卡片
+J08	按鈕與互動	卡片	光澤掃過	Shine Tilt	基本傾斜加上一道跟著游標移動的光澤		滑入	JS 逐格、3D	卡片
+U01	按鈕與互動	按鈕	文字上滑換位	Text Lift Swap	原文字往上淡出，同樣文字從下方升上來		滑入	CSS+JS	按鈕
+U02	按鈕與互動	按鈕	文字推出換入	Push Swap	原文字往下推出，主色底的同字從左側滑入		滑入	CSS+JS	按鈕
+U03	按鈕與互動	按鈕	文字旋轉切入	Swing In	新文字以左側為軸從 45 度轉進來		滑入	CSS+JS	按鈕
+U04	按鈕與互動	按鈕	逐字落下	Letter Drop	按鈕文字一個字一個字從上方落下取代原文字		滑入	CSS+JS	按鈕
+U05	按鈕與互動	按鈕	逐字跳動	Letter Hop	每個字依序上下跳一下，奇偶字方向相反		滑入	CSS+JS	按鈕
+U06	按鈕與互動	按鈕	上下裂開	Split Open	按鈕從中間上下裂開，露出放大的文字		滑入	CSS+JS	按鈕
+U07	按鈕與互動	按鈕	圓形擴散填色	Circle Fill	一顆圓從右側邊緣長出、擴散填滿按鈕		滑入	CSS+JS	按鈕
+U08	按鈕與互動	按鈕	雙層色幕	Double Curtain	兩層顏色先後從上方落下蓋滿		滑入	CSS+JS	按鈕
+U09	按鈕與互動	按鈕	斜幕帶圖示	Diagonal + Icon	斜向色塊掃過，同時圖示從上方換掉文字		滑入	CSS+JS	按鈕、圖示
+U10	按鈕與互動	按鈕	外環放大內縮	Ring Out	外框往外放大的同時，內部色塊縮小		滑入	CSS+JS	按鈕
+U11	按鈕與互動	按鈕	光暈壓縮	Halo Squeeze	底色往內收、外圍光暈往外撐		滑入	CSS+JS	按鈕
+U12	按鈕與互動	按鈕	果凍彈跳	Jelly Bump	按鈕像果凍一樣壓扁彈起，背後擴散一圈光暈		滑入	CSS+JS	按鈕
+U13	按鈕與互動	按鈕	實心變空心	Fill to Ring	圓形圖示鈕的實心色塊縮成細框		滑入	CSS+JS	按鈕、圖示
+U14	按鈕與互動	按鈕	圖示升起	Icon Rise	左側圖示從下方升起，文字同時往右讓位		滑入	CSS+JS	按鈕、圖示
+U15	按鈕與互動	按鈕	方向填色	Directional Fill	色塊從左、上或中央展開填滿按鈕		滑入	CSS+JS	按鈕
+U16	按鈕與互動	按鈕	立體按壓	3D Press	按鈕有實體厚度，滑入下沉、按下壓平		滑入	CSS+JS	按鈕
+U17	按鈕與互動	按鈕	文字換圖示	Text to Icon	文字往下滑出，圖示從上方滑進來		滑入	CSS+JS	按鈕、圖示
+U18	按鈕與互動	按鈕	3D 翻面	3D Flip Edge	按鈕往後翻一個角度，露出上方的側面		滑入	CSS+JS、3D	按鈕
+U19	按鈕與互動	圖示	圖示鈕外環	Icon Ring Burst	圓形圖示外出現一圈外環並放大到位		滑入	CSS+JS	圖示、按鈕
+Q01	按鈕與互動	圖示	內實心縮回	Fill Shrink	圖示內的實心色塊縮小消失，只留外框		滑入	CSS+JS	圖示
+Q02	按鈕與互動	圖示	虛線旋轉	Dashed Spin	外框換成虛線並慢慢旋轉		滑入	CSS+JS	圖示
+Q03	按鈕與互動	圖示	圖示穿越	Slide Through	圖示從一側滑出、再從另一側滑回來		滑入	CSS+JS	圖示
+Q04	按鈕與互動	圖示	圖示旋轉	Icon Spin	游標停留時圖示持續旋轉		滑入	CSS+JS	圖示
+Q05	按鈕與互動	圖示	硬陰影位移	Offset Shadow	圖示放大，背後出現一圈錯位的實心陰影		滑入	CSS+JS	圖示
+Q06	按鈕與互動	圖示	聲納脈衝	Sonar Pulse	游標移入時一圈光從圖示往外擴散一次		滑入	CSS+JS	圖示
+Q07	按鈕與互動	圖示	外框加粗	Thick Ring	外框往外加粗成光環，內框同時內縮		滑入	CSS+JS	圖示
+Q08	按鈕與互動	圖示	外環收合	Ring Collapse	外環從大縮回貼合圖示		滑入	CSS+JS	圖示
+Z01	選單與導覽	彈窗與提示框	旋轉彈出	Spin Pop	圓角泡泡旋轉放大出現，文字隨後上浮		滑入	CSS+JS	提示、選單導覽
+Z02	選單與導覽	彈窗與提示框	擺動甩入	Swing	提示框擺動進場，觸發詞左右晃一下		滑入	CSS+JS	提示、選單導覽
+Z03	選單與導覽	彈窗與提示框	枕形撐開	Pillow Stretch	內凹的枕頭形狀彈性撐開成矩形		滑入	CSS+JS、SVG	提示、選單導覽
+Z04	選單與導覽	彈窗與提示框	彈跳對話框	Bounce Bubble	帶尖角的對話框從下方彈上來，邊緣波浪撫平		滑入	CSS+JS、SVG	提示、選單導覽
+Z05	選單與導覽	彈窗與提示框	膠囊回彈	Capsule	中間內凹的膠囊往左右回彈成完整膠囊		滑入	CSS+JS、SVG	提示、選單導覽
+Z06	選單與導覽	彈窗與提示框	豎線逐字	Line & Letters	一條豎線先長出，文字再一個字一個字浮上來		滑入	CSS+JS	提示、選單導覽
+Z07	選單與導覽	彈窗與提示框	爆炸對話框	Comic Burst	鋸齒狀的爆炸框彈出，像漫畫的強調框		滑入	CSS+JS、SVG	提示、選單導覽
+Z08	選單與導覽	彈窗與提示框	方框落下	Drop Box	帶小尖角的方框從上方落下就位		滑入	CSS+JS	提示、選單導覽
+G01	選單與導覽	指示線與分頁	由下填滿	Fill Up	空心圓由下往上被填滿		切換時	CSS+JS	選單導覽、輪播
+G02	選單與導覽	指示線與分頁	放大	Scale Up	目前的圓點放大 1.5 倍		切換時	CSS+JS	選單導覽、輪播
+G03	選單與導覽	指示線與分頁	實心轉細框	Dot to Ring	半透明實心點變成細白框		切換時	CSS+JS	選單導覽、輪播
+G04	選單與導覽	指示線與分頁	中心長出	Circle Grow	空心圓中心長出實心圓		切換時	CSS+JS	選單導覽、輪播
+G05	選單與導覽	指示線與分頁	描圓	Draw Circle	一筆畫出圍住目前圓點的圓圈		切換時	CSS+JS	選單導覽、輪播
+G06	選單與導覽	指示線與分頁	縮點加框	Small Dot Ring	圓點縮成小點，外圍出現圓框		切換時	CSS+JS	選單導覽、輪播
+G07	選單與導覽	指示線與分頁	膨脹縮回	Puff	一顆大圓從外面縮回填進框內		切換時	CSS+JS	選單導覽、輪播
+G08	選單與導覽	指示線與分頁	跳躍	Hop	實心點從上一個位置以弧線跳到新位置		切換時	CSS+JS	選單導覽、輪播
+G09	選單與導覽	指示線與分頁	從上落下	Fall	實心點從上方落進目前的位置		切換時	CSS+JS	選單導覽、輪播
+G10	選單與導覽	指示線與分頁	翻面	Flip	圓點 3D 翻面換成另一個顏色		切換時	CSS+JS	選單導覽、輪播
+G11	選單與導覽	指示線與分頁	標籤浮現	Tooltip Dot	目前圓點上方浮出文字標籤		切換時	CSS+JS	選單導覽、輪播
+G12	選單與導覽	指示線與分頁	滑動圓點	Dot Move	一顆圓點在空心圓之間滑動		切換時	CSS+JS	選單導覽、輪播
+Y11	按鈕與互動	卡片	斜切收起	Slant Reveal	卡片上方的斜切色塊收成細條，露出圖片		滑入	CSS+JS、SVG	卡片
+Y12	按鈕與互動	卡片	弧形收起	Curve Reveal	底部呈弧形的色塊收起成微彎的細條		滑入	CSS+JS、SVG	卡片
+Y13	按鈕與互動	卡片	V 形收起	Chevron Reveal	倒 V 形底緣的色塊收成小 V 形		滑入	CSS+JS、SVG	卡片
+S41	載入與狀態	載入與進度	翻轉方塊	Plane	一塊方板輪流沿橫軸、縱軸翻面		等待載入	純 CSS、3D	載入
+S42	載入與狀態	載入與進度	追逐圓點	Chase	六顆小圓點沿圓周追逐，整圈同時旋轉		等待載入	純 CSS	載入
+S43	載入與狀態	載入與進度	雙圓呼吸	Bounce	兩個半透明圓交替放大縮小		等待載入	純 CSS	載入
+S44	載入與狀態	載入與進度	音波條	Wave	五根直條依序拉高再縮回，像音量波形		等待載入	純 CSS	載入
+S45	載入與狀態	載入與進度	擴散圓	Pulse	圓從中心放大並淡出		等待載入	純 CSS	載入
+S46	載入與狀態	載入與進度	雙點擺盪	Swing	兩顆圓點一大一小繞著中心擺盪		等待載入	純 CSS	載入
+S47	載入與狀態	載入與進度	圓周點陣	Circle	十二顆點排成圓，依序放大像時鐘指針掃過		等待載入	純 CSS	載入
+S48	載入與狀態	載入與進度	九宮格	Grid	3×3 小方塊從左下往右上依序縮小再長回		等待載入	純 CSS	載入
+S49	載入與狀態	載入與進度	摺紙方塊	Fold	菱形的四個角像摺紙一樣依序翻開與摺回		等待載入	純 CSS、3D	載入
+S50	載入與狀態	載入與進度	方塊巡遊	Wander	三個小方塊沿正方形路徑移動、邊走邊轉		等待載入	純 CSS	載入
+F09	按鈕與互動	回饋與通知	鈴鐺搖晃	Bell Ring	通知鈴鐺以頂端為軸左右搖晃，提醒有新通知		狀態改變	CSS+JS、SVG	通知回饋、圖示
+F10	按鈕與互動	回饋與通知	間歇抖動	Chunk Shake	安靜一段時間後短促抖一下，再安靜		狀態改變	CSS+JS	通知回饋、按鈕
+F11	按鈕與互動	回饋與通知	上下彈抖	Vertical Shake	元素只沿垂直方向快速上下抖，像收到訊息的手機		狀態改變	CSS+JS	通知回饋
+F12	按鈕與互動	回饋與通知	劇烈亂抖	Crazy Shake	位移、旋轉、透明度同時隨機跳動，表示嚴重錯誤		狀態改變	CSS+JS	通知回饋
+U20	按鈕與互動	按鈕	嗡嗡震動	Buzz	游標停留時按鈕持續小幅快速震動		滑入	CSS+JS	按鈕
+U21	按鈕與互動	按鈕	前傾	Skew Forward	按鈕往前傾斜，像準備出發		滑入	CSS+JS	按鈕
+U22	按鈕與互動	按鈕	下沉晃動	Hang	按鈕往下沉一點，再上下輕晃停住		滑入	CSS+JS	按鈕
+U23	按鈕與互動	按鈕	浮起投影	Float Shadow	按鈕浮起，下方出現橢圓形影子		滑入	CSS+JS	按鈕
+U24	按鈕與互動	按鈕	中央開門	Shutter Out	主色從按鈕中央往左右兩側展開填滿		滑入	CSS+JS	按鈕
+U25	按鈕與互動	按鈕	放射填色	Radial Out	主色圓從按鈕中心擴散成滿版		滑入	CSS+JS	按鈕
+U26	按鈕與互動	按鈕	內縮露色	Rectangle In	按鈕本來是主色，hover 時中間的底色往內縮小露出主色		滑入	CSS+JS	按鈕
+U27	按鈕與互動	按鈕	內框修邊	Trim	按鈕內側出現一圈細框		滑入	CSS+JS	按鈕
+U28	按鈕與互動	按鈕	漣漪外擴	Ripple Out	一圈外框從按鈕邊緣往外擴散消失		滑入	CSS+JS	按鈕
+U29	按鈕與互動	按鈕	對話框尾巴	Bubble Bottom	按鈕下方長出一個小三角，變成對話框		滑入	CSS+JS	按鈕
+U30	按鈕與互動	按鈕	頁角捲起	Curl Top Right	按鈕右上角像紙張一樣捲起		滑入	CSS+JS	按鈕
+Y14	按鈕與互動	卡片	圓形翻面	Circle Flip	圓形照片沿縱軸翻面，背面是說明		滑入	CSS+JS、3D	卡片
+Y15	按鈕與互動	卡片	說明推入	Push In	說明面板從左側滑入，同時把照片推出右側		滑入	CSS+JS	卡片
+Y16	按鈕與互動	卡片	照片縮到角落	Shrink to Corner	照片縮小退到右上角，說明在剩下的空間淡入		滑入	CSS+JS	卡片
+Y17	按鈕與互動	卡片	旋轉換面	Spin Out	圓形照片旋轉縮小消失，說明從中心旋轉放大出現		滑入	CSS+JS	卡片
+Y18	按鈕與互動	卡片	上下拉門	Split Doors	照片從中間切開，上半往上、下半往下拉開，露出說明		滑入	CSS+JS	卡片
+Y19	按鈕與互動	卡片	光環說明	Halo Caption	圓形照片外圈亮起光環，說明以半透明色層蓋上照片		滑入	CSS+JS	卡片

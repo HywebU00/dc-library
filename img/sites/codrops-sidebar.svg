@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="#3a3f47"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="230" height="500" fill="#48a770"/>
+<text x="26" y="62" font-size="30" font-weight="300" fill="rgba(0,0,0,.4)">Sidebar</text>
+<g font-size="12" fill="#f3efe0" letter-spacing="1.5"><text x="28" y="122">DATA MANAGEMENT</text><text x="28" y="166">LOCATION</text><text x="28" y="210">STUDY</text><text x="28" y="254">COLLECTIONS</text><text x="28" y="298">CREDITS</text></g>
+<g stroke="rgba(0,0,0,.2)"><line x1="0" y1="96" x2="230" y2="96"/><line x1="0" y1="140" x2="230" y2="140"/><line x1="0" y1="184" x2="230" y2="184"/><line x1="0" y1="228" x2="230" y2="228"/><line x1="0" y1="272" x2="230" y2="272"/><line x1="0" y1="316" x2="230" y2="316"/></g>
+<g transform="translate(250 30) rotate(-4 300 220)"><rect x="0" y="0" width="560" height="460" fill="#f3efe0"/><rect x="0" y="0" width="560" height="460" fill="rgba(0,0,0,.18)"/>
+<text x="40" y="80" font-size="40" font-weight="300" fill="#4d4d4d">Sidebar Transitions</text>
+<text x="40" y="112" font-size="15" fill="#888">Transition effects for off-canvas views</text>
+<g font-size="10" fill="#f3efe0" letter-spacing="1"><rect x="40" y="140" width="118" height="30" fill="#48a770"/><text x="52" y="160">SLIDE IN ON TOP</text><rect x="166" y="140" width="70" height="30" fill="#48a770"/><text x="178" y="160">REVEAL</text><rect x="244" y="140" width="60" height="30" fill="#48a770"/><text x="256" y="160">PUSH</text><rect x="312" y="140" width="100" height="30" fill="#48a770"/><text x="324" y="160">SLIDE ALONG</text>
+<rect x="40" y="178" width="124" height="30" fill="#48a770"/><text x="52" y="198">3D ROTATE IN</text><rect x="172" y="178" width="100" height="30" fill="#48a770"/><text x="184" y="198">OPEN DOOR</text><rect x="280" y="178" width="100" height="30" fill="#48a770"/><text x="292" y="198">FALL DOWN</text><rect x="388" y="178" width="120" height="30" fill="#48a770"/><text x="400" y="198">SCALE UP</text></g>
+<rect x="40" y="240" width="460" height="10" rx="5" fill="#d8d2bd"/><rect x="40" y="262" width="380" height="10" rx="5" fill="#d8d2bd"/><rect x="40" y="284" width="420" height="10" rx="5" fill="#d8d2bd"/></g>
+</g>
+</svg>

@@ -1,0 +1,206 @@
+/* 第九批：文字演出 40 選（W01–W40）。前綴 tw- */
+.tw-t{position:relative;font-size:2.4em;font-weight:900;line-height:1.15;white-space:nowrap;letter-spacing:.03em}
+.tw-t .c{display:inline-block;position:relative}
+.tw-t.mono .c{width:1em;text-align:center}
+@keyframes tw-fade{from{opacity:0}to{opacity:1}}
+
+/* W01 lightning */
+.tw-ls .flash{position:absolute;inset:0;background:#fff;opacity:0;animation:tw-lsF .5s .05s steps(1) both}
+@keyframes tw-lsF{0%{opacity:.85}16%{opacity:0}34%{opacity:.6}50%,100%{opacity:0}}
+.tw-ls .bolt{position:absolute;left:46%;top:0;width:8%;height:55%;fill:none;stroke:var(--accent);stroke-width:3;stroke-linejoin:bevel;filter:drop-shadow(0 0 .2em var(--accent));opacity:0;animation:tw-lsB .35s .05s both}
+@keyframes tw-lsB{0%,60%{opacity:1}100%{opacity:0}}
+.tw-ls .tw-t{font-size:3em;animation:tw-lsT .25s .2s ease-in both,tw-lsS .3s .45s,tw-lsG 1.6s .75s ease-in-out infinite alternate}
+@keyframes tw-lsT{from{transform:scale(2);opacity:0}to{transform:none;opacity:1}}
+@keyframes tw-lsS{0%,100%{translate:0}25%{translate:0 .06em}50%{translate:0 -.05em}75%{translate:0 .03em}}
+@keyframes tw-lsG{from{text-shadow:0 0 .1em var(--accent)}to{text-shadow:0 0 .4em var(--accent)}}
+
+/* W02 laser */
+.tw-lc .tw-half{position:absolute;inset:0;display:grid;place-items:center}
+.tw-lc .tw-half.t{clip-path:inset(0 0 50% 0);animation:tw-lcT 2.2s .45s cubic-bezier(.2,.9,.3,1) both}
+.tw-lc .tw-half.b{clip-path:inset(50% 0 0 0);animation:tw-lcB 2.2s .45s cubic-bezier(.2,.9,.3,1) both}
+@keyframes tw-lcT{0%,100%{transform:none}20%,70%{transform:translate(-.4em,-.15em) rotate(-3deg)}}
+@keyframes tw-lcB{0%,100%{transform:none}20%,70%{transform:translate(.4em,.15em) rotate(3deg)}}
+.tw-lc .beam{position:absolute;left:0;top:50%;height:.08em;width:100%;margin-top:-.04em;background:var(--accent);box-shadow:0 0 .3em .1em var(--accent);transform-origin:left;transform:scaleX(0);animation:tw-lcBeam .45s ease-in both}
+@keyframes tw-lcBeam{0%{transform:scaleX(0);opacity:1}80%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+
+/* W03 coin */
+.tw-coin .c{animation:tw-coin .9s calc(var(--i) * .14s) cubic-bezier(.3,.6,.4,1) both}
+@keyframes tw-coin{0%{transform:translateY(0) rotateY(0)}50%{transform:translateY(-.5em) rotateY(360deg)}85%{transform:translateY(0) rotateY(720deg)}93%{transform:translateY(-.08em) rotateY(720deg)}100%{transform:none}}
+
+/* W04 explode */
+.tw-ex .tw-t{animation:tw-exPre .3s ease-out both}
+@keyframes tw-exPre{50%{transform:scale(1.15)}100%{transform:none}}
+.tw-ex .c{animation:tw-exC 2.4s .3s both}
+@keyframes tw-exC{0%{transform:none;opacity:1}25%,55%{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.3);opacity:0}85%,100%{transform:none;opacity:1}}
+
+/* W05 disintegrate */
+.tw-di .c{animation:tw-diC 2.6s calc(var(--i) * .12s) ease-out both}
+@keyframes tw-diC{0%,10%{filter:none;opacity:1;transform:none}40%,75%{filter:blur(4px);opacity:0;transform:translate(.4em,-.4em)}100%{filter:none;opacity:1;transform:none}}
+.tw-di .c b{position:absolute;width:.12em;height:.12em;background:var(--fg);opacity:0;animation:tw-diP 1s calc(var(--i) * .12s + .2s) ease-out both}
+@keyframes tw-diP{0%{opacity:0;transform:none}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+
+/* W06 heartbeat */
+.tw-hb .tw-t{font-size:3em;color:var(--accent);animation:tw-hb .55s ease-in-out both}
+@keyframes tw-hb{0%{transform:none}20%{transform:scale(1.18)}40%{transform:none}60%{transform:scale(1.12)}100%{transform:none}}
+.tw-hb .tw-ring{position:absolute;left:50%;top:50%;width:3em;height:3em;margin:-1.5em;border:.08em solid var(--accent);border-radius:50%;opacity:0;animation:tw-hbR .9s ease-out both}
+.tw-hb .tw-ring.r2{animation-delay:.22s}
+@keyframes tw-hbR{from{transform:scale(.6);opacity:.9}to{transform:scale(2.4);opacity:0}}
+
+/* W07 kaleido */
+.tw-ka .wheel{position:relative;width:1em;height:1em;font-size:1.3em;animation:tw-spin var(--dur) linear infinite}
+@keyframes tw-spin{to{transform:rotate(360deg)}}
+.tw-ka span{position:absolute;left:0;top:0;width:1em;text-align:center;line-height:1;transform:rotate(var(--a)) translateY(-1.6em);animation:tw-kaB 2.4s ease-in-out infinite alternate;opacity:.85}
+@keyframes tw-kaB{to{transform:rotate(var(--a)) translateY(-2.2em)}}
+
+/* W08 slam */
+.tw-sl{display:grid}
+.tw-sl .n{grid-area:1/1;font-size:3.4em;opacity:0;animation:tw-slA var(--s) var(--d) both}
+@keyframes tw-slA{0%{transform:scale(3);opacity:0}12%{transform:scale(.92);opacity:1}20%{transform:scale(1.05)}26%,90%{transform:none;opacity:1}100%{opacity:0}}
+
+/* W09 wave */
+.tw-wv .c{animation:tw-wv var(--dur) calc(var(--i) * .1s) ease-in-out infinite}
+@keyframes tw-wv{0%,100%{transform:none}25%{transform:translateY(-.35em) rotate(-6deg)}50%{transform:none}75%{transform:translateY(.05em) rotate(6deg)}}
+
+/* W11 rain */
+.tw-rn .col{position:absolute;top:0;bottom:0;width:1em;overflow:hidden;font-size:.6em;color:var(--fg2);opacity:.55}
+.tw-rn .col.ac{color:var(--accent);opacity:1}
+.tw-rn pre{margin:0;font:inherit;line-height:1.2;white-space:pre;animation:tw-rnA var(--t) var(--o) linear infinite}
+@keyframes tw-rnA{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+
+/* W12 magnifier */
+.tw-mg .base{opacity:.35}
+.tw-mg .lens{position:absolute;left:50%;top:50%;width:3em;height:3em;margin:-1.5em;border-radius:50%;border:.12em solid var(--fg);overflow:hidden;background:var(--bg);animation:tw-mgL var(--dur) ease-in-out infinite alternate;box-shadow:0 .2em .6em rgba(0,0,0,.3)}
+.tw-mg .lens .in{position:absolute;left:50%;top:50%;width:16em;margin-left:-8em;height:2em;margin-top:-1em;display:grid;place-items:center;animation:tw-mgI var(--dur) ease-in-out infinite alternate}
+.tw-mg .lens .tw-t{transform:scale(1.5);color:var(--accent)}
+.tw-mg .handle{position:absolute;left:50%;top:50%;width:.25em;height:1.6em;background:var(--fg);border-radius:.1em;transform-origin:top;margin:1.45em 0 0 1.05em;rotate:-40deg;animation:tw-mgL var(--dur) ease-in-out infinite alternate}
+@keyframes tw-mgL{from{translate:-4em 0}to{translate:4em 0}}
+@keyframes tw-mgI{from{translate:4em 0}to{translate:-4em 0}}
+
+/* W14 domino */
+.tw-dm .c{transform-origin:100% 100%;animation:tw-dm 2.8s calc(var(--i) * .1s) both}
+@keyframes tw-dm{0%,5%{transform:none}20%,70%{transform:rotate(72deg)}85%,100%{transform:none}}
+.tw-dm .floor{position:absolute;left:-.3em;right:-1.5em;bottom:.12em;height:.06em;background:var(--fg2);display:block}
+
+/* W15 gradient flow */
+.tw-gf .tw-t{font-size:3em;background:linear-gradient(90deg,var(--accent),var(--fg),var(--alt),var(--accent),var(--fg),var(--alt),var(--accent));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:tw-gf var(--dur) linear infinite}
+@keyframes tw-gf{from{background-position:0 0}to{background-position:-150% 0}}
+
+/* W16 circle text */
+.tw-cr svg{width:7em;height:7em;overflow:visible}
+.tw-cr text{font-size:17px;font-weight:900;letter-spacing:.1em;fill:var(--fg)}
+.tw-cr .i text{fill:var(--accent);font-size:15px}
+.tw-cr .o{animation:tw-spin var(--dur) linear infinite;transform-origin:0 0}
+.tw-cr .i{animation:tw-spin calc(var(--dur) * .65) linear infinite reverse;transform-origin:0 0}
+
+/* W17 reflection */
+.tw-rf .wrap{display:flex;flex-direction:column;align-items:center}
+.tw-rf .top{font-size:2.8em;animation:tw-rfT var(--dur) ease-in-out infinite alternate}
+.tw-rf .line{width:9em;height:.04em;background:var(--fg2);margin:.05em 0;display:block}
+.tw-rf .ref{font-size:2.8em;transform:scaleY(-1);opacity:.35;-webkit-mask:linear-gradient(to top,#000,transparent 85%);mask:linear-gradient(to top,#000,transparent 85%);animation:tw-rfR var(--dur) ease-in-out infinite alternate;color:var(--accent)}
+@keyframes tw-rfT{to{translate:0 -.05em}}
+@keyframes tw-rfR{0%{transform:scaleY(-1) skewX(-6deg)}50%{transform:scaleY(-.9) skewX(0)}100%{transform:scaleY(-1) skewX(6deg)}}
+
+/* W18 letter bounce */
+.tw-lb .c{transform-origin:50% 100%;animation:tw-lb var(--s) var(--d) ease-out both}
+@keyframes tw-lb{0%{transform:none}15%{transform:scale(1.2,.8)}45%{transform:translateY(-.6em) scale(.9,1.15)}75%{transform:scale(1.15,.85)}100%{transform:none}}
+
+/* W19 flag */
+.tw-fl .pole{position:absolute;left:calc(50% - 4.4em);top:22%;bottom:18%;width:.12em;background:var(--fg2);border-radius:.06em}
+.tw-fl .tw-t{perspective:10em}
+.tw-fl .c{animation:tw-fl var(--dur) calc(var(--i) * -.1s) ease-in-out infinite}
+@keyframes tw-fl{0%,100%{transform:rotateY(25deg) skewY(6deg)}50%{transform:rotateY(-25deg) skewY(-6deg)}}
+
+/* W20 gravity */
+.tw-gv .c{animation:tw-gv 2.2s calc(var(--i) * .08s) both}
+@keyframes tw-gv{0%{transform:none}20%,55%{transform:translateY(-1.2em) rotateX(180deg)}75%{transform:none}82%{transform:translateY(-.1em)}90%,100%{transform:none}}
+
+/* W21 magnet */
+.tw-mn .c{animation:tw-mn 2.4s both}
+@keyframes tw-mn{0%,8%{transform:translateX(var(--x));filter:blur(4px);opacity:.4}35%{transform:translateX(calc(var(--x) * -.08));filter:none;opacity:1}42%,75%{transform:none;filter:none;opacity:1}100%{transform:translateX(var(--x));filter:blur(4px);opacity:.4}}
+
+/* W22 pulse grid */
+.tw-pg .g{display:grid;grid-template-columns:repeat(9,1.5em);gap:.15em;font-size:1em}
+.tw-pg span{text-align:center;color:var(--fg2);opacity:.45;animation:tw-pg var(--dur) var(--d) ease-in-out infinite}
+@keyframes tw-pg{0%,60%,100%{transform:none;color:var(--fg2);opacity:.45}25%{transform:scale(1.4);color:var(--accent);opacity:1}}
+
+/* W24 fan */
+.tw-fan .fan{position:relative;width:1em;height:1em;font-size:2.6em;margin-top:.6em}
+.tw-fan span{position:absolute;inset:0;text-align:center;line-height:1;transform-origin:50% 160%;opacity:.35;animation:tw-fan 2.6s cubic-bezier(.2,.9,.3,1) both}
+@keyframes tw-fan{0%,5%{transform:none}35%,75%{transform:rotate(var(--a))}100%{transform:none}}
+
+/* W25 karaoke */
+.tw-kk .c{opacity:.35;animation:tw-kk .2s var(--d) forwards}
+@keyframes tw-kk{to{opacity:1;color:var(--accent);text-shadow:0 0 .25em var(--accent)}}
+.tw-kk .tw-t{font-size:1em}
+.tw-kk .ball{position:absolute;left:0;top:-.5em;width:.3em;height:.3em;margin-left:-.15em;border-radius:50%;background:var(--accent);box-shadow:0 0 .3em var(--accent);font-size:1em;animation:tw-kkX calc(var(--s) * var(--n)) linear both,tw-kkY var(--s) ease-in-out both;animation-iteration-count:1,var(--n)}
+@keyframes tw-kkX{from{transform:translateX(.5em)}to{transform:translateX(calc(var(--n) * 1.03em + .5em))}}
+@keyframes tw-kkY{0%,100%{translate:0 0}50%{translate:0 -.45em}}
+
+/* W26 swing */
+.tw-sw .c{transform-origin:50% -.1em;margin:0 .04em;animation:tw-sw var(--dur) var(--d) ease-in-out infinite alternate}
+.tw-sw .c::before{content:'';position:absolute;left:50%;top:-.22em;width:.14em;height:.14em;margin-left:-.07em;border-radius:50%;background:var(--accent)}
+@keyframes tw-sw{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+
+/* W27 pixel */
+.tw-px .box{position:relative;padding:.3em .5em}
+.tw-px .cells{position:absolute;inset:0;display:grid;grid-template-columns:repeat(16,1fr);grid-template-rows:repeat(4,1fr)}
+.tw-px .cells i{background:var(--fg);opacity:0;animation:tw-pxA 2.4s var(--a) steps(1) both}
+@keyframes tw-pxA{0%{opacity:0}1%,50%{opacity:1}51%,100%{opacity:0}}
+
+/* W28 rotating words */
+.tw-rw .tw-rring{position:absolute;left:50%;top:50%;width:6.4em;height:6.4em;margin:-3.2em;animation:tw-spin 12s linear infinite}
+.tw-rw .tw-rring text{font-size:15px;letter-spacing:.15em;fill:var(--fg2);font-weight:700}
+.tw-rw .box{width:2.6em;height:2.6em;border-radius:.5em;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.3em;perspective:6em}
+.tw-rw .w{font-size:1.4em;animation:tw-rwA .4s ease-out}
+@keyframes tw-rwA{from{transform:rotateX(90deg);opacity:0}to{transform:none;opacity:1}}
+
+/* W29 dash */
+.tw-ds .sp{position:absolute;left:0;height:.05em;width:6em;background:var(--fg2);opacity:0;animation:tw-dsS .4s var(--d) linear both}
+@keyframes tw-dsS{from{transform:translateX(110vw);opacity:.7}to{transform:translateX(-8em);opacity:0}}
+.tw-ds .run{display:grid;font-style:italic;animation:tw-dsR 2.2s both}
+.tw-ds .run .tw-t{grid-area:1/1;transform:skewX(-12deg)}
+.tw-ds .ghost{opacity:calc(.5 - var(--k) * .1);filter:blur(calc(var(--k) * 1.5px));translate:calc(var(--k) * -.35em) 0;color:var(--accent)}
+@keyframes tw-dsR{0%{transform:translateX(-14em)}16%,60%{transform:none}75%,100%{transform:translateX(14em)}}
+
+/* W30 checker */
+.tw-ck .g{display:grid;grid-template-columns:repeat(10,1.4em);grid-template-rows:repeat(4,1.4em);perspective:20em}
+.tw-ck span{position:relative;transform-style:preserve-3d;animation:tw-ck 2.2s var(--d) ease-in-out both}
+.tw-ck b{position:absolute;inset:0;display:grid;place-items:center;backface-visibility:hidden;background:var(--fg);color:var(--bg);font-size:.8em}
+.tw-ck span.d b{background:var(--accent);color:#fff}
+.tw-ck b.bk{transform:rotateY(180deg);background:var(--bg);color:var(--fg);border:.03em solid var(--fg2)}
+@keyframes tw-ck{0%,10%{transform:none}35%,65%{transform:rotateY(180deg)}90%,100%{transform:rotateY(360deg)}}
+
+/* W31 roller */
+.tw-ro .track{position:absolute;left:50%;top:50%;width:14em;height:6em;margin:-3em -7em;fill:none;stroke:var(--fg2);stroke-width:.04;stroke-dasharray:.18 .14}
+.tw-ro .c{position:absolute;left:50%;top:50%;width:1em;height:1em;margin:-.5em;text-align:center;font-size:1em;line-height:1}
+
+/* W32 shuffle */
+.tw-sh .c{animation:tw-sh 2.6s ease-in-out both}
+@keyframes tw-sh{0%,4%{transform:none}14%{transform:translate(var(--p1),-.3em) rotate(var(--r1))}20%{transform:translate(var(--p1),0) rotate(var(--r1))}32%{transform:translate(var(--p2),-.3em) rotate(var(--r2))}38%{transform:translate(var(--p2),0) rotate(var(--r2))}50%{transform:translate(var(--p3),-.3em) rotate(var(--r1))}56%{transform:translate(var(--p3),0)}70%,100%{transform:none}}
+
+/* W34 jitter */
+.tw-jt .tw-t{color:var(--accent);font-size:3em;animation:tw-jt 1.2s linear both}
+@keyframes tw-jt{0%{transform:translate(.15em,-.1em) rotate(8deg)}8%{transform:translate(-.14em,.12em) rotate(-7deg)}16%{transform:translate(.12em,.08em) rotate(6deg)}24%{transform:translate(-.1em,-.09em) rotate(-5deg)}34%{transform:translate(.08em,.06em) rotate(4deg)}44%{transform:translate(-.06em,-.04em) rotate(-3deg)}56%{transform:translate(.04em,.03em) rotate(2deg)}70%{transform:translate(-.02em,0) rotate(-1deg)}100%{transform:none}}
+
+/* W35 stretch wave */
+.tw-swv .c{transform-origin:50% 100%;animation:tw-swv var(--dur) calc(var(--i) * .08s) ease-in-out infinite}
+@keyframes tw-swv{0%,60%,100%{transform:none}30%{transform:scale(.85,1.7)}}
+
+/* W36 ink */
+.tw-ik .tw-t{font-family:var(--font-serif,serif);font-weight:700;font-size:3em}
+.tw-ik .c{animation:tw-ik 2.9s calc(var(--i) * .18s) ease-out both}
+@keyframes tw-ik{0%{filter:blur(14px);transform:scale(1.4);opacity:0}30%,75%{filter:none;transform:none;opacity:1}100%{filter:blur(14px);transform:scale(1.4);opacity:0}}
+
+/* W38 mosaic */
+.tw-mo .g{display:grid;grid-template-columns:repeat(4,2.2em);grid-template-rows:repeat(2,2.2em);gap:.25em}
+.tw-mo span{display:grid;place-items:center;font-size:1.4em;border:.03em solid var(--fg2);border-radius:.2em;animation:tw-mo .45s var(--d) ease-out both}
+@keyframes tw-mo{0%{background:transparent;color:var(--fg)}40%{background:var(--accent);color:#fff;transform:scale(1.08)}100%{background:transparent;color:var(--fg);transform:none}}
+
+/* W39 crumble */
+.tw-cb .c{animation:tw-cb 3s calc(var(--i) * .08s) both}
+@keyframes tw-cb{0%{transform:none;opacity:1}12%{transform:rotate(var(--r))}35%,55%{transform:translateY(4em) rotate(var(--r2));opacity:0}56%{transform:translateY(-3em);opacity:0}75%,100%{transform:none;opacity:1}}
+
+/* W40 float */
+.tw-fd .tw-t{color:var(--fg);text-shadow:0 0 .3em color-mix(in srgb,var(--accent) 60%,transparent)}
+.tw-fd .c{animation:tw-fd var(--t) var(--o) ease-in-out infinite}
+@keyframes tw-fd{0%,100%{transform:none}25%{transform:translate(.1em,-.15em) rotate(4deg)}50%{transform:translate(-.08em,-.05em) rotate(-3deg)}75%{transform:translate(.05em,.12em) rotate(5deg)}}

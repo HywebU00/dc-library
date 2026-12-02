@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="#ffffff"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<path d="M30 22l10 16 10-16M44 22l10 16 10-16" fill="none" stroke="#111" stroke-width="4"/>
+<rect x="688" y="18" width="84" height="28" rx="6" fill="none" stroke="#ddd"/><text x="730" y="36" text-anchor="middle" font-size="12" fill="#111">≡ Menu</text>
+<text x="30" y="96" font-size="30" font-weight="600" fill="#111">The Minimalist Web Design Gallery</text>
+<text x="30" y="126" font-size="13" fill="#555">1,110+ hand-picked minimalist websites across 50+ categories. Curated since 2008.</text>
+<g font-size="11" fill="#111"><rect x="30" y="144" width="86" height="26" rx="13" fill="#f0f0f0"/><text x="73" y="161" text-anchor="middle">Architecture</text><rect x="124" y="144" width="66" height="26" rx="13" fill="#f0f0f0"/><text x="157" y="161" text-anchor="middle">Portfolio</text><rect x="198" y="144" width="96" height="26" rx="13" fill="#f0f0f0"/><text x="246" y="161" text-anchor="middle">Interior Design</text><rect x="302" y="144" width="58" height="26" rx="13" fill="#f0f0f0"/><text x="331" y="161" text-anchor="middle">Fashion</text><rect x="368" y="144" width="48" height="26" rx="13" fill="#f0f0f0"/><text x="392" y="161" text-anchor="middle">White</text></g>
+</g>
+<rect x="30" y="196" width="236" height="200" rx="4" fill="#f7f7f5" stroke="#eee"/><rect x="282" y="196" width="236" height="200" rx="4" fill="#1c1c1c"/><rect x="534" y="196" width="236" height="200" rx="4" fill="#f4e04d"/>
+<g font-family="Helvetica, Arial, sans-serif"><text x="50" y="240" font-size="28" font-weight="900" fill="#111">FILMTOPIA</text><rect x="50" y="260" width="120" height="4" fill="#111"/><rect x="50" y="300" width="196" height="76" fill="#e5e3dd"/>
+<text x="302" y="240" font-size="22" font-weight="800" fill="#e84a3c">MODERNIST</text><text x="302" y="266" font-size="22" font-weight="800" fill="#e84a3c">FURNITURE</text><rect x="302" y="290" width="196" height="86" fill="#3a3a3a"/>
+<text x="554" y="244" font-size="24" font-weight="900" fill="#111">How to Lend</text><text x="554" y="272" font-size="24" font-weight="900" fill="#111">Money to</text><text x="554" y="300" font-size="24" font-weight="900" fill="#111">Strangers</text><circle cx="720" cy="350" r="26" fill="#e84a3c"/><circle cx="720" cy="350" r="14" fill="#3457e0"/>
+<text x="30" y="424" font-size="13" font-weight="700" fill="#111">Filmtopia</text><text x="282" y="424" font-size="13" font-weight="700" fill="#111">Modernist Furniture</text><text x="534" y="424" font-size="13" font-weight="700" fill="#111">How to Lend Money…</text>
+<text x="30" y="444" font-size="10" fill="#888">DETAILS · VISIT</text><text x="282" y="444" font-size="10" fill="#888">DETAILS · VISIT</text><text x="534" y="444" font-size="10" fill="#888">DETAILS · VISIT</text></g>
+</svg>

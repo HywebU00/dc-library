@@ -1,0 +1,257 @@
+/* 第七批：開場 O01–O48（stage8.css）。前綴 op-，避免與 stage*.css 衝突 */
+.op{position:absolute;inset:0;overflow:hidden;display:grid;place-items:center;font-family:var(--font-ui);color:var(--fg)}
+.op-t{position:relative;font-size:2.3em;font-weight:900;line-height:1.15;white-space:nowrap;letter-spacing:.04em}
+.op-t.serif{font-family:var(--font-serif,serif);font-weight:600;letter-spacing:.12em}
+.op-t.lg{font-size:3.2em}
+.op-sub{position:absolute;left:50%;bottom:1.1em;transform:translateX(-50%);font-size:.5em;letter-spacing:.35em;white-space:nowrap;color:var(--fg2);opacity:0;animation:op-fade .6s var(--d,1s) forwards}
+.op-tag{position:absolute;left:1em;top:.9em;font-size:.45em;letter-spacing:.15em;color:var(--fg2);font-family:monospace}
+.op-ul{position:absolute;left:50%;bottom:-.3em;width:2em;height:.08em;background:var(--accent);transform:translateX(-50%) scaleX(0);animation:op-ul .4s var(--d,1s) forwards}
+@keyframes op-fade{to{opacity:1}}
+@keyframes op-ul{to{transform:translateX(-50%) scaleX(1)}}
+@keyframes op-pop{0%{transform:scale(0);opacity:0}70%{transform:scale(1.12);opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes op-shake{0%,100%{translate:0 0}20%{translate:5px -3px}40%{translate:-5px 3px}60%{translate:3px 2px}80%{translate:-2px -2px}}
+.op-dots{background-image:radial-gradient(color-mix(in srgb,var(--fg) 14%,transparent) 1px,transparent 1px);background-size:.8em .8em}
+.op-flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;animation:op-flashA .5s var(--d,.3s) ease-out forwards}
+@keyframes op-flashA{0%{opacity:.9}100%{opacity:0}}
+/* O01 scan */
+.op-scan .op-t{clip-path:inset(0 100% 0 0);animation:op-scanT 1.2s .3s linear forwards}
+@keyframes op-scanT{to{clip-path:inset(0 0 0 0)}}
+.op-scan .bar{position:absolute;top:1.5em;bottom:1.5em;left:1.5em;width:.08em;background:var(--accent);box-shadow:0 0 .6em var(--accent);animation:op-scanB 1.2s .3s linear forwards}
+@keyframes op-scanB{to{left:calc(100% - 1.5em)}}
+.op-corner{position:absolute;width:1.2em;height:1.2em;border:.06em solid var(--accent);opacity:0;animation:op-fade .3s forwards}
+.op-corner.tl{left:1em;top:1em;border-right:0;border-bottom:0}.op-corner.tr{right:1em;top:1em;border-left:0;border-bottom:0}.op-corner.bl{left:1em;bottom:1em;border-right:0;border-top:0}.op-corner.br{right:1em;bottom:1em;border-left:0;border-top:0}
+/* O02 shockwave */
+.op-ring{position:absolute;left:50%;top:50%;width:2em;height:2em;margin:-1em;border-radius:50%;border:.12em solid var(--accent);opacity:0;animation:op-ringA .9s .3s ease-out forwards}
+@keyframes op-ringA{0%{transform:scale(.2);opacity:1}100%{transform:scale(9);opacity:0}}
+.op-sw .op-t{color:transparent;-webkit-text-stroke:.03em var(--accent);animation:op-swIn .35s .1s ease-in both,op-swFill .2s .55s forwards}
+@keyframes op-swIn{0%{transform:scale(1.8);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes op-swFill{to{color:var(--accent);-webkit-text-stroke:0}}
+/* O03 explosion */
+.op-ex .op-t span{display:inline-block;opacity:0;transform:translate(var(--tx),var(--ty)) rotate(var(--r)) scale(2);animation:op-exIn .7s var(--d) cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes op-exIn{to{opacity:1;transform:none}}
+/* O04 glitch */
+.op-gl .op-t{animation:op-glShift .7s steps(1) .2s}
+.op-gl .op-t::before,.op-gl .op-t::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0}
+.op-gl .op-t::before{color:#ff2d55;animation:op-glA .7s steps(1) .2s}
+.op-gl .op-t::after{color:#2de2ff;animation:op-glB .7s steps(1) .2s}
+@keyframes op-glA{0%{opacity:.8;transform:translate(-.08em,.02em);clip-path:inset(10% 0 60% 0)}20%{clip-path:inset(40% 0 30% 0);transform:translate(.06em,-.02em)}40%{clip-path:inset(70% 0 5% 0);transform:translate(-.05em,0)}60%{clip-path:inset(20% 0 50% 0);transform:translate(.08em,.03em)}80%{clip-path:inset(55% 0 20% 0);transform:translate(-.04em,-.01em)}100%{opacity:0}}
+@keyframes op-glB{0%{opacity:.8;transform:translate(.08em,-.02em);clip-path:inset(60% 0 10% 0)}20%{clip-path:inset(5% 0 70% 0);transform:translate(-.06em,.02em)}40%{clip-path:inset(30% 0 40% 0);transform:translate(.05em,0)}60%{clip-path:inset(75% 0 0 0);transform:translate(-.08em,-.03em)}80%{clip-path:inset(15% 0 60% 0);transform:translate(.04em,.01em)}100%{opacity:0}}
+@keyframes op-glShift{0%{transform:translateX(.04em)}25%{transform:translateX(-.05em) skewX(4deg)}50%{transform:translateX(.03em)}75%{transform:translateX(-.02em) skewX(-3deg)}100%{transform:none}}
+.op-scanlines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.25) 2px 3px);pointer-events:none}
+/* O05 punch cut */
+.op-pc .op-t{animation:op-pcA 1s steps(1) forwards}
+@keyframes op-pcA{0%{transform:scale(2.4) translate(-12%,8%);opacity:1}25%{transform:scale(1.7) translate(12%,-8%)}50%{transform:scale(1.25) translate(-4%,2%)}75%{transform:scale(1)}100%{transform:scale(1)}}
+.op-pc .cut{position:absolute;inset:0;background:#fff;opacity:0;animation:op-cutF 1s steps(1)}
+@keyframes op-cutF{0%,25%,50%{opacity:.25}5%,30%,55%,75%,100%{opacity:0}}
+/* O06 tunnel */
+.op-tun .rect{position:absolute;left:50%;top:50%;width:12em;height:6em;margin:-3em -6em;border:.06em solid var(--accent);border-radius:.3em;opacity:0;animation:op-tunR 1.4s linear infinite;animation-delay:var(--d)}
+@keyframes op-tunR{0%{transform:scale(.05);opacity:0}30%{opacity:.8}100%{transform:scale(2.2);opacity:0}}
+.op-tun .op-t{animation:op-tunT .9s .2s ease-out both}
+@keyframes op-tunT{0%{transform:scale(.15);filter:blur(6px);opacity:0}100%{transform:scale(1);filter:none;opacity:1}}
+.op-frame{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:.3em .8em;border:.08em solid var(--accent);border-radius:.2em;opacity:0;animation:op-fade .3s 1s forwards}
+/* O07 crack */
+.op-cr .panel{position:absolute;inset:0;background:var(--accent)}
+.op-cr .piece{position:absolute;inset:0;background:var(--accent);animation:op-crP .6s 1s cubic-bezier(.4,0,.8,.4) forwards}
+@keyframes op-crP{to{transform:translate(var(--tx),var(--ty)) rotate(var(--r));opacity:0}}
+.op-cr svg{position:absolute;inset:0;width:100%;height:100%}
+.op-cr svg path{fill:none;stroke:#17171a;stroke-width:3;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;animation:op-crL .5s .3s ease-out forwards}
+@keyframes op-crL{to{stroke-dashoffset:0}}
+.op-cr .op-t{animation:op-pop .5s 1.2s both}
+/* O08 flash reveal */
+.op-rays{position:absolute;left:50%;top:50%;width:300%;aspect-ratio:1;transform:translate(-50%,-50%);background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--fg) 8%,transparent) 0 6deg,transparent 6deg 12deg);animation:op-spin 24s linear infinite;opacity:0;animation:op-spin 24s linear infinite,op-fade .8s .3s forwards}
+@keyframes op-spin{to{rotate:360deg}}
+.op-fr .op-t{animation:op-frT .8s .35s cubic-bezier(.2,.9,.3,1) both}
+@keyframes op-frT{0%{transform:scale(1.5);opacity:0;letter-spacing:.3em}100%{transform:scale(1);opacity:1;letter-spacing:.04em}}
+/* O09 cinematic */
+.op-cin .bar{position:absolute;left:0;right:0;height:50%;background:#000;animation:op-cinB 1.4s cubic-bezier(.6,0,.2,1) forwards}
+.op-cin .bar.t{top:0}.op-cin .bar.b{bottom:0}
+@keyframes op-cinB{to{height:16%}}
+.op-cin .op-t{opacity:0;animation:op-cinT 1.8s .6s ease-out forwards}
+@keyframes op-cinT{0%{opacity:0;letter-spacing:.6em}100%{opacity:1;letter-spacing:.2em}}
+/* O10 line draw */
+.op-ld svg{position:absolute;inset:0;width:100%;height:100%}
+.op-ld .ln{fill:none;stroke:var(--fg);stroke-width:1.5;stroke-dasharray:1000;stroke-dashoffset:1000;animation:op-ldL 1.4s .2s ease-in-out forwards}
+@keyframes op-ldL{to{stroke-dashoffset:0}}
+.op-ld .dot{fill:var(--accent);transform-box:fill-box;transform-origin:center;transform:scale(0);animation:op-pop .3s var(--d) forwards}
+.op-ld .op-t{opacity:0;animation:op-fade .8s 1.3s forwards}
+/* O11 mask slide */
+.op-ms .ln{overflow:hidden;line-height:1.15}
+.op-ms .ln span{display:block;transform:translateY(110%);animation:op-msUp .7s var(--d) cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes op-msUp{to{transform:none}}
+.op-ms .rule{width:14em;height:1px;background:var(--fg2);transform:scaleX(0);animation:op-msR .8s .5s ease-out forwards;margin:.1em 0}
+@keyframes op-msR{to{transform:scaleX(1)}}
+/* O12 elegant scale */
+.op-es .circle{position:absolute;left:50%;top:50%;width:1em;height:1em;margin:-.5em;border-radius:50%;background:#f4f0e6;animation:op-esC 1.4s .1s cubic-bezier(.6,0,.3,1) forwards}
+@keyframes op-esC{to{transform:scale(22)}}
+.op-es .op-t{color:#17171a;opacity:0;animation:op-esT 1s .8s ease-out forwards}
+@keyframes op-esT{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}
+.op-es .op-sub{color:#17171a;opacity:0}
+/* O13 letter spacing */
+.op-ls .op-t{animation:op-lsA 1.6s .1s cubic-bezier(.2,.8,.3,1) both}
+@keyframes op-lsA{0%{letter-spacing:-.12em;opacity:0}30%{opacity:1}100%{letter-spacing:.42em;opacity:1}}
+/* O14 split typo */
+.op-sp .l{display:inline-block;animation:op-spL .9s .1s cubic-bezier(.2,.9,.3,1) both}
+.op-sp .r{display:inline-block;color:var(--fg2);animation:op-spR .9s .1s cubic-bezier(.2,.9,.3,1) both}
+.op-sp .m{display:inline-block;opacity:0;animation:op-fade .4s .8s forwards}
+@keyframes op-spL{0%{transform:translateX(-3em);opacity:0}100%{transform:none;opacity:1}}
+@keyframes op-spR{0%{transform:translateX(3em);opacity:0}100%{transform:none;opacity:1}}
+.op-sp .sweep{position:absolute;inset:0;background:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.25) 50%,transparent 60%);transform:translateX(-100%);animation:op-sweep .8s 1s ease-in-out forwards}
+@keyframes op-sweep{to{transform:translateX(100%)}}
+/* O15 monochrome */
+.op-mono .st{position:absolute;top:0;bottom:0;transform:scaleY(0);transform-origin:50% 0;animation:op-monoS .5s var(--d) cubic-bezier(.6,0,.2,1) forwards}
+@keyframes op-monoS{to{transform:scaleY(1)}}
+.op-mono .wash{position:absolute;inset:0;background:#f4f0e6;opacity:0;animation:op-fade .4s 1s forwards}
+.op-mono .op-t{color:#17171a;opacity:0;animation:op-fade .4s 1.1s forwards}
+/* O16 grid */
+.op-grid .g{position:absolute;inset:0;background-image:linear-gradient(color-mix(in srgb,var(--fg) 10%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--fg) 10%,transparent) 1px,transparent 1px);background-size:1.6em 1.6em;opacity:0;animation:op-fade .6s forwards}
+.op-grid .op-t span{display:inline-block;transform:scale(0);animation:op-pop .5s var(--d) forwards}
+/* O17 pop bounce */
+.op-pb{background:var(--accent)}
+.op-pb .op-t{color:#17171a;animation:op-pbA .9s .1s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes op-pbA{0%{transform:translateY(-6em) scale(.8,1.2)}55%{transform:translateY(.25em) scale(1.15,.8)}75%{transform:translateY(-.1em) scale(.95,1.05)}100%{transform:none}}
+.op-pb .sp{position:absolute;width:.5em;height:.5em;background:#f5c842;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);transform:scale(0);animation:op-pop .4s var(--d) forwards}
+/* O18 rubber */
+.op-rb .op-t{animation:op-rbA 1.1s .1s ease-out both}
+@keyframes op-rbA{0%{transform:scaleX(2.8) scaleY(.7);opacity:0}25%{transform:scaleX(2.8) scaleY(.7);opacity:1}45%{transform:scaleX(.75) scaleY(1.25)}62%{transform:scaleX(1.2) scaleY(.9)}78%{transform:scaleX(.95) scaleY(1.04)}100%{transform:none}}
+.op-rb .tilde{position:absolute;top:50%;width:2em;height:.4em;border-radius:50%;border-top:.12em solid var(--accent);transform:translateY(-50%)}
+.op-rb .tilde.l{left:.5em}.op-rb .tilde.r{right:.5em}
+/* O19 rhythm stack */
+.op-rs{display:flex;flex-direction:column;justify-content:center;align-items:stretch}
+.op-rs .row{padding:.15em 1.2em;text-align:center;font-size:1.7em;font-weight:900;transform:translateY(120%);opacity:0;animation:op-rsIn .25s var(--d) cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes op-rsIn{to{transform:none;opacity:1}}
+/* O20 bubble */
+.op-bb .ch{position:relative;display:inline-block;margin:0 .05em}
+.op-bb .ch i{position:absolute;left:50%;top:50%;width:1.6em;height:1.6em;margin:-.8em;border-radius:50%;background:color-mix(in srgb,var(--accent) 30%,transparent);border:.06em solid var(--accent);transform:scale(0);animation:op-bbB .9s var(--d) ease-out forwards}
+@keyframes op-bbB{0%{transform:scale(0)}45%{transform:scale(1);opacity:1}60%{transform:scale(1.35);opacity:0}100%{opacity:0}}
+.op-bb .ch b{display:inline-block;opacity:0;transform:scale(0);animation:op-pop .5s calc(var(--d) + .45s) forwards}
+/* O21 stamp */
+.op-st .ostamp{position:absolute;padding:.1em .5em;border:.14em solid var(--accent);border-radius:.15em;color:var(--accent);font-size:1.6em;font-weight:900;letter-spacing:.1em;opacity:0;animation:op-stA .3s var(--d) cubic-bezier(.5,0,.8,.3) forwards;mix-blend-mode:multiply}
+@keyframes op-stA{0%{transform:rotate(var(--r)) scale(3.5);opacity:0}80%{opacity:1}100%{transform:rotate(var(--r)) scale(1);opacity:1}}
+/* O22 shape dance */
+.op-sd .it{position:relative;display:inline-block;width:1.15em;height:1.3em;margin:0 .05em}
+.op-sd .it i{position:absolute;inset:0;animation:op-sdS .9s var(--d) ease-in-out forwards}
+.op-sd .it b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.3em;font-weight:900;opacity:0;animation:op-pop .4s calc(var(--d) + .9s) forwards}
+@keyframes op-sdS{0%{transform:translateY(-3em) rotate(0)}40%{transform:translateY(0) rotate(180deg)}70%{transform:translateY(-.5em) rotate(300deg)}100%{transform:translateY(0) rotate(360deg) scale(0);opacity:0}}
+/* O23 spring */
+.op-sg .it{position:relative;display:inline-block;width:1.15em;text-align:center}
+.op-sg .it svg{position:absolute;left:50%;top:-3.1em;width:.6em;height:3em;transform:translateX(-50%);transform-origin:50% 0;animation:op-sgZ 1.2s var(--d) cubic-bezier(.3,1.6,.5,1) both}
+@keyframes op-sgZ{0%{transform:translateX(-50%) scaleY(.3)}100%{transform:translateX(-50%) scaleY(1)}}
+.op-sg .it b{display:inline-block;animation:op-sgD 1.2s var(--d) cubic-bezier(.3,1.6,.5,1) both}
+@keyframes op-sgD{0%{transform:translateY(-3em)}100%{transform:none}}
+/* O24 confetti */
+.op-cf .pc{position:absolute;left:50%;top:50%;width:.35em;height:.2em;animation:op-cfA 1.2s var(--d) cubic-bezier(.1,.8,.3,1) forwards}
+@keyframes op-cfA{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(var(--tx),var(--ty)) rotate(720deg);opacity:0}}
+.op-cf .op-t{animation:op-pop .5s .25s both}
+/* O25 flip */
+.op-fl{perspective:30em}
+.op-fl .flcard{display:inline-block;width:1.3em;height:1.5em;margin:0 .1em;border-radius:.15em;background:#f4f0e6;color:#17171a;font-size:1.1em;font-weight:900;line-height:1.5em;text-align:center;transform:rotateY(90deg);animation:op-flA .6s var(--d) cubic-bezier(.2,.9,.3,1) forwards;box-shadow:0 .3em .8em rgba(0,0,0,.4)}
+@keyframes op-flA{to{transform:rotateY(0)}}
+/* O26 camera through */
+.op-ct .fr{position:absolute;left:50%;top:50%;width:14em;height:6em;margin:-3em -7em;border:.1em solid var(--fg);animation:op-ctF 1.5s .1s cubic-bezier(.5,0,.9,.5) forwards}
+@keyframes op-ctF{0%{transform:scale(.15);opacity:1}80%{opacity:1}100%{transform:scale(9);opacity:0}}
+.op-ct .op-t{animation:op-ctT 1.5s .1s cubic-bezier(.5,0,.6,1) both}
+@keyframes op-ctT{0%{transform:scale(.3);opacity:0}60%{opacity:1}100%{transform:scale(1);opacity:1}}
+/* O27 perspective */
+.op-pz{perspective:16em;perspective-origin:50% 30%}
+.op-pz .floor{position:absolute;left:-50%;right:-50%;bottom:-2em;height:10em;background-image:linear-gradient(color-mix(in srgb,var(--fg) 14%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--fg) 14%,transparent) 1px,transparent 1px);background-size:1.6em 1.6em;transform:rotateX(70deg);transform-origin:50% 100%;opacity:0;animation:op-fade .6s forwards}
+.op-pz .op-t{transform-style:preserve-3d;animation:op-pzA 1.3s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes op-pzA{0%{transform:rotateX(65deg) translateZ(-8em) translateY(3em) scale(1.6);opacity:0}30%{opacity:1}100%{transform:none;opacity:1}}
+/* O28 cube */
+.op-cb{perspective:20em}
+.op-cb .ocube{position:relative;width:12em;height:4.5em;transform-style:preserve-3d;animation:op-cbR 1s .5s cubic-bezier(.3,0,.2,1) forwards}
+@keyframes op-cbR{to{transform:rotateX(-90deg)}}
+.op-cb .face{position:absolute;inset:0;display:grid;place-items:center;backface-visibility:hidden}
+.op-cb .f1{background:var(--accent);transform:translateZ(2.25em)}
+.op-cb .f2{background:var(--accent);color:#17171a;transform:rotateX(90deg) translateZ(2.25em);font-size:2em;font-weight:900}
+/* O29 parallax */
+.op-px svg{position:absolute;left:0;bottom:0;width:100%;height:100%}
+.op-px .ly{animation:op-pxL 1.4s var(--d) cubic-bezier(.2,.8,.3,1) both}
+@keyframes op-pxL{0%{transform:translateX(var(--x));opacity:0}100%{transform:none;opacity:1}}
+.op-px .sun{animation:op-pxS 1.6s .3s ease-out both}
+@keyframes op-pxS{0%{transform:translateY(40px);opacity:0}100%{transform:none;opacity:1}}
+.op-px .op-t{animation:op-pop .6s 1s both;z-index:2}
+/* O30 tunnel typo */
+.op-tt .copy{position:absolute;color:transparent;-webkit-text-stroke:.02em var(--fg2);animation:op-ttA 1.3s var(--d) ease-in both}
+@keyframes op-ttA{0%{transform:scale(5);opacity:0}30%{opacity:.6}100%{transform:scale(.3);opacity:0}}
+.op-tt .main{animation:op-pop .5s 1.2s both}
+/* O31 floating */
+.op-fo .ob{position:absolute;animation:op-foB var(--p,3s) ease-in-out infinite alternate,op-fade .6s var(--d) forwards;opacity:0}
+@keyframes op-foB{0%{translate:0 -.3em}100%{translate:0 .3em}}
+.op-fo .sph{border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0,var(--accent) 45%,color-mix(in srgb,var(--accent) 40%,#000) 100%)}
+.op-fo .ocube{border:.05em solid var(--fg);rotate:20deg}
+.op-fo .oring{border-radius:50%;border:.08em solid #f5c842;rotate:-30deg;scale:1 .4}
+.op-fo .op-t{color:var(--accent);animation:op-pop .6s .5s both}
+/* O32 spiral */
+.op-spi .op-t span{display:inline-block;animation:op-spiA 1.2s var(--d) cubic-bezier(.2,.8,.2,1) both}
+@keyframes op-spiA{0%{transform:rotate(var(--a)) translateX(7em) rotate(calc(-1 * var(--a))) scale(.3);opacity:0}100%{transform:none;opacity:1}}
+/* O33 impact */
+.op-im .op-t{animation:op-imA .35s .1s ease-in both,op-shake .3s .45s}
+@keyframes op-imA{0%{transform:scale(9);opacity:0;filter:blur(6px)}100%{transform:scale(1);opacity:1;filter:none}}
+/* O34 HUD */
+.op-hud .arc{position:absolute;left:50%;top:50%;border-radius:50%;border:.06em solid var(--accent);border-color:var(--accent) transparent var(--accent) transparent;translate:-50% -50%;animation:op-spin var(--p,6s) linear infinite,op-fade .4s var(--d) forwards;opacity:0}
+.op-hud .rd{position:absolute;font-family:monospace;font-size:.45em;color:var(--fg2);opacity:0;animation:op-fade .2s var(--d) forwards}
+.op-hud .bar{position:absolute;height:.12em;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;animation:op-msR .4s var(--d) forwards}
+.op-hud .op-t{animation:op-pop .5s 1s both}
+/* O35 data stream */
+.op-ds .sl{position:absolute;inset:0;display:grid;place-items:center;clip-path:inset(var(--t) 0 var(--b) 0);animation:op-dsA .9s var(--d) cubic-bezier(.2,.9,.3,1) both}
+@keyframes op-dsA{0%{transform:translateX(var(--x));opacity:0}100%{transform:none;opacity:1}}
+.op-ds .lines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 .3em,color-mix(in srgb,var(--fg) 10%,transparent) .3em .35em);animation:op-dsL 1.2s linear infinite}
+@keyframes op-dsL{to{background-position:0 .7em}}
+/* O37 neon grid */
+.op-ng .floor{position:absolute;left:-60%;right:-60%;bottom:-1em;height:9em;background-image:linear-gradient(var(--accent) 2px,transparent 2px),linear-gradient(90deg,var(--accent) 2px,transparent 2px);background-size:2em 1.4em;transform:rotateX(68deg);transform-origin:50% 100%;animation:op-ngF 1s linear infinite;opacity:.7;mask-image:linear-gradient(transparent,#000 40%)}
+@keyframes op-ngF{to{background-position:0 1.4em}}
+.op-ng{perspective:14em}
+.op-ng .hz{position:absolute;left:0;right:0;top:48%;height:2px;background:var(--accent);box-shadow:0 0 1em var(--accent),0 0 3em var(--accent)}
+.op-ng .op-t{color:var(--fg);text-shadow:0 0 .3em var(--accent),0 0 .8em var(--accent);animation:op-ngT .8s .2s ease-out both;translate:0 -.3em}
+@keyframes op-ngT{0%{transform:translateY(2em) scale(.6);opacity:0}100%{transform:none;opacity:1}}
+/* O38 hologram */
+.op-ho .base{position:absolute;left:50%;bottom:1em;width:8em;height:1.6em;border-radius:50%;translate:-50%;border:.06em solid #5ee6ff;opacity:.7;animation:op-hoP 1.6s ease-in-out infinite}
+.op-ho .base.b2{width:5em;height:1em;bottom:1.3em;animation-delay:.3s}
+@keyframes op-hoP{50%{opacity:.25}}
+.op-ho .cone{position:absolute;left:50%;bottom:1.8em;width:10em;height:5em;translate:-50%;background:linear-gradient(0deg,rgba(94,230,255,.35),transparent);clip-path:polygon(35% 100%,65% 100%,100% 0,0 0);transform:scaleY(0);transform-origin:50% 100%;animation:op-hoC .6s .2s ease-out forwards}
+@keyframes op-hoC{to{transform:scaleY(1)}}
+.op-ho .op-t{color:#5ee6ff;text-shadow:0 0 .4em #5ee6ff;translate:0 -.25em;-webkit-mask-image:linear-gradient(0deg,#000 50%,transparent 50%);mask-image:linear-gradient(0deg,#000 50%,transparent 50%);-webkit-mask-size:100% 200%;mask-size:100% 200%;-webkit-mask-position:0 0;mask-position:0 0;animation:op-hoT 1s .5s linear forwards,op-hoF 3s 1.5s steps(1) infinite}
+@keyframes op-hoT{0%{-webkit-mask-position:0 0;mask-position:0 0}100%{-webkit-mask-position:0 100%;mask-position:0 100%}}
+@keyframes op-hoF{0%,100%{opacity:1}7%{opacity:.6}9%{opacity:1}52%{opacity:.75}54%{opacity:1}}
+.op-ho .sc{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(94,230,255,.08) 3px 4px);pointer-events:none}
+/* O39 signal */
+.op-sig .op-t{animation:op-glShift .5s steps(1) .9s}
+.op-sig .op-t::before{content:attr(data-t);position:absolute;left:0;top:0;color:var(--fg);opacity:0;animation:op-glA .5s steps(1) .9s}
+.op-sig .onair{position:absolute;left:1em;top:.9em;font-size:.45em;font-family:monospace;color:var(--fg2);display:flex;align-items:center;gap:.5em}
+.op-sig .onair i{width:.8em;height:.8em;border-radius:50%;background:#ff2d55;animation:nm-blink 1s steps(1) infinite}
+.op-sig .op-t{opacity:0;animation:op-fade .2s .9s forwards,op-glShift .5s steps(1) .9s}
+/* O41 liquid */
+.op-lq .goo{position:absolute;inset:0;filter:url(#opgoo)}
+.op-lq .bl{position:absolute;left:50%;top:50%;width:2.6em;height:2.6em;margin:-1.3em;border-radius:50%;background:var(--accent);animation:op-lqA 1.1s var(--d) cubic-bezier(.3,0,.2,1) forwards}
+@keyframes op-lqA{0%{transform:translate(var(--x),var(--y)) scale(1.1)}100%{transform:translate(0,0) scale(1.4)}}
+.op-lq .wash{position:absolute;left:50%;top:50%;width:11em;height:4em;margin:-2em -5.5em;border-radius:2em;background:var(--accent);transform:scale(0);animation:op-lqW .5s 1.1s ease-out forwards}
+@keyframes op-lqW{to{transform:scale(1)}}
+.op-lq .op-t{color:#17171a;opacity:0;animation:op-fade .4s 1.35s forwards}
+/* O42 paper */
+.op-pp .sheet{position:absolute;left:50%;top:50%;width:14em;height:4.6em;margin:-2.3em -7em;box-shadow:0 .3em 1em rgba(0,0,0,.35);animation:op-ppA .6s var(--d) cubic-bezier(.2,.9,.3,1) both}
+@keyframes op-ppA{0%{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1.1);opacity:0}100%{transform:rotate(var(--rf));opacity:1}}
+.op-pp .op-t{color:#17171a;animation:op-pop .4s 1.2s both}
+/* O43 ink */
+.op-ink .blob{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);margin:calc(var(--s) / -2);background:var(--accent);border-radius:46% 54% 52% 48% / 55% 45% 55% 45%;transform:scale(0);animation:op-inkA .45s var(--d) cubic-bezier(.2,.9,.3,1) forwards}
+@keyframes op-inkA{to{transform:scale(1) rotate(var(--r))}}
+.op-ink .op-t{color:#f4f0e6;animation:op-pop .4s .9s both}
+/* O44 morph */
+.op-mo .sh{width:3.5em;height:3.5em;background:var(--accent);border-radius:50%;display:grid;place-items:center;animation:op-moA 1.8s .1s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes op-moA{0%{border-radius:50%;width:3.5em;height:3.5em;transform:rotate(0)}30%{border-radius:.2em;transform:rotate(90deg)}55%{border-radius:1.2em;width:3.5em;transform:rotate(180deg)}80%{border-radius:.3em;width:12em;height:4em;transform:rotate(180deg)}100%{border-radius:.3em;width:12em;height:4em;transform:rotate(180deg)}}
+.op-mo .sh .op-t{color:#17171a;transform:rotate(180deg);opacity:0;animation:op-fade .4s 1.6s forwards}
+/* O45 ribbon */
+.op-rib .rb{position:absolute;top:30%;height:40%;left:-30%;width:30%;background:var(--accent);transform:skewX(-20deg);animation:op-ribA 1.2s .2s cubic-bezier(.5,0,.3,1) forwards}
+@keyframes op-ribA{to{left:130%}}
+.op-rib .op-t{clip-path:inset(0 100% 0 0);animation:op-ribT .55s .55s linear forwards}
+@keyframes op-ribT{to{clip-path:inset(0 0 0 0)}}
+/* O47 slice */
+.op-sl .pc{position:absolute;inset:0;display:grid;place-items:center;clip-path:var(--cp);animation:op-slA .6s var(--d) cubic-bezier(.2,.9,.3,1) both}
+@keyframes op-slA{0%{transform:translate(var(--x),var(--y));opacity:0}100%{transform:none;opacity:1}}
+.op-sl .beam{position:absolute;left:-20%;top:50%;width:140%;height:.1em;background:#fff;box-shadow:0 0 .6em #fff;rotate:-20deg;transform:scaleX(0);transform-origin:0 50%;animation:op-slB .35s .9s ease-out forwards;opacity:0}
+@keyframes op-slB{0%{transform:scaleX(0);opacity:1}100%{transform:scaleX(1);opacity:0}}
+/* O48 collage */
+.op-col .pc{position:absolute;padding:.1em .3em;font-size:1.6em;font-weight:900;color:#17171a;box-shadow:0 .25em .6em rgba(0,0,0,.35);animation:op-colA .55s var(--d) cubic-bezier(.2,.9,.3,1) both}
+@keyframes op-colA{0%{transform:translate(var(--x),var(--y)) rotate(calc(var(--r) * 4)) scale(1.4);opacity:0}100%{transform:rotate(var(--r));opacity:1}}
+.op-col .otape{position:absolute;left:1em;bottom:1.6em;width:6em;height:.5em;background:repeating-linear-gradient(45deg,#17171a 0 .4em,#f5c842 .4em .8em);opacity:0;animation:op-fade .3s 1.1s forwards}
+.op-col .ostar{position:absolute;right:1.5em;top:1em;width:1em;height:1em;background:var(--accent);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);transform:scale(0);animation:op-pop .4s 1.2s forwards}
+.op-col .arrow{position:absolute;left:1.2em;bottom:.8em;color:var(--accent);font-size:.9em;opacity:0;animation:op-fade .3s 1.3s forwards}

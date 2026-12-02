@@ -1,0 +1,46 @@
+/* stage17：介面示意物件統一（2026-11-13）
+ * 1. 共用示意圖 --ph：主色漸層＋淡白圓，所有「照片／圖片」佔位都用它，不再各自用橘、紫、綠、夕陽。
+ * 2. 裝飾色只用主色的深淺（--t1 淺、--t2 中、--t3 深），語意色（成功綠、錯誤紅、強度）才保留。
+ * 3. 卡片圓角 --ui-r 與陰影 --ui-sh 統一。
+ * 4. 物件佔比：條目有 zoom 時，舞台直接子元素以中心等比縮放（用 scale 屬性，不影響元素原本的 transform）。
+ */
+.stage {
+  --t1: color-mix(in srgb, var(--c1) 38%, #fff);
+  --t2: color-mix(in srgb, var(--c1) 70%, #fff);
+  --t3: color-mix(in srgb, var(--c1) 62%, #000);
+  --ph: radial-gradient(circle at 74% 30%, rgba(255,255,255,.38) 0 11%, transparent 11.5%),
+        linear-gradient(150deg, var(--t1) 0%, var(--c1) 52%, var(--t3) 100%);
+  --ui-r: .6em;
+  --ui-sh: 0 .25em .9em rgba(0,0,0,.16);
+}
+.stage[data-zoom] > * { scale: var(--zoom); }
+
+/* 示意圖片 */
+.k5y-img, .k6t-pic, .k6s-img, .k6s-card:nth-child(n) .k6s-img,
+.ui-mega .img, .ui-frame .img, .ui-ph .img, .u2-ecard .img { background: var(--ph) !important; }
+.k6t-pic::after { background: linear-gradient(transparent, rgba(0,0,0,.35)); }
+.k6s-card { background: var(--t3); border-radius: var(--ui-r); }
+.k6s-card svg { fill: var(--c1); }
+
+/* 卡片外框：疊層卡片、翻轉卡片、堆疊卡片 */
+.k5y-l { border-radius: calc(var(--ui-r) * .6); }
+.u2-flip .f { background: var(--ph) !important; color: #fff; }
+.u2-flip .b { background: linear-gradient(150deg, var(--t3), var(--c1)) !important; color: #fff; }
+.u2-stack i { border-radius: var(--ui-r); box-shadow: var(--ui-sh); }
+.u2-stack i:nth-child(1) { background: var(--t3) !important; }
+.u2-stack i:nth-child(2) { background: var(--c1) !important; }
+.u2-stack i:nth-child(3) { background: var(--t2) !important; }
+.u2-stack i:nth-child(4) { background: var(--t1) !important; }
+
+/* 漸層按鈕、進度條：只用主色深淺 */
+.u2-grad { background: linear-gradient(90deg, var(--c1), var(--t2), var(--c1)) !important; background-size: 200% 100% !important; }
+.u2-bar i { background: linear-gradient(90deg, var(--t2), var(--c1)) !important; }
+.u2-dash svg .b { stroke: var(--c1) !important; }
+.ui-cmp .b { background: var(--ph) !important; color: #fff; }
+
+/* 開關、展開卡：只用主色深淺 */
+.u2-sw.u2spr { background: var(--t3) !important; }
+.u2-sw.u2spr.on { background: var(--c1) !important; }
+.u2-sw.u2spr i { color: var(--t3) !important; }
+.u2-sw.u2spr.on i::after { color: var(--c1) !important; }
+.u2-expand { background: var(--ph) !important; }

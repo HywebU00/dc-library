@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"><rect width="800" height="500" fill="#f4f0e6"/><rect x="0" y="0" width="12" height="500" fill="#3457e0"/>
+<g font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',Helvetica,Arial,sans-serif">
+<text x="56" y="84" font-size="18" letter-spacing="3" fill="#888">TAIWAN DESIGN STUDIO</text>
+<text x="56" y="190" font-size="52" font-weight="900" fill="#17171a">dosomething</text>
+<text x="56" y="262" font-size="26" font-weight="600" fill="#444"></text>
+<rect x="56" y="372" width="112" height="40" rx="20" fill="none" stroke="#3457e0" stroke-width="2"/><text x="112.0" y="398" text-anchor="middle" font-size="18" fill="#3457e0">品牌體驗</text><rect x="180" y="372" width="68" height="40" rx="20" fill="none" stroke="#3457e0" stroke-width="2"/><text x="214.0" y="398" text-anchor="middle" font-size="18" fill="#3457e0">數位</text><rect x="260" y="372" width="68" height="40" rx="20" fill="none" stroke="#3457e0" stroke-width="2"/><text x="294.0" y="398" text-anchor="middle" font-size="18" fill="#3457e0">動態</text>
+<text x="744" y="460" text-anchor="end" font-size="16" fill="#999">dosomething.tw</text></g></svg>

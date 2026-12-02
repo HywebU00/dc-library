@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="#f1efe8"/>
+<rect width="800" height="430" fill="#ebebeb"/>
+<g transform="translate(400 200)"><g fill="#fff" stroke="#c9c9c9"><rect x="-120" y="-150" width="240" height="240" transform="rotate(-12)" opacity=".5"/><rect x="-120" y="-150" width="240" height="240" transform="rotate(-8)" opacity=".7"/><rect x="-120" y="-150" width="240" height="240" transform="rotate(-4)" opacity=".85"/><rect x="-120" y="-150" width="240" height="240"/></g>
+<rect x="-84" y="-114" width="168" height="168" fill="#4b5be6"/><circle cx="40" cy="-70" r="20" fill="#ffd27a"/></g>
+<g font-family="Courier New, monospace" font-size="14" fill="#555"><text x="270" y="390">_001</text><text x="350" y="390" font-weight="700" fill="#222">anaerobic</text><text x="470" y="390">exothermic</text></g>
+<rect x="0" y="430" width="800" height="70" fill="rgba(0,0,0,.55)"/>
+<text x="30" y="463" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">Stack Motion Hover Effects</text>
+<text x="30" y="486" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ddd" letter-spacing="1">CODROPS · 10 EFFECTS</text>
+</svg>

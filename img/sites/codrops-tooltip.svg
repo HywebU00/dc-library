@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<rect width="800" height="500" fill="#f1efe8"/>
+<rect width="800" height="430" fill="#f3efe9"/>
+<path d="M 260,60 C 330,40 470,40 540,60 590,80 590,170 540,190 L 420,190 400,215 380,190 260,190 C 210,170 210,80 260,60 Z" fill="#6fbb95"/>
+<text x="400" y="120" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#fff">Be yourself; everyone else</text><text x="400" y="148" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#fff">is already taken.</text>
+<text x="400" y="270" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#6fbb95">Cora</text><rect x="360" y="280" width="80" height="3" fill="#6fbb95"/>
+<polygon points="130,330 160,300 190,335 230,310 225,350 260,370 220,385 230,420 190,400 160,425 150,390 110,395 125,360 95,345" fill="#ffd34f" stroke="#333" stroke-width="3"/>
+<rect x="0" y="430" width="800" height="70" fill="rgba(0,0,0,.55)"/>
+<text x="30" y="463" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff">Tooltip Animations</text>
+<text x="30" y="486" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ddd" letter-spacing="1">CODROPS · 12 SHAPES</text>
+</svg>

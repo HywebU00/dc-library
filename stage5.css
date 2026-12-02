@@ -1,0 +1,153 @@
+/* ===== 影片分頁：運鏡場景（V01–V24）。.cam-world 24em×16em，舞台看到的是 x 4–20、y 6–14 這一塊 ===== */
+.cam{position:absolute;inset:0;overflow:hidden;--sky1:#8fc1ea;--sky2:#dbeefb;--sun:#ffd166;--far:#6f8fb8;--mid:#5f9a6e;--gnd:#9bbf72;--tower:#4b5563;--tree:#2f6e46;--trunk:#6b4a2b;--skin:#f1c9a5;--cloth:#e8704f}
+.cam.v-b{--sky1:#1b1f3b;--sky2:#4a2f6b;--sun:#f4f0e6;--far:#2a2f55;--mid:#20304a;--gnd:#1a2235;--tower:#3b3f5c;--tree:#163a2b;--trunk:#2b2030;--skin:#e9c7a8;--cloth:#7c9cff}
+.cam-world{position:absolute;left:-4em;top:-6em;width:24em;height:16em;transform-origin:50% 60%}
+.cam-sky{position:absolute;inset:0;background:linear-gradient(var(--sky1),var(--sky2) 70%)}
+.cam-sun{position:absolute;left:16em;top:3em;width:1.6em;height:1.6em;border-radius:50%;background:var(--sun);box-shadow:0 0 1em color-mix(in srgb,var(--sun) 60%,transparent)}
+.cam-far{position:absolute;left:0;right:0;top:6em;height:5.2em;background:var(--far);clip-path:polygon(0 70%,8% 40%,16% 60%,26% 20%,36% 55%,46% 30%,56% 65%,66% 25%,76% 50%,86% 15%,94% 45%,100% 35%,100% 100%,0 100%)}
+.cam-mid{position:absolute;left:0;right:0;top:8.6em;height:4em;background:var(--mid);clip-path:polygon(0 60%,10% 35%,22% 55%,34% 25%,48% 50%,60% 30%,72% 55%,84% 20%,100% 45%,100% 100%,0 100%)}
+.cam-ground{position:absolute;left:0;right:0;top:11.6em;bottom:0;background:var(--gnd)}
+.cam-tower{position:absolute;left:17em;top:1.6em;width:1.1em;height:10.2em;background:var(--tower);clip-path:polygon(35% 0,65% 0,80% 55%,100% 100%,0 100%,20% 55%)}
+.cam-tower::before{content:"";position:absolute;left:50%;top:-.5em;width:.12em;height:.6em;margin-left:-.06em;background:var(--tower)}
+.cam-trees{position:absolute;inset:0}
+.cam-tree{position:absolute;top:9.6em;width:1.2em;height:2.2em;transform:scale(var(--s,1));transform-origin:50% 100%}
+.cam-tree::before{content:"";position:absolute;left:50%;top:0;width:1.2em;height:1.6em;margin-left:-.6em;border-radius:50% 50% 45% 45%;background:var(--tree)}
+.cam-tree::after{content:"";position:absolute;left:50%;bottom:0;width:.22em;height:.8em;margin-left:-.11em;background:var(--trunk)}
+.cam-person{position:absolute;left:11.6em;top:9.4em;width:.8em;height:2.4em;transform-origin:50% 100%}
+.cam-person::before{content:"";position:absolute;left:50%;top:0;width:.6em;height:.6em;margin-left:-.3em;border-radius:50%;background:var(--skin)}
+.cam-person::after{content:"";position:absolute;left:50%;top:.65em;width:.7em;height:1.1em;margin-left:-.35em;border-radius:.2em .2em 0 0;background:var(--cloth)}
+.cam-person i{position:absolute;left:50%;bottom:0;width:.6em;height:.7em;margin-left:-.3em;background:#2c3242;clip-path:polygon(0 0,100% 0,100% 100%,62% 100%,62% 30%,38% 30%,38% 100%,0 100%)}
+.cam-top{position:absolute;inset:0}
+/* 運鏡 */
+.k-cam-pan .cam-world{animation:cam-pan var(--dur) ease-in-out infinite alternate}
+@keyframes cam-pan{from{transform:translateX(2em)}to{transform:translateX(-4em)}}
+.k-cam-tilt .cam-world{animation:cam-tilt var(--dur) ease-in-out infinite alternate}
+@keyframes cam-tilt{from{transform:translateY(0)}to{transform:translateY(5em)}}
+.k-cam-dolly .cam-far{animation:cam-dolly-far var(--dur) ease-in infinite alternate;transform-origin:50% 80%}
+.k-cam-dolly .cam-mid{animation:cam-dolly-mid var(--dur) ease-in infinite alternate;transform-origin:50% 80%}
+.k-cam-dolly .cam-trees{animation:cam-dolly-near var(--dur) ease-in infinite alternate;transform-origin:50% 75%}
+.k-cam-dolly .cam-person{animation:cam-dolly-person var(--dur) ease-in infinite alternate}
+.k-cam-dolly .cam-tower{animation:cam-dolly-mid var(--dur) ease-in infinite alternate;transform-origin:50% 100%}
+@keyframes cam-dolly-far{to{transform:scale(1.08)}}
+@keyframes cam-dolly-mid{to{transform:scale(1.3)}}
+@keyframes cam-dolly-near{to{transform:scale(2)}}
+@keyframes cam-dolly-person{to{transform:scale(1.7)}}
+.k-cam-zoom .cam-world{animation:cam-zoom var(--dur) ease-in-out infinite alternate}
+@keyframes cam-zoom{to{transform:scale(1.7)}}
+.k-cam-track .cam-trees{display:none}
+.k-cam-track .cam-posts{position:absolute;inset:0}
+.k-cam-track .cam-posts i{position:absolute;top:8.4em;width:.22em;height:3.3em;background:var(--tower)}
+.k-cam-track .cam-posts i::before{content:"";position:absolute;left:-.25em;top:0;width:.7em;height:.3em;border-radius:.15em;background:var(--sun)}
+.k-cam-track .cam-posts{animation:cam-track-posts calc(var(--dur)/4) linear infinite}
+@keyframes cam-track-posts{to{transform:translateX(-3.2em)}}
+.k-cam-track .cam-far{animation:cam-track-far var(--dur) ease-in-out infinite alternate}
+.k-cam-track .cam-mid{animation:cam-track-mid var(--dur) ease-in-out infinite alternate}
+@keyframes cam-track-far{to{transform:translateX(-1em)}}
+@keyframes cam-track-mid{to{transform:translateX(-2.4em)}}
+.k-cam-track .cam-person{animation:cam-walk .5s ease-in-out infinite alternate}
+@keyframes cam-walk{from{transform:translateY(0) skewX(-3deg)}to{transform:translateY(-.1em) skewX(3deg)}}
+.k-cam-orbit .cam-world{animation:cam-orbit-bg var(--dur) ease-in-out infinite alternate}
+@keyframes cam-orbit-bg{from{transform:translateX(2em)}to{transform:translateX(-4em)}}
+.cam-stage3d{position:absolute;left:50%;top:58%;perspective:14em;transform-style:preserve-3d}
+.cam-cube{position:absolute;width:3em;height:3em;margin:-1.5em;transform-style:preserve-3d;animation:cam-orbit var(--dur) linear infinite}
+.cam-cube b{position:absolute;inset:0;background:var(--accent);border:.08em solid rgba(0,0,0,.25)}
+.cam-cube .f{transform:translateZ(1.5em)}.cam-cube .b{transform:rotateY(180deg) translateZ(1.5em);filter:brightness(.6)}.cam-cube .l{transform:rotateY(-90deg) translateZ(1.5em);filter:brightness(.8)}.cam-cube .r{transform:rotateY(90deg) translateZ(1.5em);filter:brightness(.8)}.cam-cube .t{transform:rotateX(90deg) translateZ(1.5em);filter:brightness(1.2)}
+@keyframes cam-orbit{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+.k-cam-crane{perspective:20em}
+.k-cam-crane .cam-world{animation:cam-crane var(--dur) ease-in-out infinite alternate;transform-origin:50% 65%}
+@keyframes cam-crane{from{transform:translateY(0) scale(1.1) rotateX(0)}to{transform:translateY(4em) scale(.72) rotateX(14deg)}}
+.k-cam-vertigo .cam-world{animation:cam-vertigo var(--dur) ease-in-out infinite alternate;transform-origin:48% 62%}
+.k-cam-vertigo .cam-person{animation:cam-vertigo-p var(--dur) ease-in-out infinite alternate}
+@keyframes cam-vertigo{to{transform:scale(2.1)}}
+@keyframes cam-vertigo-p{to{transform:scale(.476)}}
+/* 拍法與時間 */
+.cam-flower{position:absolute;left:5.4em;top:8.2em;width:2.6em;height:5em}
+.cam-flower i{position:absolute;left:50%;top:.3em;width:1.4em;height:1.4em;margin-left:-.7em;border-radius:50% 50% 50% 0;background:#f25ca2}
+.cam-flower i:nth-child(2){transform:rotate(120deg);transform-origin:50% 100%}.cam-flower i:nth-child(3){transform:rotate(240deg);transform-origin:50% 100%}
+.cam-flower b{position:absolute;left:50%;top:1.4em;width:.18em;height:3.6em;margin-left:-.09em;background:#2f8f4e}
+.k-cam-rack .cam-far,.k-cam-rack .cam-mid,.k-cam-rack .cam-tower,.k-cam-rack .cam-trees,.k-cam-rack .cam-person,.k-cam-rack .cam-sun{animation:cam-rack-bg var(--dur) ease-in-out infinite alternate}
+.k-cam-rack .cam-flower{animation:cam-rack-fg var(--dur) ease-in-out infinite alternate}
+@keyframes cam-rack-bg{0%,30%{filter:blur(.18em)}70%,100%{filter:blur(0)}}
+@keyframes cam-rack-fg{0%,30%{filter:blur(0)}70%,100%{filter:blur(.2em)}}
+.k-cam-hand .cam-world{transform:scale(1.08)}
+.cam-fpv-trees{position:absolute;inset:0}
+.cam-fpv-trees div{position:absolute;left:12em;top:8.6em;width:1.2em;height:2.4em;transform-origin:50% 100%;animation:var(--dur) linear infinite}
+.cam-fpv-trees div::before{content:"";position:absolute;left:50%;top:0;width:1.2em;height:1.7em;margin-left:-.6em;border-radius:50% 50% 45% 45%;background:var(--tree)}
+.cam-fpv-trees div::after{content:"";position:absolute;left:50%;bottom:0;width:.22em;height:.8em;margin-left:-.11em;background:var(--trunk)}
+.cam-fpv-trees .fl{animation-name:cam-fpv-l}.cam-fpv-trees .fr{animation-name:cam-fpv-r}
+@keyframes cam-fpv-l{from{transform:translate(-.4em,0) scale(.1);opacity:0}10%{opacity:1}to{transform:translate(-11em,5em) scale(3.2)}}
+@keyframes cam-fpv-r{from{transform:translate(.4em,0) scale(.1);opacity:0}10%{opacity:1}to{transform:translate(11em,5em) scale(3.2)}}
+.cam-bank{animation:cam-bank calc(var(--dur)*1.3) ease-in-out infinite alternate}
+@keyframes cam-bank{from{transform:rotate(-7deg) scale(1.15)}to{transform:rotate(7deg) scale(1.15)}}
+.k-cam-dutch{animation:cam-dutch var(--dur) ease-in-out infinite alternate}
+@keyframes cam-dutch{from{transform:rotate(0) scale(1)}30%{transform:rotate(0) scale(1)}to{transform:rotate(15deg) scale(1.25)}}
+.k-cam-slowmo .cam-person{animation:cam-slow-jump var(--dur) ease-in-out infinite}
+@keyframes cam-slow-jump{0%,15%{transform:translateY(0) scaleY(1)}22%{transform:translateY(.1em) scaleY(.85)}50%{transform:translateY(-2.6em) scaleY(1.05)}78%{transform:translateY(0) scaleY(.9)}85%,100%{transform:translateY(0) scaleY(1)}}
+.cam-leaf{position:absolute;top:4em;width:.5em;height:.3em;border-radius:50% 0;background:#e8a74f;animation:cam-leaf calc(var(--dur)*1.4) linear infinite}
+@keyframes cam-leaf{from{transform:translate(0,0) rotate(0)}50%{transform:translate(1em,4em) rotate(200deg)}to{transform:translate(-.5em,8.5em) rotate(420deg)}}
+.cam-car{position:absolute;left:0;top:10.4em;width:2.6em;height:1em;border-radius:.4em .5em .2em .2em;background:var(--accent);animation:cam-ramp var(--dur) linear infinite}
+.cam-car::before{content:"";position:absolute;left:.6em;top:-.5em;width:1.3em;height:.6em;border-radius:.3em .3em 0 0;background:var(--accent);filter:brightness(1.2)}
+.cam-car i{position:absolute;bottom:-.25em;width:.5em;height:.5em;border-radius:50%;background:#1c1c22}
+.cam-car i:first-child{left:.3em}.cam-car i:last-child{right:.3em}
+@keyframes cam-ramp{0%{transform:translateX(-3em)}30%{transform:translateX(9.5em);animation-timing-function:ease-out}62%{transform:translateX(11em);animation-timing-function:ease-in}100%{transform:translateX(26em)}}
+.k-cam-ramp .cam-person{display:none}
+.k-cam-lapse .cam-sky{animation:cam-lapse-sky var(--dur) linear infinite}
+@keyframes cam-lapse-sky{0%{background:linear-gradient(#f7a59b,#ffd9b0)}25%{background:linear-gradient(#6fb4e6,#d8edfb)}55%{background:linear-gradient(#8fc1ea,#dbeefb)}80%{background:linear-gradient(#f28a5c,#ffc48a)}100%{background:linear-gradient(#2a2f55,#6b4a7a)}}
+.k-cam-lapse .cam-sun{animation:cam-lapse-sun var(--dur) linear infinite}
+@keyframes cam-lapse-sun{0%{transform:translate(-14em,5em)}50%{transform:translate(-6em,-2em)}100%{transform:translate(3em,6em)}}
+.cam-shadow{position:absolute;left:11.6em;top:11.7em;width:.8em;height:.3em;border-radius:50%;background:rgba(0,0,0,.35);transform-origin:50% 50%;animation:cam-lapse-shadow var(--dur) linear infinite}
+@keyframes cam-lapse-shadow{from{transform:translateX(-1.6em) scaleX(5)}50%{transform:translateX(0) scaleX(1.2)}to{transform:translateX(1.6em) scaleX(5)}}
+.cam-crowd i{position:absolute;left:0;width:.4em;height:.9em;border-radius:.2em .2em 0 0;background:#2c3242;animation:cam-crowd calc(var(--dur)/5) linear infinite}
+@keyframes cam-crowd{from{transform:translateX(2em)}to{transform:translateX(22em)}}
+.k-cam-freeze .cam-person{animation:cam-freeze-jump var(--dur) ease-in-out infinite}
+@keyframes cam-freeze-jump{0%,10%{transform:translateY(0)}20%{transform:translateY(-2.4em);animation-timing-function:step-end}60%{transform:translateY(-2.4em);animation-timing-function:ease-in}72%{transform:translateY(0)}100%{transform:translateY(0)}}
+.cam-flash{position:absolute;inset:0;border:.4em solid #fff;opacity:0;animation:cam-flash var(--dur) step-end infinite;mix-blend-mode:screen}
+@keyframes cam-flash{0%{opacity:0}20%{opacity:1}60%{opacity:0}}
+.k-cam-freeze .cam-world{animation:cam-freeze-gray var(--dur) step-end infinite}
+@keyframes cam-freeze-gray{0%{filter:none}20%{filter:grayscale(.8) contrast(1.1)}60%{filter:none}}
+/* 剪接 */
+.k-cam-jump .cam-person{animation:cam-jump-pos var(--dur) step-end infinite}
+@keyframes cam-jump-pos{0%{transform:translateX(-3em)}25%{transform:translateX(2em)}50%{transform:translateX(5em)}75%{transform:translateX(0)}}
+.cam-clock{position:absolute;left:7em;top:7.2em;width:1.6em;height:1.6em;border-radius:50%;background:#f4f0e6;border:.12em solid #2c3242}
+.cam-clock i{position:absolute;left:50%;top:50%;width:.1em;height:.6em;margin:-.6em 0 0 -.05em;background:#2c3242;transform-origin:50% 100%;animation:cam-jump-clock var(--dur) step-end infinite}
+@keyframes cam-jump-clock{0%{transform:rotate(0)}25%{transform:rotate(90deg)}50%{transform:rotate(200deg)}75%{transform:rotate(300deg)}}
+.cam-ball{position:absolute;left:11.4em;top:9.4em;width:1.1em;height:1.1em;border-radius:50%;background:#e5484d;animation:cam-match-ball var(--dur) linear infinite;z-index:2}
+@keyframes cam-match-ball{0%,10%{transform:translateY(0) scale(1);background:#e5484d;animation-timing-function:ease-out}46%{transform:translateY(-7em) scale(1);background:#e5484d}50%,100%{transform:translateY(-7em) scale(2.2);background:#ffd166;box-shadow:0 0 1em #ffd166}}
+.cam-scene-b{position:absolute;inset:0;background:linear-gradient(#f28a5c,#ffe0b0 60%,#5f9a6e 60%,#5f9a6e 72%,#9bbf72 72%);opacity:0;animation:cam-match-scene var(--dur) step-end infinite;z-index:1}
+@keyframes cam-match-scene{0%{opacity:0}48%{opacity:1}100%{opacity:1}}
+.k-cam-match .cam-person{z-index:2}
+.cam-pair{position:absolute;left:0;top:0;width:200%;height:100%;display:flex;animation:cam-whip var(--dur) infinite}
+.cam-pair .cam{position:relative;flex:none;width:50%;height:100%}
+@keyframes cam-whip{0%,38%{transform:translateX(0);filter:blur(0)}44%{filter:blur(.4em)}50%,88%{transform:translateX(-50%);filter:blur(0);animation-timing-function:cubic-bezier(.7,0,.3,1)}94%{filter:blur(.4em)}100%{transform:translateX(0);filter:blur(0)}}
+.cam-pair{animation-timing-function:cubic-bezier(.7,0,.3,1)}
+.k-cam-dissolve .cam-top{animation:cam-dissolve var(--dur) ease-in-out infinite alternate}
+@keyframes cam-dissolve{0%,30%{opacity:1}70%,100%{opacity:0}}
+.k-cam-wipe .cam-top{animation:cam-wipe var(--dur) ease-in-out infinite alternate}
+@keyframes cam-wipe{0%,25%{clip-path:inset(0 100% 0 0)}60%,100%{clip-path:inset(0 0 0 0)}}
+.k-cam-smash .cam-top{animation:cam-smash-a var(--dur) step-end infinite;filter:brightness(.55) saturate(.6)}
+@keyframes cam-smash-a{0%{opacity:1}50%{opacity:0}}
+.k-cam-smash>.cam{animation:cam-smash-b var(--dur) step-end infinite}
+@keyframes cam-smash-b{0%{filter:none;transform:none}50%{filter:saturate(2.2) contrast(1.3) hue-rotate(-20deg);transform:translate(.2em,-.1em) scale(1.08)}56%{transform:translate(-.2em,.15em) scale(1.08)}62%{transform:translate(.15em,.1em) scale(1.08)}68%{transform:translate(-.1em,-.15em) scale(1.08)}74%{transform:translate(.2em,.05em) scale(1.08)}80%{transform:translate(-.15em,.1em) scale(1.08)}}
+.cam-vu{position:absolute;left:.6em;bottom:.5em;display:flex;gap:.15em;align-items:flex-end;height:2em;z-index:3}
+.cam-vu i{width:.35em;height:15%;background:#4fd1a1;animation:cam-vu var(--dur) step-end infinite}
+.cam-vu i:nth-child(2n){animation-delay:.07s}.cam-vu i:nth-child(3n){animation-delay:.13s}
+@keyframes cam-vu{0%{height:15%;background:#4fd1a1}50%{height:100%;background:#e5484d}55%{height:70%}60%{height:100%}65%{height:60%}70%{height:95%}75%{height:75%}80%{height:100%}85%{height:65%}90%{height:90%}95%{height:80%}}
+.cam-wave{position:absolute;left:.6em;right:.6em;bottom:.5em;height:1.6em;display:flex;flex-direction:column;gap:.15em;z-index:3}
+.cam-wave>div{display:flex;gap:.12em;align-items:center;height:50%;transition:opacity .2s}
+.cam-wave i{flex:1;height:30%;border-radius:.1em;animation:cam-wave-bar .5s ease-in-out infinite alternate}
+.cam-wave i:nth-child(3n){animation-delay:-.2s;--h:90%}.cam-wave i:nth-child(3n+1){animation-delay:-.35s;--h:55%}.cam-wave i:nth-child(2n){--h:70%}
+@keyframes cam-wave-bar{from{height:20%}to{height:var(--h,80%)}}
+.cam-wave .wa i{background:var(--accent)}.cam-wave .wb i{background:#f25ca2}
+.k-cam-jcut .cam-top{animation:cam-jcut-pic var(--dur) step-end infinite}
+.k-cam-jcut .wa{animation:cam-jcut-a var(--dur) step-end infinite}.k-cam-jcut .wb{animation:cam-jcut-b var(--dur) step-end infinite}
+@keyframes cam-jcut-pic{0%{opacity:1}56%{opacity:0}}
+@keyframes cam-jcut-a{0%{opacity:1}40%{opacity:.12}}
+@keyframes cam-jcut-b{0%{opacity:.12}40%{opacity:1}}
+.k-cam-lcut .cam-top{animation:cam-lcut-pic var(--dur) step-end infinite}
+.k-cam-lcut .wa{animation:cam-lcut-a var(--dur) step-end infinite}.k-cam-lcut .wb{animation:cam-lcut-b var(--dur) step-end infinite}
+@keyframes cam-lcut-pic{0%{opacity:1}40%{opacity:0}}
+@keyframes cam-lcut-a{0%{opacity:1}62%{opacity:.12}}
+@keyframes cam-lcut-b{0%{opacity:.12}62%{opacity:1}}
+.cam-label{position:absolute;left:.6em;top:.5em;padding:.15em .5em;border-radius:.3em;background:rgba(0,0,0,.45);color:#fff;font:600 .55em var(--font-mono);z-index:3}
+.k-cam-jcut .cam-label::before{content:"J-CUT · 聲音先切，畫面後切"}
+.k-cam-lcut .cam-label::before{content:"L-CUT · 畫面先切，聲音後切"}
