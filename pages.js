@@ -163,13 +163,13 @@
     function side() { sideAlt('搜尋標題、介紹或網址…', '搜尋收藏網站', qRaw, v => { qRaw = v; q = v.trim().toLowerCase(); renderGrid(); }, [['分類', chipsN(countOpts(SITES, s => s.cat), cat, c => { cat = c; side(); renderGrid(); })], ['排序', sortChips(sort, '原本順序', v => { sort = v; sortSet('sites', v); side(); renderGrid(); })]]); }
     function renderGrid() {
       const grid = $('#sgrid'); if (!grid) return; grid.innerHTML = '';
-      const list = sortList(SITES.filter(s => (!cat || s.cat === cat) && (!q || (s.title + ' ' + s.intro + ' ' + s.url).toLowerCase().includes(q))), SITES, sort, s => s.added);
+      const list = sortList(SITES.filter(s => (!cat || s.cat === cat) && (!q || (s.title + ' ' + [].concat(s.intro).join(' ') + ' ' + s.url).toLowerCase().includes(q))), SITES, sort, s => s.added);
       if (!list.length) { grid.appendChild(el('div', { class: 'empty', text: '沒有符合的網站' })); return; }
       list.forEach(s => {
         const card = el('article', { class: 'card scard' });
         const link = el('a', { class: 'thumbwrap', href: s.url, target: '_blank', rel: 'noopener', 'aria-label': s.title + '（另開新視窗）' }, s.thumb ? el('div', { class: 'thumb' }, el('img', { src: s.thumb, alt: '', loading: 'lazy' })) : autoThumb(s));
         const meta = el('div', { class: 'meta' }, [el('a', { class: 'name', href: s.url, target: '_blank', rel: 'noopener', text: s.title }), el('span', { class: 'en', text: host(s.url) })]);
-        card.append(link, meta, el('div', { class: 'tags' }, el('span', { class: 'tag', text: s.cat })), el('p', { class: 'desc', text: s.intro }));
+        card.append(link, meta, el('div', { class: 'tags' }, el('span', { class: 'tag', text: s.cat })), (Array.isArray(s.intro) ? el('ul', { class: 'desc sdesc' }, s.intro.map(t => el('li', { class: t.startsWith('注意：') ? 'warn' : '', text: t.replace(/^注意：/, '') }))) : el('p', { class: 'desc', text: s.intro })));
         grid.appendChild(card);
       });
     }

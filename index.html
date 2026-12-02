@@ -181,6 +181,11 @@ textarea.prompt{width:100%;box-sizing:border-box;min-height:17rem;background:var
 .scard .en{margin-left:0;width:100%;font-family:var(--font-mono)}
 .scard .name{text-decoration:none;color:inherit}
 .scard .name:hover{text-decoration:underline}
+.sdesc{list-style:none;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.sdesc li{position:relative;padding-left:.85em}
+.sdesc li::before{content:"";position:absolute;left:.1em;top:.6em;width:.3em;height:.3em;border-radius:50%;background:currentColor;opacity:.55}
+.sdesc li.warn{color:var(--ui-fg)}
+.sdesc li.warn::before{content:"!";width:auto;height:auto;top:0;left:.05em;border-radius:0;background:none;opacity:1;font-weight:700;color:var(--ui-accent)}
 .tag.edited{color:var(--ui-ok);border-color:var(--ui-ok)}
 .bigthumb{border-radius:.8rem;overflow:hidden;background:var(--ui-panel2);margin-top:1rem}
 .bigthumb img{width:100%;max-height:50vh;object-fit:contain;display:block}
@@ -365,7 +370,7 @@ textarea.prompt{width:100%;box-sizing:border-box;min-height:17rem;background:var
       <h2>資料版型</h2>
       <p>「資料版型」是 100 種簡報、文件、資訊圖表的版面型態（版面與資訊層次、數據圖表、規劃與結構、提案與下一步），來自 Threads 的「AI資料版型100選」。示意圖是本站用 SVG 畫的（<code>layout-draw.js</code>），面板裡會依建議的順序做一次進場示範。點一張版型，貼上內容、選輸出格式（PowerPoint、Google Slides、Keynote、Figma Slides、HTML、HyUI 區塊、Canva、靜態資訊圖表或文件示意圖）與動態方式（依序進場、分段揭露、數據演出、聚焦強調、不要動態），就會產生一段提示詞：版面結構、每個元素的出現順序、在該工具裡怎麼設定動畫、動態通則。結構與動態描述在 <code>data-layouts.js</code>，skill 的 <code>reference/layouts.md</code> 也有同一份。</p>
       <h2>圖片提示詞與收藏網站</h2>
-      <p>「圖片提示詞」的內容來自設計中心 Notion 的「圖像prompt」資料庫，點卡片可以看範例圖、修改與複製提示詞；修改只存在自己的瀏覽器（localStorage），「還原原設定」會回到 Notion 原文。要新增項目請改 <code>data-images.js</code>，縮圖放在 <code>img/</code>。「收藏網站」的清單在 <code>sites.js</code>，每筆有標題、網址、分類、介紹與縮圖。</p>
+      <p>「圖片提示詞」的內容來自設計中心 Notion 的「圖像prompt」資料庫，點卡片可以看範例圖、修改與複製提示詞；修改只存在自己的瀏覽器（localStorage），「還原原設定」會回到 Notion 原文。要新增項目請改 <code>data-images.js</code>，縮圖放在 <code>img/</code>。「收藏網站」的清單在 <code>sites.js</code>，每筆有標題、網址、分類、介紹（條列陣列，「注意：」開頭的會標成提醒）與縮圖。</p>
       <h2>給 AI 的提示詞怎麼用</h2>
       <p>提示詞是給 Claude、ChatGPT、Cursor、Figma Make 這類工具用的，描述的是「動作」而不是程式碼：動的是什麼、從哪到哪、用什麼 easing、週期幾秒。技術要求的勾選框可以依專案切換，例如要走 HyUI 寫法時勾「HyUI」，要做簡報用的純展示動畫時可以把無障礙那條拿掉。</p>
       <p>文字框可以直接改，改完按「複製」。注意拉動任何參數都會依新參數重寫整段，所以手改放在最後一步；「全部重設」會把參數、節奏設定和提示詞全部退回預設。</p>
