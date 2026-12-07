@@ -133,11 +133,11 @@
     return out;
   }
   function applyTag(o) {
-    if (drawer.classList.contains('open')) closeDrawer();
+    const fromDrawer = drawer.classList.contains('open'); if (fromDrawer) closeDrawer(false);
     state.cat = o.cat || 'all'; state.group = o.group || null; state.q = ''; const qi = $('#search'); if (qi) qi.value = '';
     Object.values(state.f).forEach(s => s.clear()); if (o.f) state.f[o.f[0]].add(o.f[1]);
     if (state.view !== 'lib' && typeof setView === 'function') setView('lib');
-    renderFilters(); renderGrid(); const m = document.querySelector('main') || document.scrollingElement; window.scrollTo({ top: 0, behavior: 'smooth' });
+    renderFilters(); renderGrid(); const m = document.querySelector('main') || document.scrollingElement; window.scrollTo({ top: 0, behavior: 'smooth' }); if (fromDrawer) $('#main').focus({ preventScroll: true });
   }
   function renderGrid() {
     const grid = $('#grid');
@@ -148,7 +148,7 @@
     if (!list.length) { grid.appendChild(h('div', { class: 'empty', text: '沒有符合的動畫。' })); return; }
     list.forEach(e => {
       const st = h('div', { class: 'stage', 'aria-hidden': 'true' }); st._entry = e;
-      const hit = h('button', { class: 'card-hit', type: 'button', 'aria-label': `${e.zh}（${e.en}）：開啟詳情` }, [st]);
+      const hit = h('button', { class: 'card-hit', type: 'button', 'aria-label': `${e.zh}（${e.en}）：開啟詳情`, 'data-id': e.id }, [st]);
       hit.addEventListener('click', () => openDrawer(e));
       const card = h('div', { class: 'card' }, [
         hit,
@@ -197,12 +197,13 @@
     $('#d-motion').parentElement.hidden = vid; $('#d-reqs').parentElement.hidden = vid; $('#d-replay').parentElement.hidden = vid;
     renderParams(); remount(); if (!vid) { renderMotion(); renderReqs(); } regen(); renderCode();
     let pb = $('#d-pick'); if (!pb) { pb = h('button', { class: 'btn d-pick', id: 'd-pick' }); $('#d-copy').after(pb); pb.addEventListener('click', () => { togglePick(cur.id); syncPickBtn(); }); } syncPickBtn();
+    window.Modal.open(drawer, closeDrawer);
     drawer.classList.add('open'); $('#scrim').classList.add('show'); drawer.scrollTop = 0;
     try { history.replaceState(null, '', '#' + e.id); } catch (_) { }
     $('#d-close').focus();
   }
   function syncPickBtn() { const pb = $('#d-pick'); if (pb && cur) pb.textContent = picks.has(cur.id) ? '✓ 已在挑選清單' : '＋ 加入挑選清單'; }
-  function closeDrawer() { drawer.classList.remove('open'); $('#scrim').classList.remove('show'); unmount(dStage); cur = null; try { history.replaceState(null, '', location.pathname); } catch (_) { } }
+  function closeDrawer(refocus = true) { window.Modal.close(drawer, refocus !== false); drawer.classList.remove('open'); $('#scrim').classList.remove('show'); unmount(dStage); cur = null; try { history.replaceState(null, '', location.pathname); } catch (_) { } }
 
   /* 依觸發方式與延遲／次數掛載抽屜預覽 */
   function remount() {
@@ -407,9 +408,8 @@
   renderPickbar();
 
   /* ---------- 事件 ---------- */
-  $('#d-close').addEventListener('click', closeDrawer);
-  $('#scrim').addEventListener('click', closeDrawer);
-  document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && cur) closeDrawer(); });
+  $('#d-close').addEventListener('click', () => closeDrawer());
+  $('#scrim').addEventListener('click', () => { if (cur) closeDrawer(); });
   $('#d-reset').addEventListener('click', () => { curP = defaults(cur); Object.assign(motion, { easing: 'default', bezier: '.25,.1,.25,1', delay: 0, iter: 'infinite', dir: 'normal', trigger: 'loop', stagger: 0.1 }); renderParams(); renderMotion(); remount(); regen(); });
   $('#d-copy').addEventListener('click', () => {
     const ta = $('#d-prompt'), toast = $('#d-toast');
@@ -434,10 +434,20 @@
   try { const sv = localStorage.getItem('lib-preview'); if (sv) { pvIn.value = sv; state.preview = sv; pvClr.hidden = false; } const so = localStorage.getItem('lib-sort2'); if (so === 'default') { state.sort = 'default'; $('#sort-chips').querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.sort === 'default'))); } } catch (_) { }
   $('#toggle-play').addEventListener('click', ev => { state.playing = !state.playing; ev.currentTarget.setAttribute('aria-pressed', String(state.playing)); ev.currentTarget.textContent = state.playing ? '全部播放' : '全部暫停'; document.querySelectorAll('#grid .stage').forEach(st => { const hd = mounted.get(st); if (hd) hd.ctx.visible = state.playing; st.classList.toggle('paused', !state.playing); }); });
   document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => { setView(t.dataset.view); closeMenu(); }));
+  /* 跳到主要內容：直接移焦點，不改網址的 #（網址 # 用來記分頁與條目編號） */
+  $('.skip').addEventListener('click', ev => { ev.preventDefault(); $('#main').focus(); $('#main').scrollIntoView(); });
+  /* 分頁列鍵盤操作（WAI-ARIA tabs）：方向鍵／Home／End 移動並切換，整組只占一個 Tab 停點 */
+  $('#main-tabs').addEventListener('keydown', ev => {
+    const tabs = [...document.querySelectorAll('.tab')], i = tabs.indexOf(document.activeElement); if (i < 0) return;
+    const j = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: tabs.length - 1 }[ev.key];
+    if (j === undefined) return;
+    ev.preventDefault(); const t = tabs[(j + tabs.length) % tabs.length]; t.focus(); setView(t.dataset.view);
+  });
   /* 手機版：漢堡選單與篩選面板 */
   const menuBtn = $('#menu-toggle'), tabsNav = $('#main-tabs');
   const closeMenu = () => { tabsNav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); };
-  menuBtn.addEventListener('click', () => { const open = !tabsNav.classList.contains('open'); tabsNav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); });
+  menuBtn.addEventListener('click', () => { const open = !tabsNav.classList.contains('open'); tabsNav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', String(open)); if (open) { const t = tabsNav.querySelector('[aria-selected="true"]'); if (t) t.focus(); } });
+  tabsNav.addEventListener('keydown', ev => { if (ev.key === 'Escape' && tabsNav.classList.contains('open')) { closeMenu(); menuBtn.focus(); } });
   document.addEventListener('click', ev => { if (!ev.target.closest('#main-tabs,#menu-toggle')) closeMenu(); });
   const filterBtn = $('#filter-toggle'), sidePanel = $('#side-panel');
   const appEl = document.querySelector('.app'), sideBtn = $('#side-collapse');
@@ -450,7 +460,7 @@
   sidePanel.addEventListener('click', ev => { const ch = ev.target.closest('.chip'); if (ch && ch.id !== 'toggle-play' && !ev.composedPath().some(n => n.classList && (n.classList.contains('facet') || n.id === 'sort-chips')) && isMobile()) { sidePanel.classList.remove('open'); filterBtn.setAttribute('aria-expanded', 'false'); } });
   function setView(v) {
     state.view = v;
-    document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', String(t.dataset.view === v)));
+    document.querySelectorAll('.tab').forEach(t => { const on = t.dataset.view === v; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; if (on) $('#main').setAttribute('aria-labelledby', t.id); });
     const curTab = document.querySelector(`.tab[data-view="${v}"]`); if (curTab) $('#menu-cur').textContent = curTab.textContent;
     const gridView = v === 'lib' || v === 'video';
     const sideView = gridView || ['img', 'layout', 'sites'].includes(v); $('#grid').hidden = !gridView; $('#side').hidden = !sideView; $('#side-body').hidden = !gridView; $('#side-alt').hidden = gridView; $('#main').style.gridColumn = sideView ? '' : '1 / -1'; $('#view-img').hidden = v !== 'img'; $('#view-layout').hidden = v !== 'layout'; $('#view-sites').hidden = v !== 'sites'; $('#view-help').hidden = v !== 'help'; $('#view-grad').hidden = v !== 'grad';

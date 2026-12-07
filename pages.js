@@ -25,6 +25,36 @@
     const fallback = () => { const ta = el('textarea', { style: 'position:fixed;opacity:0' }); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (_) { } ta.remove(); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(fallback); else fallback();
   };
+  /* 抽屜共用的對話框行為（動畫庫、圖片提示詞、資料版型三個抽屜都用）：
+   * 開啟時背景設 inert（Tab 不會跑到後面），Esc 關閉，關閉後焦點回到開啟它的卡片。 */
+  const Modal = (() => {
+    let cur = null; // { d, close, opener }
+    const bg = () => [document.querySelector('.app'), document.getElementById('pickbar')].filter(Boolean);
+    const restore = opener => {
+      if (!opener) return;
+      let t = opener.isConnected ? opener : null;
+      if (!t && opener.dataset && opener.dataset.id) t = document.querySelector(`[data-id="${CSS.escape(opener.dataset.id)}"]`);
+      if (t) t.focus({ preventScroll: true });
+    };
+    document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && cur) { ev.preventDefault(); cur.close(); } });
+    return {
+      open(d, close, label) {
+        if (cur && cur.d !== d) Modal.close(cur.d, false);
+        const opener = cur ? cur.opener : (document.activeElement !== document.body ? document.activeElement : null);
+        d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
+        if (label) d.setAttribute('aria-label', label);
+        bg().forEach(n => n.inert = true);
+        cur = { d, close, opener };
+      },
+      close(d, refocus = true) {
+        if (!cur || cur.d !== d) return;
+        const { opener } = cur; cur = null;
+        bg().forEach(n => n.inert = false);
+        if (refocus) restore(opener);
+      },
+    };
+  })();
+  window.Modal = Modal;
   const chips = (cats, current, onPick) => {
     const wrap = el('div', { class: 'chips' });
     ['全部', ...cats].forEach(c => wrap.appendChild(el('button', { class: 'chip', 'aria-pressed': String((c === '全部' && !current) || c === current), text: c, onclick: () => onPick(c === '全部' ? '' : c) })));
@@ -101,7 +131,7 @@
       const list = sortList(IMAGE_PROMPTS.filter(e => (!cat || e.cat === cat) && (!q || (e.title + ' ' + e.prompt).toLowerCase().includes(q))), IMAGE_PROMPTS, sort, e => e.added || '2026-08-25');
       if (!list.length) { grid.appendChild(el('div', { class: 'empty', text: '沒有符合的提示詞' })); return; }
       list.forEach(e => {
-        const card = el('button', { class: 'card icard', type: 'button', onclick: () => open(e), 'aria-label': e.title });
+        const card = el('button', { class: 'card icard', type: 'button', onclick: () => open(e), 'aria-label': e.title, 'data-id': 'img-' + e.id });
         const th = el('div', { class: 'thumb' }, el('img', { src: e.thumb, alt: '', loading: 'lazy' }));
         const meta = el('div', { class: 'meta' }, [el('span', { class: 'id', text: e.id }), el('span', { class: 'name', text: e.title }), edited(e) ? el('span', { class: 'tag edited', text: '已修改' }) : null]);
         const desc = el('p', { class: 'desc', text: current(e).replace(/\s+/g, ' ').slice(0, 90) + '…' });
@@ -118,7 +148,7 @@
       const state = el('span', { class: 'hint', text: edited(e) ? '已修改（存在此瀏覽器）' : '原始版本' });
       const setState = () => { state.textContent = edited(e) ? '已修改（存在此瀏覽器）' : '原始版本'; };
       ta.addEventListener('input', () => { if (ta.value === e.prompt) store.del(key(e.id)); else store.set(key(e.id), ta.value); setState(); });
-      const close = () => { d.classList.remove('open'); scrim.classList.remove('show'); renderGrid(); };
+      const close = () => { d.classList.remove('open'); scrim.classList.remove('show'); renderGrid(); Modal.close(d); };
       d.append(
         el('div', { class: 'head' }, [
           el('div', {}, [el('h2', { text: e.title }), el('div', { class: 'sub' }, [el('span', { class: 'id', text: e.id + ' · ' + e.cat })])]),
@@ -136,6 +166,7 @@
         ]),
         el('div', { class: 'source' }, [el('a', { href: e.notion, target: '_blank', rel: 'noopener', text: '在 Notion 打開原頁 ↗' })]),
       );
+      Modal.open(d, close, e.title);
       d.classList.add('open'); scrim.classList.add('show');
       scrim.onclick = close;
       $('.iconbtn', d).focus();
@@ -233,7 +264,7 @@
       if (!list.length) { grid.appendChild(el('div', { class: 'empty', text: '沒有符合的版型' })); return; }
       list.forEach(e => {
         const g = LAYOUT_GROUPS.find(x => x[0] === e.group);
-        const card = el('button', { class: 'card icard lcard', type: 'button', onclick: () => open(e), 'aria-label': e.zh });
+        const card = el('button', { class: 'card icard lcard', type: 'button', onclick: () => open(e), 'aria-label': e.zh, 'data-id': 'lay-' + e.n });
         const hov = () => { const t = card.querySelector('.lthumb'); t.classList.remove('play'); void t.offsetWidth; t.classList.add('play'); };
         card.addEventListener('pointerenter', hov); card.addEventListener('focus', hov);
         card.append(thumb(e), el('div', { class: 'meta' }, [el('span', { class: 'id', text: String(e.n).padStart(2, '0') }), el('span', { class: 'name', text: e.zh })]), el('p', { class: 'desc', text: e.desc }), el('div', { class: 'tags' }, [el('span', { class: 'tag grp', text: g[1] }), ...(e.use ? e.use.split('、').map(u => el('span', { class: 'tag', text: u })) : [])]));
@@ -271,7 +302,7 @@
       const syncPrev = () => { const X = EFFECTS.find(x => x[0] === xsel.value) || EFFECTS[0]; prev.dataset.fx = msel.value === 'none' ? 'none' : X[0]; prev.style.setProperty('--fd', X[4] + 's'); prev.style.setProperty('--st', (STAG[msel.value] || .15) + 's'); };
       const onOpt = () => { regen(); syncPrev(); replay(); };
       [content, extra].forEach(x => x.addEventListener('input', regen)); [fsel, tsel].forEach(x => x.addEventListener('change', regen)); [msel, xsel].forEach(x => x.addEventListener('change', onOpt)); regen(); syncPrev();
-      const close = () => { clearInterval(loopT); d.classList.remove('open'); scrim.classList.remove('show'); };
+      const close = () => { clearInterval(loopT); d.classList.remove('open'); scrim.classList.remove('show'); Modal.close(d); };
       d.append(
         el('div', { class: 'head' }, [el('div', {}, [el('h2', { text: `${String(e.n).padStart(2, '0')} ${e.zh}` }), el('div', { class: 'sub' }, [el('span', { class: 'id', text: `${g[1]} ${g[2]} · ${e.desc}` })])]), el('button', { class: 'iconbtn', 'aria-label': '關閉', text: '✕', onclick: close })]),
         prev,
@@ -281,6 +312,7 @@
         el('div', { class: 'sec' }, [el('h3', { text: '給 AI 的提示詞' }), out, el('div', { class: 'actions' }, [el('button', { class: 'btn primary', text: '複製提示詞', onclick: () => copyText(out.value, toast) }), el('button', { class: 'btn', text: '重新產生', onclick: regen }), toast])]),
         el('div', { class: 'source' }, [el('span', { text: '來源：Threads「AI資料版型100選」#' + String(e.n).padStart(2, '0') + '（名稱與一句說明）；示意圖、結構描述與動態建議由設計中心整理。' })]),
       );
+      Modal.open(d, close, `${String(e.n).padStart(2, '0')} ${e.zh}`);
       d.classList.add('open'); scrim.classList.add('show'); scrim.onclick = close; $('.iconbtn', d).focus();
       setTimeout(replay, 320);
     }
