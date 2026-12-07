@@ -257,4 +257,12 @@ const SITES = [
     intro: ['免費動態 UI 元件庫，814 個', '分載入、按鈕、表單、卡片、通知、導覽等 17 類', 'HTML＋CSS 與 React＋Motion 兩種寫法', '可調參數後複製程式碼，或一鍵 Copy prompt', '附「適合用在哪裡」的使用建議', '注意：未明寫授權；套進 HyUI 需自補無障礙'] },
   { title: 'UI Moments（界面交互圖鑑）', url: 'https://guanmo-ai.github.io/ui-moments/', cat: '動畫 / 元件', thumb: 'img/sites/ui-moments.webp', added: '2026-12-07',
     intro: ['開源的 UI 互動與動效圖鑑（簡體中文，有英文版）', '325 個可直接操作的示例：開關、按鈕、進度、選單、抽屜、通知等', '依點按、拖動、輸入、彩色、載入動效分類，可搜尋與收藏', '每個可看原始碼、開啟示範或下載獨立 HTML；載入動效可自訂後匯出', '可對照本站動畫庫找還沒收錄的互動', '注意：專案程式碼 MIT，但收錄的第三方作品保留原始授權，使用前看 CREDITS'] },
+  { title: 'Jiro Build', url: 'https://jiro.build/', cat: 'AI 提示詞', thumb: 'img/sites/jiro-build.webp', added: '2026-12-07',
+    intro: ['AI 網站設計提示詞庫，收錄 1,682+ 個模板與區塊', '整頁 Landing Page 與單一區塊，依產業分類（SaaS、電商、房地產、教育等）', '一鍵複製含程式碼與設計說明的提示詞，貼到 Claude、Cursor、Lovable 等工具生成；有 MCP 與 Chrome 擴充', '提案前快速做 Landing Page 原型、找區塊版型參考', '注意：多數為 Premium，3 個月 $79、一年 $129、終身原價 $234；3 個月方案每天限複製次數', '注意：產出偏英文商業風格，用在政府網站要另外檢查無障礙'] },
+  { title: 'header.design', url: 'https://header.design/', cat: 'AI 提示詞', thumb: 'img/sites/header-design.webp', added: '2026-12-07',
+    intro: ['網站首屏（Hero／Header）動態設計庫，每款附提示詞與完整原始碼', '以 3D、WebGL、捲動驅動的首屏為主，依產業分類', '支援 Claude Code、Cursor、Lovable、v0 等 React 工具；有 MCP，每週新增', '做首頁主視覺、活動網站 hero 動態時參考', '注意：少量免費，其餘需 Pro（一年原價 $98、終身原價 $258），可用於商案；總數未明寫', '注意：WebGL 與大量動態要另外做 prefers-reduced-motion 與暫停機制'] },
+  { title: '60fps', url: 'https://60fps.design/', cat: '動畫 / 元件', thumb: 'img/sites/60fps.webp', added: '2026-12-07',
+    intro: ['iOS App 微互動與動效收藏，2,150 支錄影、涵蓋 499 個 App', '逐格拆解真實 App 的互動，可依手勢、模式、效果、元件篩選', '另有 173 個動態拆解、67 份分鏡、72 個程式片段；有 MCP', '設計微互動時找參考，可對照本站動畫庫的按鈕、載入、狀態類', '注意：可免費瀏覽，完整篩選等功能需 PRO（每人每月 $15 或每年 $150），MCP 另計', '注意：錄影來自商業 App，只能參考，不能直接使用畫面或素材'] },
+  { title: 'Inspora', url: 'https://www.inspora.design/', cat: '網站靈感', thumb: 'img/sites/inspora.webp', added: '2026-12-07',
+    intro: ['精選設計靈感圖庫，持續收錄近期作品', '分 Design、Websites、Logos 三區；Design 再分網頁、品牌、產品、動態、插畫、3D、印刷', '網站區可依類別、深淺主題、顏色篩選', '每件作品連到創作者，登入後可收藏', '找介面細節、品牌與 Logo 靈感時參考', '注意：收錄數量未明寫；作品版權屬原作者，只能參考'] },
 ];
