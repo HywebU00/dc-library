@@ -255,4 +255,6 @@ const SITES = [
     intro: ['日本的 AI Banner 產生工具', '輸入文字與顏色、選 1:1／16:9／9:16 即可產出', '提示詞集分直播縮圖、活動、文章縮圖、廣告等', '可參考構圖與文案寫法', '注意：商用權綁付費方案（Light ¥1,280／月起）', '注意：免費使用的權利範圍未明寫'] },
   { title: 'AIMRAN Library', url: 'https://library.aimran.es/', cat: '動畫 / 元件', thumb: 'img/sites/aimran-library.webp', added: '2026-11-23',
     intro: ['免費動態 UI 元件庫，814 個', '分載入、按鈕、表單、卡片、通知、導覽等 17 類', 'HTML＋CSS 與 React＋Motion 兩種寫法', '可調參數後複製程式碼，或一鍵 Copy prompt', '附「適合用在哪裡」的使用建議', '注意：未明寫授權；套進 HyUI 需自補無障礙'] },
+  { title: 'UI Moments（界面交互圖鑑）', url: 'https://guanmo-ai.github.io/ui-moments/', cat: '動畫 / 元件', thumb: 'img/sites/ui-moments.webp', added: '2026-12-07',
+    intro: ['開源的 UI 互動與動效圖鑑（簡體中文，有英文版）', '325 個可直接操作的示例：開關、按鈕、進度、選單、抽屜、通知等', '依點按、拖動、輸入、彩色、載入動效分類，可搜尋與收藏', '每個可看原始碼、開啟示範或下載獨立 HTML；載入動效可自訂後匯出', '可對照本站動畫庫找還沒收錄的互動', '注意：專案程式碼 MIT，但收錄的第三方作品保留原始授權，使用前看 CREDITS'] },
 ];
