@@ -435,6 +435,18 @@
   $('#toggle-play').addEventListener('click', ev => { state.playing = !state.playing; ev.currentTarget.setAttribute('aria-pressed', String(state.playing)); ev.currentTarget.textContent = state.playing ? '全部播放' : '全部暫停'; document.querySelectorAll('#grid .stage').forEach(st => { const hd = mounted.get(st); if (hd) hd.ctx.visible = state.playing; st.classList.toggle('paused', !state.playing); }); });
   document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => { setView(t.dataset.view); closeMenu(); }));
   /* 跳到主要內容：直接移焦點，不改網址的 #（網址 # 用來記分頁與條目編號） */
+  // 亮暗主題切換：初始值由 index.html head 的內嵌腳本決定，這裡只負責按鈕與記住選擇
+  const themeBtn = $('#theme-toggle');
+  const syncTheme = () => { const dark = document.documentElement.dataset.theme !== 'light';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    const m = document.getElementById('meta-theme'); if (m) m.content = dark ? '#0c0c0f' : '#f6f6f8'; };
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('dc-theme', next); } catch (e) { }
+    syncTheme();
+  });
+  syncTheme();
   $('.skip').addEventListener('click', ev => { ev.preventDefault(); $('#main').focus(); $('#main').scrollIntoView(); });
   /* 分頁列鍵盤操作（WAI-ARIA tabs）：方向鍵／Home／End 移動並切換，整組只占一個 Tab 停點 */
   $('#main-tabs').addEventListener('keydown', ev => {
